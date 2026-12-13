@@ -1,0 +1,18 @@
+8 rebuilt paths 512 simulation calls 178503 extra validation calls 3584
+8 leap paths 512 simulation calls 572914 extra validation calls 3584
+8 energy, permutation p (0.005915327118821366, 0.288)
+7 rebuilt paths 1024 simulation calls 239301 extra validation calls 7168
+laplace mean se lo hi z 0.0012542634194073364 0.004347932771734698 -0.0005289316177368164 0 0.28847350804527777
+radius mean se lo hi z 3.035745351444338 0.07874265123239742 3.0 3.0010986328125 0.4399993915569755
+7 raw paths 1024 simulation calls 2097152 extra validation calls 0
+laplace mean se lo hi z 0.0011639128427184903 0.004303268475783967 -0.0005289316177368164 0 0.27047181677560783
+radius mean se lo hi z 3.023057185498648 0.0805099493828108 3.0 3.0010986328125 0.27274334233821224
+7 energy, permutation p (0.002572983240675918, 0.643)
+identical path selections and all counters 68719476736 1 356
+identical path selections and all counters 68719476736 2 401
+identical path selections and all counters 68719476736 3 504
+identical path selections and all counters 68719476736 4 548
+identical path selections and all counters None 1 379
+identical path selections and all counters None 2 412
+identical path selections and all counters None 3 479
+identical path selections and all counters None 4 586

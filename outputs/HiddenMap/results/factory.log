@@ -1,0 +1,11 @@
+Base-256 comparisons passed, including 300-digit ties.
+Exact stage checks passed for 12 inputs and 4 truncation levels.
+Invalid gaps rejected.
+epsilon   target   repetitions   empirical   mean_inputs   eps*mean_inputs
+0.5   0   64   0   21.875   10.9375
+0.5   0.5   2048   0.52392578   18.859863   9.4299316
+0.125   0.25   1024   0.24414062   98.782227   12.347778
+0.125   0.875   1024   0.8828125   89.056641   11.13208
+0.015625   0.984375   256   0.9921875   218.53516   3.4146118
+0.0009765625   0   2   0   12202   11.916016
+0.00048828125   0.99951172   32   1   19.375   0.0094604492

@@ -1,0 +1,6 @@
+p=0/64 eps=0.5 true=0/20000 expected=0 z=0.000
+p=4/64 eps=0.5 true=2444/20000 expected=2500 z=-1.197
+p=16/64 eps=0.5 true=9986/20000 expected=10000 z=-0.198
+p=28/64 eps=0.125 true=17545/20000 expected=17500 z=0.962
+p=31/64 eps=0.03125 true=19398/20000 expected=19375 z=0.935
+OK

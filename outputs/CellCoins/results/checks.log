@@ -1,0 +1,4 @@
+product masses PASS
+mixture comparisons 1584 largest error 5.551115123125783e-17
+exact-grid moments [ 2.78669876 42.66877629 42.74852711  0.35950839] observed [ 2.92480469 42.36816406 43.48925781  0.40722656] standardized differences [ 0.74719644 -1.80470348  0.41661819  3.1821638 ]
+cost identities 348 replicated rows 6

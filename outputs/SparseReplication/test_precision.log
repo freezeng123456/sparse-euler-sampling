@@ -1,0 +1,20 @@
+exhausted binary64 CDF 2048 5.11 corrected order 23
+exhausted binary64 CDF None 5.69 corrected order 23
+exhausted binary64 CDF 4503599627370496 5.11 corrected order 23
+k=32 rounded-order-one gap 31, corrected gap 32, oracle at (0.0, 0.0, 0.0)
+higher order dyadic gaps 1 [1, 1]
+higher order dyadic gaps 2 [2, 1]
+higher order dyadic gaps 3 [2, 1]
+higher order dyadic gaps 32 [17, 1]
+higher order dyadic gaps 2199023255552 [1099511627777, 1]
+out-of-scope N rejected
+common-date identity None
+common-date identity 2048
+common-date identity 68719476736
+common-date identity 4503599627370496
+["direct replay", null, "ok"]
+["direct replay", 14336, "ok"]
+["direct replay", 68719476736, "ok"]
+["early comparisons", null, "ok"]
+["early comparisons", 6144, "ok"]
+["early comparisons", 68719476736, "ok"]

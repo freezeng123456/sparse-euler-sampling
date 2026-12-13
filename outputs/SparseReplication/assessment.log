@@ -1,0 +1,4 @@
+checks 420 {'job': 8, 'other': 'leap', 'test': 'early', 'rebuilt': -0.29260975983681836, 'other_mean': 0.6722076418652378, 'z': -3.0371685841346228}
+truth 126 {'job': 7, 'arm': 'rebuilt', 'test': 'weighted_laplace', 'mean': -0.06821929899765755, 'se': 0.018824780833276076, 'lo': -0.0005289316177368164, 'hi': 0.0, 'z': -3.595811711139087}
+energy 30 {'job': 8, 'other': 'leap', 'energy': 0.27334786112711446, 'p': 0.002}
+extra validation drift calls 34

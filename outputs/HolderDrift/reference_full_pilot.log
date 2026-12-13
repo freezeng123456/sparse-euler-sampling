@@ -1,0 +1,5 @@
+first full setup s 0.693238 b calls 1
+full recovered innovations paths 4096 features 18 max abs z 1.542
+identical sparse output and calls, N 4194304 s 0.104074 {'calls': 1159, 'candidates': 6343, 'trials': 12801, 'reflections': 25, 'normals': 12668669, 'uniforms': 32990}
+identical sparse output and calls, N 1024 s 0.000477 {'calls': 0, 'candidates': 0, 'trials': 0, 'reflections': 0, 'normals': 3120, 'uniforms': 0}
+identical sparse output and calls, N 256 s 5.2e-05 {'calls': 0, 'candidates': 0, 'trials': 0, 'reflections': 0, 'normals': 816, 'uniforms': 0}

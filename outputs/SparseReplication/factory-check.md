@@ -1,0 +1,7 @@
+## Blinded doubling check
+
+The sole design reference was `math/walk.md`. With the supplied float exactly equal to a/d, put D = 2^j d, h = 2^j(d-a), n = 2(D-a). Interior and boundary coins have probabilities n/(n+h) and n/(n+a). Each draw compares successive independent bytes to the digits of its rational threshold. On a tie with a nonzero remainder the next byte resolves the remaining fraction. Zero remainder rejects equality. After m digits the probability of a further tie is at most 256^(-m).
+
+These choices implement the stated martingale exactly, conditional on iid flip results satisfying 2p ≤ 1−eps and independent uniform bytes. A caller rounding the margin upward can violate that premise. The generator requests 32 bytes per block and discards the unused tail on return. There is no cutoff. A reached stage takes at most (1+C)k/δ interior steps in expectation by positive drift, growing as O(4^j). Reach probability is at most exp(−3j), giving finite mean cost for fixed eps. Tiny margins can still be impractical.
+
+`work/venv/bin/python -B work/replication/clean/factory-check.py` passed on Python 3.9.6. It exhausted two-byte prefixes for eight thresholds, forced ties through 2,048 digits, tested the smallest binary64 margin, and scripted holds, failures and two successful boundary crossings. For eps = float(1/3), exact k is 19 even though float division yields 18. Across 20,000 trials each at p = (0,4,16,28,31)/64 the true counts were 0, 2444, 9986, 17545 and 19398. Largest absolute standardized deviation was 1.197.

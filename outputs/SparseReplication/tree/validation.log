@@ -1,0 +1,10 @@
+bad schedules and bad oracle handling pass
+seeded pass N 2048 H 0.14 blocks 16 fills [[0, 0, 6, 53, 2015], [0, 0, 7, 53, 2020], [0, 0, 6, 50, 2017]]
+seeded pass N 4096 H 0.5 blocks 32 fills [[0, 0, 5, 36, 1943], [0, 0, 6, 44, 1937], [0, 0, 6, 39, 1899]]
+seeded pass N 4096 H 256.0 blocks 4096 fills [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+seeded pass N 262144 H 0.5 blocks 128 fills [[0, 0, 3, 28, 1673], [0, 0, 4, 31, 1733], [0, 0, 2, 32, 1650]]
+seeded pass N 68719476736 H 0.5 blocks 2048 fills [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+seeded pass N 68719476736 H 1.0 blocks 4096 fills [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+dense replay pass, vectors 50256 conditional draws 49896 max error 0
+Gaussian joint check n 8192 max z by mean, variance, cross moment 2.3304061973498675 2.444397714360197 3.4412493309114645
+branch hits {'leaf_tests': 1105, 'internal_rejections': 32920, 'radial_rejections': 262, 'empty_roots': 104091}

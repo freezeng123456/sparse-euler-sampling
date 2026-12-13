@@ -1,0 +1,4 @@
+first setup s 0.355805 b calls 1
+recovered Gaussian innovations, N=16 paths 8192 features 18 max abs z 2.29
+coupled shear moments, N=512 paths 16384 features 80 max abs z 2.675
+rough N=2^22 16 draws, s per draw 0.00546 {'calls': 1100.9375, 'candidates': 6148.125, 'trials': 12278.5, 'reflections': 29.375, 'normals': 85757.0, 'uniforms': 32990.0}

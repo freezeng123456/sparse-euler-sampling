@@ -1,0 +1,4193 @@
+job,rep,seed,name,rejected,unit
+0,0,71293800,rebuilt,451,transition proposal
+0,0,71293801,original,501,transition proposal
+0,0,71293802,leap,455871,event proposal
+0,1,71293811,original,449,transition proposal
+0,1,71293812,leap,456103,event proposal
+0,1,71293810,rebuilt,449,transition proposal
+0,2,71293822,leap,453161,event proposal
+0,2,71293820,rebuilt,493,transition proposal
+0,2,71293821,original,480,transition proposal
+0,3,71293830,rebuilt,503,transition proposal
+0,3,71293831,original,494,transition proposal
+0,3,71293832,leap,452641,event proposal
+0,4,71293841,original,480,transition proposal
+0,4,71293842,leap,454408,event proposal
+0,4,71293840,rebuilt,472,transition proposal
+0,5,71293852,leap,454907,event proposal
+0,5,71293850,rebuilt,477,transition proposal
+0,5,71293851,original,456,transition proposal
+0,6,71293860,rebuilt,486,transition proposal
+0,6,71293861,original,517,transition proposal
+0,6,71293862,leap,452538,event proposal
+0,7,71293871,original,440,transition proposal
+0,7,71293872,leap,455212,event proposal
+0,7,71293870,rebuilt,506,transition proposal
+0,8,71293882,leap,453941,event proposal
+0,8,71293880,rebuilt,487,transition proposal
+0,8,71293881,original,430,transition proposal
+0,9,71293890,rebuilt,448,transition proposal
+0,9,71293891,original,460,transition proposal
+0,9,71293892,leap,453626,event proposal
+0,10,71293901,original,449,transition proposal
+0,10,71293902,leap,454426,event proposal
+0,10,71293900,rebuilt,426,transition proposal
+0,11,71293912,leap,455420,event proposal
+0,11,71293910,rebuilt,460,transition proposal
+0,11,71293911,original,435,transition proposal
+0,12,71293920,rebuilt,479,transition proposal
+0,12,71293921,original,503,transition proposal
+0,12,71293922,leap,453236,event proposal
+0,13,71293931,original,492,transition proposal
+0,13,71293932,leap,453717,event proposal
+0,13,71293930,rebuilt,440,transition proposal
+0,14,71293942,leap,455368,event proposal
+0,14,71293940,rebuilt,440,transition proposal
+0,14,71293941,original,492,transition proposal
+0,15,71293950,rebuilt,458,transition proposal
+0,15,71293951,original,427,transition proposal
+0,15,71293952,leap,454478,event proposal
+0,16,71293961,original,455,transition proposal
+0,16,71293962,leap,453959,event proposal
+0,16,71293960,rebuilt,486,transition proposal
+0,17,71293972,leap,453798,event proposal
+0,17,71293970,rebuilt,447,transition proposal
+0,17,71293971,original,483,transition proposal
+0,18,71293980,rebuilt,452,transition proposal
+0,18,71293981,original,517,transition proposal
+0,18,71293982,leap,452386,event proposal
+0,19,71293991,original,452,transition proposal
+0,19,71293992,leap,455261,event proposal
+0,19,71293990,rebuilt,472,transition proposal
+0,20,71294002,leap,454712,event proposal
+0,20,71294000,rebuilt,455,transition proposal
+0,20,71294001,original,473,transition proposal
+0,21,71294010,rebuilt,490,transition proposal
+0,21,71294011,original,456,transition proposal
+0,21,71294012,leap,452520,event proposal
+0,22,71294021,original,483,transition proposal
+0,22,71294022,leap,454472,event proposal
+0,22,71294020,rebuilt,465,transition proposal
+0,23,71294032,leap,452617,event proposal
+0,23,71294030,rebuilt,497,transition proposal
+0,23,71294031,original,479,transition proposal
+1,0,71393801,original,540,transition proposal
+1,0,71393802,leap,509310,event proposal
+1,0,71393800,rebuilt,529,transition proposal
+1,1,71393812,leap,510095,event proposal
+1,1,71393810,rebuilt,557,transition proposal
+1,1,71393811,original,476,transition proposal
+1,2,71393820,rebuilt,602,transition proposal
+1,2,71393821,original,528,transition proposal
+1,2,71393822,leap,511534,event proposal
+1,3,71393831,original,551,transition proposal
+1,3,71393832,leap,512710,event proposal
+1,3,71393830,rebuilt,497,transition proposal
+1,4,71393842,leap,511400,event proposal
+1,4,71393840,rebuilt,476,transition proposal
+1,4,71393841,original,538,transition proposal
+1,5,71393850,rebuilt,501,transition proposal
+1,5,71393851,original,579,transition proposal
+1,5,71393852,leap,510844,event proposal
+1,6,71393861,original,500,transition proposal
+1,6,71393862,leap,511162,event proposal
+1,6,71393860,rebuilt,573,transition proposal
+1,7,71393872,leap,510706,event proposal
+1,7,71393870,rebuilt,529,transition proposal
+1,7,71393871,original,515,transition proposal
+1,8,71393880,rebuilt,540,transition proposal
+1,8,71393881,original,553,transition proposal
+1,8,71393882,leap,508727,event proposal
+1,9,71393891,original,505,transition proposal
+1,9,71393892,leap,509686,event proposal
+1,9,71393890,rebuilt,530,transition proposal
+1,10,71393902,leap,510011,event proposal
+1,10,71393900,rebuilt,557,transition proposal
+1,10,71393901,original,537,transition proposal
+1,11,71393910,rebuilt,538,transition proposal
+1,11,71393911,original,490,transition proposal
+1,11,71393912,leap,510618,event proposal
+1,12,71393921,original,518,transition proposal
+1,12,71393922,leap,508877,event proposal
+1,12,71393920,rebuilt,535,transition proposal
+1,13,71393932,leap,511884,event proposal
+1,13,71393930,rebuilt,526,transition proposal
+1,13,71393931,original,494,transition proposal
+1,14,71393940,rebuilt,554,transition proposal
+1,14,71393941,original,478,transition proposal
+1,14,71393942,leap,511410,event proposal
+1,15,71393951,original,523,transition proposal
+1,15,71393952,leap,511235,event proposal
+1,15,71393950,rebuilt,497,transition proposal
+1,16,71393962,leap,508731,event proposal
+1,16,71393960,rebuilt,539,transition proposal
+1,16,71393961,original,518,transition proposal
+1,17,71393970,rebuilt,531,transition proposal
+1,17,71393971,original,518,transition proposal
+1,17,71393972,leap,510420,event proposal
+1,18,71393981,original,498,transition proposal
+1,18,71393982,leap,509571,event proposal
+1,18,71393980,rebuilt,530,transition proposal
+1,19,71393992,leap,510124,event proposal
+1,19,71393990,rebuilt,507,transition proposal
+1,19,71393991,original,541,transition proposal
+1,20,71394000,rebuilt,550,transition proposal
+1,20,71394001,original,517,transition proposal
+1,20,71394002,leap,511130,event proposal
+1,21,71394011,original,520,transition proposal
+1,21,71394012,leap,512120,event proposal
+1,21,71394010,rebuilt,488,transition proposal
+1,22,71394022,leap,511377,event proposal
+1,22,71394020,rebuilt,535,transition proposal
+1,22,71394021,original,575,transition proposal
+1,23,71394030,rebuilt,501,transition proposal
+1,23,71394031,original,520,transition proposal
+1,23,71394032,leap,511786,event proposal
+2,0,71493802,leap,621075,event proposal
+2,0,71493800,rebuilt,689,transition proposal
+2,0,71493801,original,635,transition proposal
+2,1,71493810,rebuilt,640,transition proposal
+2,1,71493811,original,590,transition proposal
+2,1,71493812,leap,626580,event proposal
+2,2,71493821,original,630,transition proposal
+2,2,71493822,leap,626537,event proposal
+2,2,71493820,rebuilt,683,transition proposal
+2,3,71493832,leap,622942,event proposal
+2,3,71493830,rebuilt,634,transition proposal
+2,3,71493831,original,662,transition proposal
+2,4,71493840,rebuilt,653,transition proposal
+2,4,71493841,original,666,transition proposal
+2,4,71493842,leap,623079,event proposal
+2,5,71493851,original,656,transition proposal
+2,5,71493852,leap,623402,event proposal
+2,5,71493850,rebuilt,644,transition proposal
+2,6,71493862,leap,625009,event proposal
+2,6,71493860,rebuilt,644,transition proposal
+2,6,71493861,original,613,transition proposal
+2,7,71493870,rebuilt,639,transition proposal
+2,7,71493871,original,655,transition proposal
+2,7,71493872,leap,624827,event proposal
+2,8,71493881,original,649,transition proposal
+2,8,71493882,leap,625772,event proposal
+2,8,71493880,rebuilt,611,transition proposal
+2,9,71493892,leap,621861,event proposal
+2,9,71493890,rebuilt,679,transition proposal
+2,9,71493891,original,648,transition proposal
+2,10,71493900,rebuilt,622,transition proposal
+2,10,71493901,original,673,transition proposal
+2,10,71493902,leap,626312,event proposal
+2,11,71493911,original,638,transition proposal
+2,11,71493912,leap,623049,event proposal
+2,11,71493910,rebuilt,638,transition proposal
+2,12,71493922,leap,625461,event proposal
+2,12,71493920,rebuilt,681,transition proposal
+2,12,71493921,original,630,transition proposal
+2,13,71493930,rebuilt,637,transition proposal
+2,13,71493931,original,672,transition proposal
+2,13,71493932,leap,625199,event proposal
+2,14,71493941,original,657,transition proposal
+2,14,71493942,leap,625118,event proposal
+2,14,71493940,rebuilt,637,transition proposal
+2,15,71493952,leap,623369,event proposal
+2,15,71493950,rebuilt,643,transition proposal
+2,15,71493951,original,667,transition proposal
+2,16,71493960,rebuilt,670,transition proposal
+2,16,71493961,original,623,transition proposal
+2,16,71493962,leap,621971,event proposal
+2,17,71493971,original,634,transition proposal
+2,17,71493972,leap,627069,event proposal
+2,17,71493970,rebuilt,594,transition proposal
+2,18,71493982,leap,623431,event proposal
+2,18,71493980,rebuilt,704,transition proposal
+2,18,71493981,original,574,transition proposal
+2,19,71493990,rebuilt,658,transition proposal
+2,19,71493991,original,640,transition proposal
+2,19,71493992,leap,622932,event proposal
+2,20,71494001,original,678,transition proposal
+2,20,71494002,leap,625128,event proposal
+2,20,71494000,rebuilt,687,transition proposal
+2,21,71494012,leap,622768,event proposal
+2,21,71494010,rebuilt,662,transition proposal
+2,21,71494011,original,666,transition proposal
+2,22,71494020,rebuilt,620,transition proposal
+2,22,71494021,original,711,transition proposal
+2,22,71494022,leap,623502,event proposal
+2,23,71494031,original,626,transition proposal
+2,23,71494032,leap,624188,event proposal
+2,23,71494030,rebuilt,655,transition proposal
+3,0,71593800,rebuilt,683,transition proposal
+3,0,71593801,original,701,transition proposal
+3,0,71593802,leap,681312,event proposal
+3,1,71593811,original,726,transition proposal
+3,1,71593812,leap,683382,event proposal
+3,1,71593810,rebuilt,713,transition proposal
+3,2,71593822,leap,681320,event proposal
+3,2,71593820,rebuilt,738,transition proposal
+3,2,71593821,original,686,transition proposal
+3,3,71593830,rebuilt,716,transition proposal
+3,3,71593831,original,774,transition proposal
+3,3,71593832,leap,679164,event proposal
+3,4,71593841,original,746,transition proposal
+3,4,71593842,leap,681275,event proposal
+3,4,71593840,rebuilt,706,transition proposal
+3,5,71593852,leap,679259,event proposal
+3,5,71593850,rebuilt,711,transition proposal
+3,5,71593851,original,728,transition proposal
+3,6,71593860,rebuilt,756,transition proposal
+3,6,71593861,original,723,transition proposal
+3,6,71593862,leap,679884,event proposal
+3,7,71593871,original,706,transition proposal
+3,7,71593872,leap,681018,event proposal
+3,7,71593870,rebuilt,712,transition proposal
+3,8,71593882,leap,679893,event proposal
+3,8,71593880,rebuilt,728,transition proposal
+3,8,71593881,original,723,transition proposal
+3,9,71593890,rebuilt,721,transition proposal
+3,9,71593891,original,671,transition proposal
+3,9,71593892,leap,681423,event proposal
+3,10,71593901,original,691,transition proposal
+3,10,71593902,leap,681177,event proposal
+3,10,71593900,rebuilt,739,transition proposal
+3,11,71593912,leap,681274,event proposal
+3,11,71593910,rebuilt,718,transition proposal
+3,11,71593911,original,723,transition proposal
+3,12,71593920,rebuilt,724,transition proposal
+3,12,71593921,original,743,transition proposal
+3,12,71593922,leap,679068,event proposal
+3,13,71593931,original,743,transition proposal
+3,13,71593932,leap,681160,event proposal
+3,13,71593930,rebuilt,762,transition proposal
+3,14,71593942,leap,682961,event proposal
+3,14,71593940,rebuilt,698,transition proposal
+3,14,71593941,original,751,transition proposal
+3,15,71593950,rebuilt,762,transition proposal
+3,15,71593951,original,748,transition proposal
+3,15,71593952,leap,682419,event proposal
+3,16,71593961,original,708,transition proposal
+3,16,71593962,leap,682940,event proposal
+3,16,71593960,rebuilt,723,transition proposal
+3,17,71593972,leap,679248,event proposal
+3,17,71593970,rebuilt,701,transition proposal
+3,17,71593971,original,745,transition proposal
+3,18,71593980,rebuilt,727,transition proposal
+3,18,71593981,original,725,transition proposal
+3,18,71593982,leap,682032,event proposal
+3,19,71593991,original,733,transition proposal
+3,19,71593992,leap,680174,event proposal
+3,19,71593990,rebuilt,666,transition proposal
+3,20,71594002,leap,680641,event proposal
+3,20,71594000,rebuilt,728,transition proposal
+3,20,71594001,original,732,transition proposal
+3,21,71594010,rebuilt,728,transition proposal
+3,21,71594011,original,737,transition proposal
+3,21,71594012,leap,680319,event proposal
+3,22,71594021,original,672,transition proposal
+3,22,71594022,leap,680645,event proposal
+3,22,71594020,rebuilt,730,transition proposal
+3,23,71594032,leap,676353,event proposal
+3,23,71594030,rebuilt,710,transition proposal
+3,23,71594031,original,686,transition proposal
+4,0,71693800,rebuilt,883,transition proposal
+4,0,71693801,original,844,transition proposal
+4,0,71693802,leap,791918,event proposal
+4,0,71693803,shear,27,outer shear proposal
+4,1,71693811,original,862,transition proposal
+4,1,71693812,leap,791844,event proposal
+4,1,71693813,shear,25,outer shear proposal
+4,1,71693810,rebuilt,848,transition proposal
+4,2,71693822,leap,794913,event proposal
+4,2,71693823,shear,30,outer shear proposal
+4,2,71693820,rebuilt,898,transition proposal
+4,2,71693821,original,872,transition proposal
+4,3,71693833,shear,18,outer shear proposal
+4,3,71693830,rebuilt,843,transition proposal
+4,3,71693831,original,892,transition proposal
+4,3,71693832,leap,795741,event proposal
+4,4,71693840,rebuilt,861,transition proposal
+4,4,71693841,original,871,transition proposal
+4,4,71693842,leap,794425,event proposal
+4,4,71693843,shear,14,outer shear proposal
+4,5,71693851,original,935,transition proposal
+4,5,71693852,leap,796761,event proposal
+4,5,71693853,shear,20,outer shear proposal
+4,5,71693850,rebuilt,858,transition proposal
+4,6,71693862,leap,796013,event proposal
+4,6,71693863,shear,28,outer shear proposal
+4,6,71693860,rebuilt,841,transition proposal
+4,6,71693861,original,883,transition proposal
+4,7,71693873,shear,27,outer shear proposal
+4,7,71693870,rebuilt,799,transition proposal
+4,7,71693871,original,864,transition proposal
+4,7,71693872,leap,797680,event proposal
+4,8,71693880,rebuilt,892,transition proposal
+4,8,71693881,original,875,transition proposal
+4,8,71693882,leap,796000,event proposal
+4,8,71693883,shear,25,outer shear proposal
+4,9,71693891,original,811,transition proposal
+4,9,71693892,leap,796844,event proposal
+4,9,71693893,shear,24,outer shear proposal
+4,9,71693890,rebuilt,826,transition proposal
+4,10,71693902,leap,794477,event proposal
+4,10,71693903,shear,24,outer shear proposal
+4,10,71693900,rebuilt,853,transition proposal
+4,10,71693901,original,909,transition proposal
+4,11,71693913,shear,18,outer shear proposal
+4,11,71693910,rebuilt,844,transition proposal
+4,11,71693911,original,909,transition proposal
+4,11,71693912,leap,795792,event proposal
+4,12,71693920,rebuilt,857,transition proposal
+4,12,71693921,original,830,transition proposal
+4,12,71693922,leap,794142,event proposal
+4,12,71693923,shear,14,outer shear proposal
+4,13,71693931,original,853,transition proposal
+4,13,71693932,leap,794331,event proposal
+4,13,71693933,shear,28,outer shear proposal
+4,13,71693930,rebuilt,868,transition proposal
+4,14,71693942,leap,791996,event proposal
+4,14,71693943,shear,22,outer shear proposal
+4,14,71693940,rebuilt,859,transition proposal
+4,14,71693941,original,835,transition proposal
+4,15,71693953,shear,19,outer shear proposal
+4,15,71693950,rebuilt,830,transition proposal
+4,15,71693951,original,884,transition proposal
+4,15,71693952,leap,794202,event proposal
+4,16,71693960,rebuilt,841,transition proposal
+4,16,71693961,original,842,transition proposal
+4,16,71693962,leap,794520,event proposal
+4,16,71693963,shear,20,outer shear proposal
+4,17,71693971,original,829,transition proposal
+4,17,71693972,leap,797364,event proposal
+4,17,71693973,shear,28,outer shear proposal
+4,17,71693970,rebuilt,882,transition proposal
+4,18,71693982,leap,794699,event proposal
+4,18,71693983,shear,19,outer shear proposal
+4,18,71693980,rebuilt,880,transition proposal
+4,18,71693981,original,814,transition proposal
+4,19,71693993,shear,27,outer shear proposal
+4,19,71693990,rebuilt,871,transition proposal
+4,19,71693991,original,830,transition proposal
+4,19,71693992,leap,793347,event proposal
+4,20,71694000,rebuilt,835,transition proposal
+4,20,71694001,original,819,transition proposal
+4,20,71694002,leap,793569,event proposal
+4,20,71694003,shear,20,outer shear proposal
+4,21,71694011,original,931,transition proposal
+4,21,71694012,leap,794109,event proposal
+4,21,71694013,shear,23,outer shear proposal
+4,21,71694010,rebuilt,870,transition proposal
+4,22,71694022,leap,796749,event proposal
+4,22,71694023,shear,29,outer shear proposal
+4,22,71694020,rebuilt,872,transition proposal
+4,22,71694021,original,812,transition proposal
+4,23,71694033,shear,19,outer shear proposal
+4,23,71694030,rebuilt,845,transition proposal
+4,23,71694031,original,846,transition proposal
+4,23,71694032,leap,794996,event proposal
+5,0,71793802,leap,84,event proposal
+5,0,71793800,rebuilt,502,transition proposal
+5,1,71793810,rebuilt,497,transition proposal
+5,1,71793812,leap,119,event proposal
+5,2,71793822,leap,59,event proposal
+5,2,71793820,rebuilt,527,transition proposal
+5,3,71793830,rebuilt,497,transition proposal
+5,3,71793832,leap,86,event proposal
+5,4,71793842,leap,74,event proposal
+5,4,71793840,rebuilt,502,transition proposal
+5,5,71793850,rebuilt,513,transition proposal
+5,5,71793852,leap,92,event proposal
+5,6,71793862,leap,90,event proposal
+5,6,71793860,rebuilt,503,transition proposal
+5,7,71793870,rebuilt,570,transition proposal
+5,7,71793872,leap,78,event proposal
+5,8,71793882,leap,92,event proposal
+5,8,71793880,rebuilt,553,transition proposal
+5,9,71793890,rebuilt,548,transition proposal
+5,9,71793892,leap,100,event proposal
+5,10,71793902,leap,101,event proposal
+5,10,71793900,rebuilt,530,transition proposal
+5,11,71793910,rebuilt,543,transition proposal
+5,11,71793912,leap,102,event proposal
+5,12,71793922,leap,98,event proposal
+5,12,71793920,rebuilt,535,transition proposal
+5,13,71793930,rebuilt,461,transition proposal
+5,13,71793932,leap,112,event proposal
+5,14,71793942,leap,71,event proposal
+5,14,71793940,rebuilt,561,transition proposal
+5,15,71793950,rebuilt,562,transition proposal
+5,15,71793952,leap,94,event proposal
+6,0,71893800,rebuilt,654,transition proposal
+6,0,71893802,leap,136,event proposal
+6,1,71893812,leap,108,event proposal
+6,1,71893810,rebuilt,653,transition proposal
+6,2,71893820,rebuilt,667,transition proposal
+6,2,71893822,leap,112,event proposal
+6,3,71893832,leap,83,event proposal
+6,3,71893830,rebuilt,709,transition proposal
+6,4,71893840,rebuilt,634,transition proposal
+6,4,71893842,leap,103,event proposal
+6,5,71893852,leap,100,event proposal
+6,5,71893850,rebuilt,665,transition proposal
+6,6,71893860,rebuilt,673,transition proposal
+6,6,71893862,leap,115,event proposal
+6,7,71893872,leap,125,event proposal
+6,7,71893870,rebuilt,693,transition proposal
+6,8,71893880,rebuilt,651,transition proposal
+6,8,71893882,leap,69,event proposal
+6,9,71893892,leap,130,event proposal
+6,9,71893890,rebuilt,666,transition proposal
+6,10,71893900,rebuilt,666,transition proposal
+6,10,71893902,leap,141,event proposal
+6,11,71893912,leap,149,event proposal
+6,11,71893910,rebuilt,665,transition proposal
+6,12,71893920,rebuilt,612,transition proposal
+6,12,71893922,leap,124,event proposal
+6,13,71893932,leap,107,event proposal
+6,13,71893930,rebuilt,631,transition proposal
+6,14,71893940,rebuilt,662,transition proposal
+6,14,71893942,leap,120,event proposal
+6,15,71893952,leap,119,event proposal
+6,15,71893950,rebuilt,624,transition proposal
+7,0,71993802,leap,124,event proposal
+7,0,71993800,rebuilt,733,transition proposal
+7,1,71993810,rebuilt,651,transition proposal
+7,1,71993812,leap,112,event proposal
+7,2,71993822,leap,99,event proposal
+7,2,71993820,rebuilt,756,transition proposal
+7,3,71993830,rebuilt,699,transition proposal
+7,3,71993832,leap,121,event proposal
+7,4,71993842,leap,172,event proposal
+7,4,71993840,rebuilt,749,transition proposal
+7,5,71993850,rebuilt,674,transition proposal
+7,5,71993852,leap,100,event proposal
+7,6,71993862,leap,101,event proposal
+7,6,71993860,rebuilt,741,transition proposal
+7,7,71993870,rebuilt,708,transition proposal
+7,7,71993872,leap,150,event proposal
+7,8,71993882,leap,145,event proposal
+7,8,71993880,rebuilt,708,transition proposal
+7,9,71993890,rebuilt,741,transition proposal
+7,9,71993892,leap,105,event proposal
+7,10,71993902,leap,129,event proposal
+7,10,71993900,rebuilt,725,transition proposal
+7,11,71993910,rebuilt,747,transition proposal
+7,11,71993912,leap,137,event proposal
+7,12,71993922,leap,118,event proposal
+7,12,71993920,rebuilt,736,transition proposal
+7,13,71993930,rebuilt,697,transition proposal
+7,13,71993932,leap,141,event proposal
+7,14,71993942,leap,146,event proposal
+7,14,71993940,rebuilt,692,transition proposal
+7,15,71993950,rebuilt,677,transition proposal
+7,15,71993952,leap,113,event proposal
+8,0,72093800,rebuilt,534,transition proposal
+8,0,72093802,leap,4036,event proposal
+8,1,72093812,leap,3968,event proposal
+8,1,72093810,rebuilt,503,transition proposal
+8,2,72093820,rebuilt,503,transition proposal
+8,2,72093822,leap,4030,event proposal
+8,3,72093832,leap,4107,event proposal
+8,3,72093830,rebuilt,522,transition proposal
+8,4,72093840,rebuilt,537,transition proposal
+8,4,72093842,leap,3977,event proposal
+8,5,72093852,leap,3947,event proposal
+8,5,72093850,rebuilt,482,transition proposal
+8,6,72093860,rebuilt,518,transition proposal
+8,6,72093862,leap,3850,event proposal
+8,7,72093872,leap,4071,event proposal
+8,7,72093870,rebuilt,570,transition proposal
+8,8,72093880,rebuilt,543,transition proposal
+8,8,72093882,leap,4105,event proposal
+8,9,72093892,leap,3871,event proposal
+8,9,72093890,rebuilt,544,transition proposal
+8,10,72093900,rebuilt,566,transition proposal
+8,10,72093902,leap,4009,event proposal
+8,11,72093912,leap,4041,event proposal
+8,11,72093910,rebuilt,502,transition proposal
+8,12,72093920,rebuilt,560,transition proposal
+8,12,72093922,leap,3883,event proposal
+8,13,72093932,leap,3839,event proposal
+8,13,72093930,rebuilt,549,transition proposal
+8,14,72093940,rebuilt,533,transition proposal
+8,14,72093942,leap,3913,event proposal
+8,15,72093952,leap,3990,event proposal
+8,15,72093950,rebuilt,489,transition proposal
+9,0,72193802,leap,4983,event proposal
+9,0,72193800,rebuilt,664,transition proposal
+9,1,72193810,rebuilt,697,transition proposal
+9,1,72193812,leap,4855,event proposal
+9,2,72193822,leap,4856,event proposal
+9,2,72193820,rebuilt,648,transition proposal
+9,3,72193830,rebuilt,676,transition proposal
+9,3,72193832,leap,5089,event proposal
+9,4,72193842,leap,4757,event proposal
+9,4,72193840,rebuilt,694,transition proposal
+9,5,72193850,rebuilt,651,transition proposal
+9,5,72193852,leap,4848,event proposal
+9,6,72193862,leap,4984,event proposal
+9,6,72193860,rebuilt,656,transition proposal
+9,7,72193870,rebuilt,661,transition proposal
+9,7,72193872,leap,4851,event proposal
+9,8,72193882,leap,4691,event proposal
+9,8,72193880,rebuilt,641,transition proposal
+9,9,72193890,rebuilt,653,transition proposal
+9,9,72193892,leap,4874,event proposal
+9,10,72193902,leap,4962,event proposal
+9,10,72193900,rebuilt,686,transition proposal
+9,11,72193910,rebuilt,595,transition proposal
+9,11,72193912,leap,5001,event proposal
+9,12,72193922,leap,4739,event proposal
+9,12,72193920,rebuilt,647,transition proposal
+9,13,72193930,rebuilt,654,transition proposal
+9,13,72193932,leap,4880,event proposal
+9,14,72193942,leap,4801,event proposal
+9,14,72193940,rebuilt,641,transition proposal
+9,15,72193950,rebuilt,671,transition proposal
+9,15,72193952,leap,4852,event proposal
+10,0,72293800,rebuilt,730,transition proposal
+10,0,72293802,leap,5349,event proposal
+10,1,72293812,leap,5273,event proposal
+10,1,72293810,rebuilt,685,transition proposal
+10,2,72293820,rebuilt,683,transition proposal
+10,2,72293822,leap,5227,event proposal
+10,3,72293832,leap,5364,event proposal
+10,3,72293830,rebuilt,701,transition proposal
+10,4,72293840,rebuilt,744,transition proposal
+10,4,72293842,leap,5381,event proposal
+10,5,72293852,leap,5315,event proposal
+10,5,72293850,rebuilt,652,transition proposal
+10,6,72293860,rebuilt,728,transition proposal
+10,6,72293862,leap,5184,event proposal
+10,7,72293872,leap,5390,event proposal
+10,7,72293870,rebuilt,701,transition proposal
+10,8,72293880,rebuilt,709,transition proposal
+10,8,72293882,leap,5328,event proposal
+10,9,72293892,leap,5222,event proposal
+10,9,72293890,rebuilt,705,transition proposal
+10,10,72293900,rebuilt,682,transition proposal
+10,10,72293902,leap,5359,event proposal
+10,11,72293912,leap,5205,event proposal
+10,11,72293910,rebuilt,678,transition proposal
+10,12,72293920,rebuilt,712,transition proposal
+10,12,72293922,leap,5371,event proposal
+10,13,72293932,leap,5247,event proposal
+10,13,72293930,rebuilt,713,transition proposal
+10,14,72293940,rebuilt,685,transition proposal
+10,14,72293942,leap,5395,event proposal
+10,15,72293952,leap,5477,event proposal
+10,15,72293950,rebuilt,690,transition proposal
+11,0,72393802,leap,32274,event proposal
+11,0,72393800,rebuilt,505,transition proposal
+11,1,72393810,rebuilt,517,transition proposal
+11,1,72393812,leap,32071,event proposal
+11,2,72393822,leap,32301,event proposal
+11,2,72393820,rebuilt,550,transition proposal
+11,3,72393830,rebuilt,519,transition proposal
+11,3,72393832,leap,31701,event proposal
+11,4,72393842,leap,32080,event proposal
+11,4,72393840,rebuilt,501,transition proposal
+11,5,72393850,rebuilt,557,transition proposal
+11,5,72393852,leap,32185,event proposal
+11,6,72393862,leap,31853,event proposal
+11,6,72393860,rebuilt,515,transition proposal
+11,7,72393870,rebuilt,547,transition proposal
+11,7,72393872,leap,31673,event proposal
+11,8,72393882,leap,32302,event proposal
+11,8,72393880,rebuilt,517,transition proposal
+11,9,72393890,rebuilt,512,transition proposal
+11,9,72393892,leap,31768,event proposal
+11,10,72393902,leap,31776,event proposal
+11,10,72393900,rebuilt,512,transition proposal
+11,11,72393910,rebuilt,551,transition proposal
+11,11,72393912,leap,31870,event proposal
+11,12,72393922,leap,31597,event proposal
+11,12,72393920,rebuilt,492,transition proposal
+11,13,72393930,rebuilt,507,transition proposal
+11,13,72393932,leap,31591,event proposal
+11,14,72393942,leap,31728,event proposal
+11,14,72393940,rebuilt,503,transition proposal
+11,15,72393950,rebuilt,541,transition proposal
+11,15,72393952,leap,31729,event proposal
+12,0,72493800,rebuilt,639,transition proposal
+12,0,72493802,leap,39504,event proposal
+12,1,72493812,leap,38737,event proposal
+12,1,72493810,rebuilt,589,transition proposal
+12,2,72493820,rebuilt,664,transition proposal
+12,2,72493822,leap,39588,event proposal
+12,3,72493832,leap,38821,event proposal
+12,3,72493830,rebuilt,678,transition proposal
+12,4,72493840,rebuilt,668,transition proposal
+12,4,72493842,leap,38631,event proposal
+12,5,72493852,leap,38331,event proposal
+12,5,72493850,rebuilt,637,transition proposal
+12,6,72493860,rebuilt,692,transition proposal
+12,6,72493862,leap,39069,event proposal
+12,7,72493872,leap,38833,event proposal
+12,7,72493870,rebuilt,663,transition proposal
+12,8,72493880,rebuilt,568,transition proposal
+12,8,72493882,leap,39073,event proposal
+12,9,72493892,leap,39241,event proposal
+12,9,72493890,rebuilt,694,transition proposal
+12,10,72493900,rebuilt,633,transition proposal
+12,10,72493902,leap,39253,event proposal
+12,11,72493912,leap,38410,event proposal
+12,11,72493910,rebuilt,644,transition proposal
+12,12,72493920,rebuilt,611,transition proposal
+12,12,72493922,leap,38977,event proposal
+12,13,72493932,leap,39151,event proposal
+12,13,72493930,rebuilt,663,transition proposal
+12,14,72493940,rebuilt,692,transition proposal
+12,14,72493942,leap,39044,event proposal
+12,15,72493952,leap,39331,event proposal
+12,15,72493950,rebuilt,673,transition proposal
+13,0,72593802,leap,42075,event proposal
+13,0,72593800,rebuilt,640,transition proposal
+13,1,72593810,rebuilt,670,transition proposal
+13,1,72593812,leap,42046,event proposal
+13,2,72593822,leap,42749,event proposal
+13,2,72593820,rebuilt,756,transition proposal
+13,3,72593830,rebuilt,701,transition proposal
+13,3,72593832,leap,42705,event proposal
+13,4,72593842,leap,42674,event proposal
+13,4,72593840,rebuilt,767,transition proposal
+13,5,72593850,rebuilt,728,transition proposal
+13,5,72593852,leap,42039,event proposal
+13,6,72593862,leap,41979,event proposal
+13,6,72593860,rebuilt,710,transition proposal
+13,7,72593870,rebuilt,724,transition proposal
+13,7,72593872,leap,42032,event proposal
+13,8,72593882,leap,42583,event proposal
+13,8,72593880,rebuilt,742,transition proposal
+13,9,72593890,rebuilt,690,transition proposal
+13,9,72593892,leap,42119,event proposal
+13,10,72593902,leap,42466,event proposal
+13,10,72593900,rebuilt,681,transition proposal
+13,11,72593910,rebuilt,740,transition proposal
+13,11,72593912,leap,42314,event proposal
+13,12,72593922,leap,42660,event proposal
+13,12,72593920,rebuilt,734,transition proposal
+13,13,72593930,rebuilt,662,transition proposal
+13,13,72593932,leap,42303,event proposal
+13,14,72593942,leap,42879,event proposal
+13,14,72593940,rebuilt,688,transition proposal
+13,15,72593950,rebuilt,764,transition proposal
+13,15,72593952,leap,42686,event proposal
+14,0,72693800,rebuilt,234,transition proposal
+14,0,72693801,original,212,transition proposal
+14,1,72693811,original,261,transition proposal
+14,1,72693810,rebuilt,251,transition proposal
+14,2,72693820,rebuilt,264,transition proposal
+14,2,72693821,original,243,transition proposal
+14,3,72693831,original,260,transition proposal
+14,3,72693830,rebuilt,240,transition proposal
+14,4,72693840,rebuilt,272,transition proposal
+14,4,72693841,original,251,transition proposal
+14,5,72693851,original,241,transition proposal
+14,5,72693850,rebuilt,260,transition proposal
+14,6,72693860,rebuilt,278,transition proposal
+14,6,72693861,original,289,transition proposal
+14,7,72693871,original,285,transition proposal
+14,7,72693870,rebuilt,280,transition proposal
+14,8,72693880,rebuilt,268,transition proposal
+14,8,72693881,original,276,transition proposal
+14,9,72693891,original,272,transition proposal
+14,9,72693890,rebuilt,288,transition proposal
+14,10,72693900,rebuilt,281,transition proposal
+14,10,72693901,original,263,transition proposal
+14,11,72693911,original,254,transition proposal
+14,11,72693910,rebuilt,261,transition proposal
+14,12,72693920,rebuilt,233,transition proposal
+14,12,72693921,original,272,transition proposal
+14,13,72693931,original,286,transition proposal
+14,13,72693930,rebuilt,267,transition proposal
+14,14,72693940,rebuilt,250,transition proposal
+14,14,72693941,original,244,transition proposal
+14,15,72693951,original,264,transition proposal
+14,15,72693950,rebuilt,288,transition proposal
+14,16,72693960,rebuilt,278,transition proposal
+14,16,72693961,original,238,transition proposal
+14,17,72693971,original,286,transition proposal
+14,17,72693970,rebuilt,294,transition proposal
+14,18,72693980,rebuilt,248,transition proposal
+14,18,72693981,original,292,transition proposal
+14,19,72693991,original,281,transition proposal
+14,19,72693990,rebuilt,254,transition proposal
+14,20,72694000,rebuilt,266,transition proposal
+14,20,72694001,original,305,transition proposal
+14,21,72694011,original,259,transition proposal
+14,21,72694010,rebuilt,250,transition proposal
+14,22,72694020,rebuilt,268,transition proposal
+14,22,72694021,original,251,transition proposal
+14,23,72694031,original,275,transition proposal
+14,23,72694030,rebuilt,259,transition proposal
+14,24,72694040,rebuilt,293,transition proposal
+14,24,72694041,original,276,transition proposal
+14,25,72694051,original,254,transition proposal
+14,25,72694050,rebuilt,278,transition proposal
+14,26,72694060,rebuilt,277,transition proposal
+14,26,72694061,original,275,transition proposal
+14,27,72694071,original,261,transition proposal
+14,27,72694070,rebuilt,290,transition proposal
+14,28,72694080,rebuilt,290,transition proposal
+14,28,72694081,original,279,transition proposal
+14,29,72694091,original,293,transition proposal
+14,29,72694090,rebuilt,266,transition proposal
+14,30,72694100,rebuilt,261,transition proposal
+14,30,72694101,original,249,transition proposal
+14,31,72694111,original,252,transition proposal
+14,31,72694110,rebuilt,243,transition proposal
+14,32,72694120,rebuilt,281,transition proposal
+14,32,72694121,original,261,transition proposal
+14,33,72694131,original,251,transition proposal
+14,33,72694130,rebuilt,268,transition proposal
+14,34,72694140,rebuilt,287,transition proposal
+14,34,72694141,original,251,transition proposal
+14,35,72694151,original,260,transition proposal
+14,35,72694150,rebuilt,280,transition proposal
+14,36,72694160,rebuilt,253,transition proposal
+14,36,72694161,original,239,transition proposal
+14,37,72694171,original,285,transition proposal
+14,37,72694170,rebuilt,277,transition proposal
+14,38,72694180,rebuilt,253,transition proposal
+14,38,72694181,original,273,transition proposal
+14,39,72694191,original,258,transition proposal
+14,39,72694190,rebuilt,278,transition proposal
+14,40,72694200,rebuilt,266,transition proposal
+14,40,72694201,original,266,transition proposal
+14,41,72694211,original,258,transition proposal
+14,41,72694210,rebuilt,270,transition proposal
+14,42,72694220,rebuilt,263,transition proposal
+14,42,72694221,original,292,transition proposal
+14,43,72694231,original,270,transition proposal
+14,43,72694230,rebuilt,251,transition proposal
+14,44,72694240,rebuilt,261,transition proposal
+14,44,72694241,original,259,transition proposal
+14,45,72694251,original,250,transition proposal
+14,45,72694250,rebuilt,260,transition proposal
+14,46,72694260,rebuilt,273,transition proposal
+14,46,72694261,original,268,transition proposal
+14,47,72694271,original,309,transition proposal
+14,47,72694270,rebuilt,254,transition proposal
+14,48,72694280,rebuilt,265,transition proposal
+14,48,72694281,original,271,transition proposal
+14,49,72694291,original,282,transition proposal
+14,49,72694290,rebuilt,260,transition proposal
+14,50,72694300,rebuilt,289,transition proposal
+14,50,72694301,original,277,transition proposal
+14,51,72694311,original,269,transition proposal
+14,51,72694310,rebuilt,284,transition proposal
+14,52,72694320,rebuilt,259,transition proposal
+14,52,72694321,original,239,transition proposal
+14,53,72694331,original,235,transition proposal
+14,53,72694330,rebuilt,244,transition proposal
+14,54,72694340,rebuilt,262,transition proposal
+14,54,72694341,original,237,transition proposal
+14,55,72694351,original,260,transition proposal
+14,55,72694350,rebuilt,271,transition proposal
+14,56,72694360,rebuilt,261,transition proposal
+14,56,72694361,original,275,transition proposal
+14,57,72694371,original,250,transition proposal
+14,57,72694370,rebuilt,264,transition proposal
+14,58,72694380,rebuilt,254,transition proposal
+14,58,72694381,original,272,transition proposal
+14,59,72694391,original,259,transition proposal
+14,59,72694390,rebuilt,276,transition proposal
+14,60,72694400,rebuilt,238,transition proposal
+14,60,72694401,original,286,transition proposal
+14,61,72694411,original,246,transition proposal
+14,61,72694410,rebuilt,265,transition proposal
+14,62,72694420,rebuilt,283,transition proposal
+14,62,72694421,original,271,transition proposal
+14,63,72694431,original,290,transition proposal
+14,63,72694430,rebuilt,259,transition proposal
+15,0,72793801,original,284,transition proposal
+15,0,72793800,rebuilt,341,transition proposal
+15,1,72793810,rebuilt,304,transition proposal
+15,1,72793811,original,323,transition proposal
+15,2,72793821,original,321,transition proposal
+15,2,72793820,rebuilt,316,transition proposal
+15,3,72793830,rebuilt,289,transition proposal
+15,3,72793831,original,303,transition proposal
+15,4,72793841,original,291,transition proposal
+15,4,72793840,rebuilt,322,transition proposal
+15,5,72793850,rebuilt,291,transition proposal
+15,5,72793851,original,326,transition proposal
+15,6,72793861,original,296,transition proposal
+15,6,72793860,rebuilt,293,transition proposal
+15,7,72793870,rebuilt,295,transition proposal
+15,7,72793871,original,307,transition proposal
+15,8,72793881,original,296,transition proposal
+15,8,72793880,rebuilt,289,transition proposal
+15,9,72793890,rebuilt,293,transition proposal
+15,9,72793891,original,306,transition proposal
+15,10,72793901,original,326,transition proposal
+15,10,72793900,rebuilt,288,transition proposal
+15,11,72793910,rebuilt,295,transition proposal
+15,11,72793911,original,332,transition proposal
+15,12,72793921,original,281,transition proposal
+15,12,72793920,rebuilt,319,transition proposal
+15,13,72793930,rebuilt,372,transition proposal
+15,13,72793931,original,295,transition proposal
+15,14,72793941,original,319,transition proposal
+15,14,72793940,rebuilt,314,transition proposal
+15,15,72793950,rebuilt,282,transition proposal
+15,15,72793951,original,300,transition proposal
+15,16,72793961,original,342,transition proposal
+15,16,72793960,rebuilt,307,transition proposal
+15,17,72793970,rebuilt,299,transition proposal
+15,17,72793971,original,289,transition proposal
+15,18,72793981,original,319,transition proposal
+15,18,72793980,rebuilt,319,transition proposal
+15,19,72793990,rebuilt,319,transition proposal
+15,19,72793991,original,288,transition proposal
+15,20,72794001,original,314,transition proposal
+15,20,72794000,rebuilt,351,transition proposal
+15,21,72794010,rebuilt,319,transition proposal
+15,21,72794011,original,289,transition proposal
+15,22,72794021,original,267,transition proposal
+15,22,72794020,rebuilt,270,transition proposal
+15,23,72794030,rebuilt,328,transition proposal
+15,23,72794031,original,308,transition proposal
+15,24,72794041,original,332,transition proposal
+15,24,72794040,rebuilt,315,transition proposal
+15,25,72794050,rebuilt,337,transition proposal
+15,25,72794051,original,323,transition proposal
+15,26,72794061,original,297,transition proposal
+15,26,72794060,rebuilt,311,transition proposal
+15,27,72794070,rebuilt,286,transition proposal
+15,27,72794071,original,285,transition proposal
+15,28,72794081,original,283,transition proposal
+15,28,72794080,rebuilt,309,transition proposal
+15,29,72794090,rebuilt,334,transition proposal
+15,29,72794091,original,312,transition proposal
+15,30,72794101,original,302,transition proposal
+15,30,72794100,rebuilt,314,transition proposal
+15,31,72794110,rebuilt,295,transition proposal
+15,31,72794111,original,281,transition proposal
+15,32,72794121,original,294,transition proposal
+15,32,72794120,rebuilt,276,transition proposal
+15,33,72794130,rebuilt,304,transition proposal
+15,33,72794131,original,310,transition proposal
+15,34,72794141,original,298,transition proposal
+15,34,72794140,rebuilt,301,transition proposal
+15,35,72794150,rebuilt,302,transition proposal
+15,35,72794151,original,298,transition proposal
+15,36,72794161,original,283,transition proposal
+15,36,72794160,rebuilt,299,transition proposal
+15,37,72794170,rebuilt,319,transition proposal
+15,37,72794171,original,272,transition proposal
+15,38,72794181,original,302,transition proposal
+15,38,72794180,rebuilt,320,transition proposal
+15,39,72794190,rebuilt,298,transition proposal
+15,39,72794191,original,290,transition proposal
+15,40,72794201,original,327,transition proposal
+15,40,72794200,rebuilt,274,transition proposal
+15,41,72794210,rebuilt,303,transition proposal
+15,41,72794211,original,301,transition proposal
+15,42,72794221,original,323,transition proposal
+15,42,72794220,rebuilt,311,transition proposal
+15,43,72794230,rebuilt,308,transition proposal
+15,43,72794231,original,305,transition proposal
+15,44,72794241,original,290,transition proposal
+15,44,72794240,rebuilt,312,transition proposal
+15,45,72794250,rebuilt,297,transition proposal
+15,45,72794251,original,322,transition proposal
+15,46,72794261,original,329,transition proposal
+15,46,72794260,rebuilt,299,transition proposal
+15,47,72794270,rebuilt,296,transition proposal
+15,47,72794271,original,290,transition proposal
+15,48,72794281,original,299,transition proposal
+15,48,72794280,rebuilt,285,transition proposal
+15,49,72794290,rebuilt,279,transition proposal
+15,49,72794291,original,304,transition proposal
+15,50,72794301,original,296,transition proposal
+15,50,72794300,rebuilt,322,transition proposal
+15,51,72794310,rebuilt,315,transition proposal
+15,51,72794311,original,315,transition proposal
+15,52,72794321,original,277,transition proposal
+15,52,72794320,rebuilt,301,transition proposal
+15,53,72794330,rebuilt,284,transition proposal
+15,53,72794331,original,322,transition proposal
+15,54,72794341,original,307,transition proposal
+15,54,72794340,rebuilt,292,transition proposal
+15,55,72794350,rebuilt,281,transition proposal
+15,55,72794351,original,276,transition proposal
+15,56,72794361,original,286,transition proposal
+15,56,72794360,rebuilt,301,transition proposal
+15,57,72794370,rebuilt,272,transition proposal
+15,57,72794371,original,316,transition proposal
+15,58,72794381,original,312,transition proposal
+15,58,72794380,rebuilt,304,transition proposal
+15,59,72794390,rebuilt,285,transition proposal
+15,59,72794391,original,319,transition proposal
+15,60,72794401,original,301,transition proposal
+15,60,72794400,rebuilt,325,transition proposal
+15,61,72794410,rebuilt,277,transition proposal
+15,61,72794411,original,307,transition proposal
+15,62,72794421,original,283,transition proposal
+15,62,72794420,rebuilt,317,transition proposal
+15,63,72794430,rebuilt,313,transition proposal
+15,63,72794431,original,294,transition proposal
+16,0,72893800,rebuilt,393,transition proposal
+16,0,72893801,original,367,transition proposal
+16,1,72893811,original,398,transition proposal
+16,1,72893810,rebuilt,350,transition proposal
+16,2,72893820,rebuilt,371,transition proposal
+16,2,72893821,original,397,transition proposal
+16,3,72893831,original,394,transition proposal
+16,3,72893830,rebuilt,384,transition proposal
+16,4,72893840,rebuilt,356,transition proposal
+16,4,72893841,original,378,transition proposal
+16,5,72893851,original,362,transition proposal
+16,5,72893850,rebuilt,375,transition proposal
+16,6,72893860,rebuilt,395,transition proposal
+16,6,72893861,original,385,transition proposal
+16,7,72893871,original,363,transition proposal
+16,7,72893870,rebuilt,376,transition proposal
+16,8,72893880,rebuilt,386,transition proposal
+16,8,72893881,original,375,transition proposal
+16,9,72893891,original,370,transition proposal
+16,9,72893890,rebuilt,402,transition proposal
+16,10,72893900,rebuilt,372,transition proposal
+16,10,72893901,original,366,transition proposal
+16,11,72893911,original,372,transition proposal
+16,11,72893910,rebuilt,357,transition proposal
+16,12,72893920,rebuilt,406,transition proposal
+16,12,72893921,original,406,transition proposal
+16,13,72893931,original,385,transition proposal
+16,13,72893930,rebuilt,393,transition proposal
+16,14,72893940,rebuilt,401,transition proposal
+16,14,72893941,original,384,transition proposal
+16,15,72893951,original,378,transition proposal
+16,15,72893950,rebuilt,358,transition proposal
+16,16,72893960,rebuilt,354,transition proposal
+16,16,72893961,original,392,transition proposal
+16,17,72893971,original,392,transition proposal
+16,17,72893970,rebuilt,363,transition proposal
+16,18,72893980,rebuilt,345,transition proposal
+16,18,72893981,original,370,transition proposal
+16,19,72893991,original,338,transition proposal
+16,19,72893990,rebuilt,338,transition proposal
+16,20,72894000,rebuilt,375,transition proposal
+16,20,72894001,original,382,transition proposal
+16,21,72894011,original,362,transition proposal
+16,21,72894010,rebuilt,393,transition proposal
+16,22,72894020,rebuilt,410,transition proposal
+16,22,72894021,original,411,transition proposal
+16,23,72894031,original,363,transition proposal
+16,23,72894030,rebuilt,406,transition proposal
+16,24,72894040,rebuilt,350,transition proposal
+16,24,72894041,original,358,transition proposal
+16,25,72894051,original,383,transition proposal
+16,25,72894050,rebuilt,384,transition proposal
+16,26,72894060,rebuilt,372,transition proposal
+16,26,72894061,original,375,transition proposal
+16,27,72894071,original,332,transition proposal
+16,27,72894070,rebuilt,381,transition proposal
+16,28,72894080,rebuilt,371,transition proposal
+16,28,72894081,original,363,transition proposal
+16,29,72894091,original,357,transition proposal
+16,29,72894090,rebuilt,342,transition proposal
+16,30,72894100,rebuilt,392,transition proposal
+16,30,72894101,original,421,transition proposal
+16,31,72894111,original,383,transition proposal
+16,31,72894110,rebuilt,389,transition proposal
+16,32,72894120,rebuilt,389,transition proposal
+16,32,72894121,original,401,transition proposal
+16,33,72894131,original,415,transition proposal
+16,33,72894130,rebuilt,386,transition proposal
+16,34,72894140,rebuilt,414,transition proposal
+16,34,72894141,original,355,transition proposal
+16,35,72894151,original,385,transition proposal
+16,35,72894150,rebuilt,346,transition proposal
+16,36,72894160,rebuilt,372,transition proposal
+16,36,72894161,original,389,transition proposal
+16,37,72894171,original,381,transition proposal
+16,37,72894170,rebuilt,394,transition proposal
+16,38,72894180,rebuilt,409,transition proposal
+16,38,72894181,original,359,transition proposal
+16,39,72894191,original,402,transition proposal
+16,39,72894190,rebuilt,377,transition proposal
+16,40,72894200,rebuilt,366,transition proposal
+16,40,72894201,original,332,transition proposal
+16,41,72894211,original,376,transition proposal
+16,41,72894210,rebuilt,381,transition proposal
+16,42,72894220,rebuilt,369,transition proposal
+16,42,72894221,original,368,transition proposal
+16,43,72894231,original,373,transition proposal
+16,43,72894230,rebuilt,370,transition proposal
+16,44,72894240,rebuilt,385,transition proposal
+16,44,72894241,original,355,transition proposal
+16,45,72894251,original,388,transition proposal
+16,45,72894250,rebuilt,407,transition proposal
+16,46,72894260,rebuilt,395,transition proposal
+16,46,72894261,original,407,transition proposal
+16,47,72894271,original,360,transition proposal
+16,47,72894270,rebuilt,426,transition proposal
+16,48,72894280,rebuilt,390,transition proposal
+16,48,72894281,original,410,transition proposal
+16,49,72894291,original,373,transition proposal
+16,49,72894290,rebuilt,364,transition proposal
+16,50,72894300,rebuilt,411,transition proposal
+16,50,72894301,original,397,transition proposal
+16,51,72894311,original,366,transition proposal
+16,51,72894310,rebuilt,406,transition proposal
+16,52,72894320,rebuilt,352,transition proposal
+16,52,72894321,original,372,transition proposal
+16,53,72894331,original,369,transition proposal
+16,53,72894330,rebuilt,395,transition proposal
+16,54,72894340,rebuilt,427,transition proposal
+16,54,72894341,original,350,transition proposal
+16,55,72894351,original,411,transition proposal
+16,55,72894350,rebuilt,374,transition proposal
+16,56,72894360,rebuilt,364,transition proposal
+16,56,72894361,original,343,transition proposal
+16,57,72894371,original,393,transition proposal
+16,57,72894370,rebuilt,382,transition proposal
+16,58,72894380,rebuilt,380,transition proposal
+16,58,72894381,original,371,transition proposal
+16,59,72894391,original,359,transition proposal
+16,59,72894390,rebuilt,378,transition proposal
+16,60,72894400,rebuilt,377,transition proposal
+16,60,72894401,original,378,transition proposal
+16,61,72894411,original,351,transition proposal
+16,61,72894410,rebuilt,380,transition proposal
+16,62,72894420,rebuilt,335,transition proposal
+16,62,72894421,original,377,transition proposal
+16,63,72894431,original,365,transition proposal
+16,63,72894430,rebuilt,369,transition proposal
+17,0,72993801,original,434,transition proposal
+17,0,72993800,rebuilt,386,transition proposal
+17,1,72993810,rebuilt,456,transition proposal
+17,1,72993811,original,434,transition proposal
+17,2,72993821,original,443,transition proposal
+17,2,72993820,rebuilt,421,transition proposal
+17,3,72993830,rebuilt,440,transition proposal
+17,3,72993831,original,413,transition proposal
+17,4,72993841,original,434,transition proposal
+17,4,72993840,rebuilt,393,transition proposal
+17,5,72993850,rebuilt,438,transition proposal
+17,5,72993851,original,445,transition proposal
+17,6,72993861,original,448,transition proposal
+17,6,72993860,rebuilt,478,transition proposal
+17,7,72993870,rebuilt,435,transition proposal
+17,7,72993871,original,409,transition proposal
+17,8,72993881,original,416,transition proposal
+17,8,72993880,rebuilt,440,transition proposal
+17,9,72993890,rebuilt,400,transition proposal
+17,9,72993891,original,433,transition proposal
+17,10,72993901,original,415,transition proposal
+17,10,72993900,rebuilt,430,transition proposal
+17,11,72993910,rebuilt,403,transition proposal
+17,11,72993911,original,390,transition proposal
+17,12,72993921,original,424,transition proposal
+17,12,72993920,rebuilt,378,transition proposal
+17,13,72993930,rebuilt,430,transition proposal
+17,13,72993931,original,425,transition proposal
+17,14,72993941,original,399,transition proposal
+17,14,72993940,rebuilt,413,transition proposal
+17,15,72993950,rebuilt,404,transition proposal
+17,15,72993951,original,423,transition proposal
+17,16,72993961,original,444,transition proposal
+17,16,72993960,rebuilt,433,transition proposal
+17,17,72993970,rebuilt,449,transition proposal
+17,17,72993971,original,390,transition proposal
+17,18,72993981,original,402,transition proposal
+17,18,72993980,rebuilt,383,transition proposal
+17,19,72993990,rebuilt,405,transition proposal
+17,19,72993991,original,438,transition proposal
+17,20,72994001,original,421,transition proposal
+17,20,72994000,rebuilt,415,transition proposal
+17,21,72994010,rebuilt,405,transition proposal
+17,21,72994011,original,400,transition proposal
+17,22,72994021,original,381,transition proposal
+17,22,72994020,rebuilt,461,transition proposal
+17,23,72994030,rebuilt,395,transition proposal
+17,23,72994031,original,427,transition proposal
+17,24,72994041,original,436,transition proposal
+17,24,72994040,rebuilt,427,transition proposal
+17,25,72994050,rebuilt,482,transition proposal
+17,25,72994051,original,450,transition proposal
+17,26,72994061,original,458,transition proposal
+17,26,72994060,rebuilt,419,transition proposal
+17,27,72994070,rebuilt,478,transition proposal
+17,27,72994071,original,389,transition proposal
+17,28,72994081,original,425,transition proposal
+17,28,72994080,rebuilt,436,transition proposal
+17,29,72994090,rebuilt,458,transition proposal
+17,29,72994091,original,397,transition proposal
+17,30,72994101,original,402,transition proposal
+17,30,72994100,rebuilt,427,transition proposal
+17,31,72994110,rebuilt,438,transition proposal
+17,31,72994111,original,412,transition proposal
+17,32,72994121,original,391,transition proposal
+17,32,72994120,rebuilt,406,transition proposal
+17,33,72994130,rebuilt,420,transition proposal
+17,33,72994131,original,383,transition proposal
+17,34,72994141,original,407,transition proposal
+17,34,72994140,rebuilt,385,transition proposal
+17,35,72994150,rebuilt,437,transition proposal
+17,35,72994151,original,407,transition proposal
+17,36,72994161,original,419,transition proposal
+17,36,72994160,rebuilt,387,transition proposal
+17,37,72994170,rebuilt,410,transition proposal
+17,37,72994171,original,444,transition proposal
+17,38,72994181,original,423,transition proposal
+17,38,72994180,rebuilt,401,transition proposal
+17,39,72994190,rebuilt,457,transition proposal
+17,39,72994191,original,399,transition proposal
+17,40,72994201,original,422,transition proposal
+17,40,72994200,rebuilt,439,transition proposal
+17,41,72994210,rebuilt,483,transition proposal
+17,41,72994211,original,463,transition proposal
+17,42,72994221,original,407,transition proposal
+17,42,72994220,rebuilt,437,transition proposal
+17,43,72994230,rebuilt,373,transition proposal
+17,43,72994231,original,428,transition proposal
+17,44,72994241,original,411,transition proposal
+17,44,72994240,rebuilt,420,transition proposal
+17,45,72994250,rebuilt,408,transition proposal
+17,45,72994251,original,354,transition proposal
+17,46,72994261,original,416,transition proposal
+17,46,72994260,rebuilt,397,transition proposal
+17,47,72994270,rebuilt,397,transition proposal
+17,47,72994271,original,372,transition proposal
+17,48,72994281,original,430,transition proposal
+17,48,72994280,rebuilt,471,transition proposal
+17,49,72994290,rebuilt,408,transition proposal
+17,49,72994291,original,423,transition proposal
+17,50,72994301,original,443,transition proposal
+17,50,72994300,rebuilt,403,transition proposal
+17,51,72994310,rebuilt,375,transition proposal
+17,51,72994311,original,444,transition proposal
+17,52,72994321,original,387,transition proposal
+17,52,72994320,rebuilt,411,transition proposal
+17,53,72994330,rebuilt,417,transition proposal
+17,53,72994331,original,464,transition proposal
+17,54,72994341,original,425,transition proposal
+17,54,72994340,rebuilt,461,transition proposal
+17,55,72994350,rebuilt,422,transition proposal
+17,55,72994351,original,405,transition proposal
+17,56,72994361,original,370,transition proposal
+17,56,72994360,rebuilt,441,transition proposal
+17,57,72994370,rebuilt,417,transition proposal
+17,57,72994371,original,441,transition proposal
+17,58,72994381,original,404,transition proposal
+17,58,72994380,rebuilt,411,transition proposal
+17,59,72994390,rebuilt,421,transition proposal
+17,59,72994391,original,404,transition proposal
+17,60,72994401,original,468,transition proposal
+17,60,72994400,rebuilt,438,transition proposal
+17,61,72994410,rebuilt,441,transition proposal
+17,61,72994411,original,386,transition proposal
+17,62,72994421,original,424,transition proposal
+17,62,72994420,rebuilt,410,transition proposal
+17,63,72994430,rebuilt,363,transition proposal
+17,63,72994431,original,413,transition proposal
+18,0,73093800,rebuilt,505,transition proposal
+18,0,73093801,original,541,transition proposal
+18,0,73093803,shear,22,outer shear proposal
+18,1,73093811,original,472,transition proposal
+18,1,73093813,shear,20,outer shear proposal
+18,1,73093810,rebuilt,526,transition proposal
+18,2,73093823,shear,34,outer shear proposal
+18,2,73093820,rebuilt,482,transition proposal
+18,2,73093821,original,474,transition proposal
+18,3,73093830,rebuilt,513,transition proposal
+18,3,73093831,original,523,transition proposal
+18,3,73093833,shear,17,outer shear proposal
+18,4,73093841,original,546,transition proposal
+18,4,73093843,shear,24,outer shear proposal
+18,4,73093840,rebuilt,526,transition proposal
+18,5,73093853,shear,19,outer shear proposal
+18,5,73093850,rebuilt,489,transition proposal
+18,5,73093851,original,473,transition proposal
+18,6,73093860,rebuilt,531,transition proposal
+18,6,73093861,original,475,transition proposal
+18,6,73093863,shear,25,outer shear proposal
+18,7,73093871,original,519,transition proposal
+18,7,73093873,shear,25,outer shear proposal
+18,7,73093870,rebuilt,514,transition proposal
+18,8,73093883,shear,17,outer shear proposal
+18,8,73093880,rebuilt,484,transition proposal
+18,8,73093881,original,524,transition proposal
+18,9,73093890,rebuilt,508,transition proposal
+18,9,73093891,original,513,transition proposal
+18,9,73093893,shear,18,outer shear proposal
+18,10,73093901,original,490,transition proposal
+18,10,73093903,shear,22,outer shear proposal
+18,10,73093900,rebuilt,513,transition proposal
+18,11,73093913,shear,27,outer shear proposal
+18,11,73093910,rebuilt,501,transition proposal
+18,11,73093911,original,446,transition proposal
+18,12,73093920,rebuilt,471,transition proposal
+18,12,73093921,original,494,transition proposal
+18,12,73093923,shear,22,outer shear proposal
+18,13,73093931,original,475,transition proposal
+18,13,73093933,shear,25,outer shear proposal
+18,13,73093930,rebuilt,504,transition proposal
+18,14,73093943,shear,15,outer shear proposal
+18,14,73093940,rebuilt,486,transition proposal
+18,14,73093941,original,521,transition proposal
+18,15,73093950,rebuilt,496,transition proposal
+18,15,73093951,original,507,transition proposal
+18,15,73093953,shear,15,outer shear proposal
+18,16,73093961,original,518,transition proposal
+18,16,73093963,shear,22,outer shear proposal
+18,16,73093960,rebuilt,526,transition proposal
+18,17,73093973,shear,25,outer shear proposal
+18,17,73093970,rebuilt,497,transition proposal
+18,17,73093971,original,539,transition proposal
+18,18,73093980,rebuilt,507,transition proposal
+18,18,73093981,original,578,transition proposal
+18,18,73093983,shear,18,outer shear proposal
+18,19,73093991,original,499,transition proposal
+18,19,73093993,shear,30,outer shear proposal
+18,19,73093990,rebuilt,531,transition proposal
+18,20,73094003,shear,24,outer shear proposal
+18,20,73094000,rebuilt,495,transition proposal
+18,20,73094001,original,523,transition proposal
+18,21,73094010,rebuilt,513,transition proposal
+18,21,73094011,original,514,transition proposal
+18,21,73094013,shear,20,outer shear proposal
+18,22,73094021,original,492,transition proposal
+18,22,73094023,shear,34,outer shear proposal
+18,22,73094020,rebuilt,488,transition proposal
+18,23,73094033,shear,22,outer shear proposal
+18,23,73094030,rebuilt,509,transition proposal
+18,23,73094031,original,503,transition proposal
+18,24,73094040,rebuilt,464,transition proposal
+18,24,73094041,original,518,transition proposal
+18,24,73094043,shear,23,outer shear proposal
+18,25,73094051,original,502,transition proposal
+18,25,73094053,shear,19,outer shear proposal
+18,25,73094050,rebuilt,547,transition proposal
+18,26,73094063,shear,27,outer shear proposal
+18,26,73094060,rebuilt,544,transition proposal
+18,26,73094061,original,451,transition proposal
+18,27,73094070,rebuilt,481,transition proposal
+18,27,73094071,original,532,transition proposal
+18,27,73094073,shear,30,outer shear proposal
+18,28,73094081,original,502,transition proposal
+18,28,73094083,shear,24,outer shear proposal
+18,28,73094080,rebuilt,523,transition proposal
+18,29,73094093,shear,20,outer shear proposal
+18,29,73094090,rebuilt,510,transition proposal
+18,29,73094091,original,531,transition proposal
+18,30,73094100,rebuilt,493,transition proposal
+18,30,73094101,original,512,transition proposal
+18,30,73094103,shear,26,outer shear proposal
+18,31,73094111,original,527,transition proposal
+18,31,73094113,shear,25,outer shear proposal
+18,31,73094110,rebuilt,469,transition proposal
+18,32,73094123,shear,18,outer shear proposal
+18,32,73094120,rebuilt,492,transition proposal
+18,32,73094121,original,502,transition proposal
+18,33,73094130,rebuilt,500,transition proposal
+18,33,73094131,original,521,transition proposal
+18,33,73094133,shear,21,outer shear proposal
+18,34,73094141,original,476,transition proposal
+18,34,73094143,shear,24,outer shear proposal
+18,34,73094140,rebuilt,493,transition proposal
+18,35,73094153,shear,21,outer shear proposal
+18,35,73094150,rebuilt,509,transition proposal
+18,35,73094151,original,521,transition proposal
+18,36,73094160,rebuilt,493,transition proposal
+18,36,73094161,original,545,transition proposal
+18,36,73094163,shear,19,outer shear proposal
+18,37,73094171,original,557,transition proposal
+18,37,73094173,shear,25,outer shear proposal
+18,37,73094170,rebuilt,452,transition proposal
+18,38,73094183,shear,23,outer shear proposal
+18,38,73094180,rebuilt,521,transition proposal
+18,38,73094181,original,497,transition proposal
+18,39,73094190,rebuilt,510,transition proposal
+18,39,73094191,original,503,transition proposal
+18,39,73094193,shear,20,outer shear proposal
+18,40,73094201,original,500,transition proposal
+18,40,73094203,shear,16,outer shear proposal
+18,40,73094200,rebuilt,473,transition proposal
+18,41,73094213,shear,29,outer shear proposal
+18,41,73094210,rebuilt,519,transition proposal
+18,41,73094211,original,484,transition proposal
+18,42,73094220,rebuilt,527,transition proposal
+18,42,73094221,original,525,transition proposal
+18,42,73094223,shear,14,outer shear proposal
+18,43,73094231,original,511,transition proposal
+18,43,73094233,shear,20,outer shear proposal
+18,43,73094230,rebuilt,509,transition proposal
+18,44,73094243,shear,15,outer shear proposal
+18,44,73094240,rebuilt,457,transition proposal
+18,44,73094241,original,488,transition proposal
+18,45,73094250,rebuilt,525,transition proposal
+18,45,73094251,original,472,transition proposal
+18,45,73094253,shear,26,outer shear proposal
+18,46,73094261,original,537,transition proposal
+18,46,73094263,shear,22,outer shear proposal
+18,46,73094260,rebuilt,517,transition proposal
+18,47,73094273,shear,21,outer shear proposal
+18,47,73094270,rebuilt,453,transition proposal
+18,47,73094271,original,528,transition proposal
+18,48,73094280,rebuilt,517,transition proposal
+18,48,73094281,original,496,transition proposal
+18,48,73094283,shear,20,outer shear proposal
+18,49,73094291,original,486,transition proposal
+18,49,73094293,shear,17,outer shear proposal
+18,49,73094290,rebuilt,507,transition proposal
+18,50,73094303,shear,17,outer shear proposal
+18,50,73094300,rebuilt,516,transition proposal
+18,50,73094301,original,484,transition proposal
+18,51,73094310,rebuilt,495,transition proposal
+18,51,73094311,original,513,transition proposal
+18,51,73094313,shear,28,outer shear proposal
+18,52,73094321,original,531,transition proposal
+18,52,73094323,shear,22,outer shear proposal
+18,52,73094320,rebuilt,487,transition proposal
+18,53,73094333,shear,31,outer shear proposal
+18,53,73094330,rebuilt,473,transition proposal
+18,53,73094331,original,488,transition proposal
+18,54,73094340,rebuilt,555,transition proposal
+18,54,73094341,original,473,transition proposal
+18,54,73094343,shear,23,outer shear proposal
+18,55,73094351,original,495,transition proposal
+18,55,73094353,shear,21,outer shear proposal
+18,55,73094350,rebuilt,522,transition proposal
+18,56,73094363,shear,27,outer shear proposal
+18,56,73094360,rebuilt,491,transition proposal
+18,56,73094361,original,516,transition proposal
+18,57,73094370,rebuilt,466,transition proposal
+18,57,73094371,original,482,transition proposal
+18,57,73094373,shear,18,outer shear proposal
+18,58,73094381,original,471,transition proposal
+18,58,73094383,shear,23,outer shear proposal
+18,58,73094380,rebuilt,500,transition proposal
+18,59,73094393,shear,13,outer shear proposal
+18,59,73094390,rebuilt,506,transition proposal
+18,59,73094391,original,521,transition proposal
+18,60,73094400,rebuilt,462,transition proposal
+18,60,73094401,original,524,transition proposal
+18,60,73094403,shear,12,outer shear proposal
+18,61,73094411,original,481,transition proposal
+18,61,73094413,shear,17,outer shear proposal
+18,61,73094410,rebuilt,499,transition proposal
+18,62,73094423,shear,17,outer shear proposal
+18,62,73094420,rebuilt,490,transition proposal
+18,62,73094421,original,527,transition proposal
+18,63,73094430,rebuilt,535,transition proposal
+18,63,73094431,original,526,transition proposal
+18,63,73094433,shear,31,outer shear proposal
+19,0,73193804,analytic,0,direct
+19,0,73193800,rebuilt,311,transition proposal
+19,1,73193810,rebuilt,337,transition proposal
+19,1,73193814,analytic,0,direct
+19,2,73193824,analytic,0,direct
+19,2,73193820,rebuilt,368,transition proposal
+19,3,73193830,rebuilt,320,transition proposal
+19,3,73193834,analytic,0,direct
+19,4,73193844,analytic,0,direct
+19,4,73193840,rebuilt,324,transition proposal
+19,5,73193850,rebuilt,301,transition proposal
+19,5,73193854,analytic,0,direct
+19,6,73193864,analytic,0,direct
+19,6,73193860,rebuilt,307,transition proposal
+19,7,73193870,rebuilt,307,transition proposal
+19,7,73193874,analytic,0,direct
+19,8,73193884,analytic,0,direct
+19,8,73193880,rebuilt,337,transition proposal
+19,9,73193890,rebuilt,336,transition proposal
+19,9,73193894,analytic,0,direct
+19,10,73193904,analytic,0,direct
+19,10,73193900,rebuilt,294,transition proposal
+19,11,73193910,rebuilt,348,transition proposal
+19,11,73193914,analytic,0,direct
+19,12,73193924,analytic,0,direct
+19,12,73193920,rebuilt,320,transition proposal
+19,13,73193930,rebuilt,325,transition proposal
+19,13,73193934,analytic,0,direct
+19,14,73193944,analytic,0,direct
+19,14,73193940,rebuilt,332,transition proposal
+19,15,73193950,rebuilt,294,transition proposal
+19,15,73193954,analytic,0,direct
+19,16,73193964,analytic,0,direct
+19,16,73193960,rebuilt,285,transition proposal
+19,17,73193970,rebuilt,326,transition proposal
+19,17,73193974,analytic,0,direct
+19,18,73193984,analytic,0,direct
+19,18,73193980,rebuilt,325,transition proposal
+19,19,73193990,rebuilt,334,transition proposal
+19,19,73193994,analytic,0,direct
+19,20,73194004,analytic,0,direct
+19,20,73194000,rebuilt,315,transition proposal
+19,21,73194010,rebuilt,321,transition proposal
+19,21,73194014,analytic,0,direct
+19,22,73194024,analytic,0,direct
+19,22,73194020,rebuilt,282,transition proposal
+19,23,73194030,rebuilt,296,transition proposal
+19,23,73194034,analytic,0,direct
+19,24,73194044,analytic,0,direct
+19,24,73194040,rebuilt,334,transition proposal
+19,25,73194050,rebuilt,345,transition proposal
+19,25,73194054,analytic,0,direct
+19,26,73194064,analytic,0,direct
+19,26,73194060,rebuilt,280,transition proposal
+19,27,73194070,rebuilt,331,transition proposal
+19,27,73194074,analytic,0,direct
+19,28,73194084,analytic,0,direct
+19,28,73194080,rebuilt,307,transition proposal
+19,29,73194090,rebuilt,309,transition proposal
+19,29,73194094,analytic,0,direct
+19,30,73194104,analytic,0,direct
+19,30,73194100,rebuilt,365,transition proposal
+19,31,73194110,rebuilt,330,transition proposal
+19,31,73194114,analytic,0,direct
+19,32,73194124,analytic,0,direct
+19,32,73194120,rebuilt,300,transition proposal
+19,33,73194130,rebuilt,322,transition proposal
+19,33,73194134,analytic,0,direct
+19,34,73194144,analytic,0,direct
+19,34,73194140,rebuilt,310,transition proposal
+19,35,73194150,rebuilt,297,transition proposal
+19,35,73194154,analytic,0,direct
+19,36,73194164,analytic,0,direct
+19,36,73194160,rebuilt,362,transition proposal
+19,37,73194170,rebuilt,336,transition proposal
+19,37,73194174,analytic,0,direct
+19,38,73194184,analytic,0,direct
+19,38,73194180,rebuilt,310,transition proposal
+19,39,73194190,rebuilt,314,transition proposal
+19,39,73194194,analytic,0,direct
+19,40,73194204,analytic,0,direct
+19,40,73194200,rebuilt,305,transition proposal
+19,41,73194210,rebuilt,328,transition proposal
+19,41,73194214,analytic,0,direct
+19,42,73194224,analytic,0,direct
+19,42,73194220,rebuilt,326,transition proposal
+19,43,73194230,rebuilt,290,transition proposal
+19,43,73194234,analytic,0,direct
+19,44,73194244,analytic,0,direct
+19,44,73194240,rebuilt,324,transition proposal
+19,45,73194250,rebuilt,326,transition proposal
+19,45,73194254,analytic,0,direct
+19,46,73194264,analytic,0,direct
+19,46,73194260,rebuilt,320,transition proposal
+19,47,73194270,rebuilt,306,transition proposal
+19,47,73194274,analytic,0,direct
+19,48,73194284,analytic,0,direct
+19,48,73194280,rebuilt,305,transition proposal
+19,49,73194290,rebuilt,329,transition proposal
+19,49,73194294,analytic,0,direct
+19,50,73194304,analytic,0,direct
+19,50,73194300,rebuilt,339,transition proposal
+19,51,73194310,rebuilt,340,transition proposal
+19,51,73194314,analytic,0,direct
+19,52,73194324,analytic,0,direct
+19,52,73194320,rebuilt,299,transition proposal
+19,53,73194330,rebuilt,295,transition proposal
+19,53,73194334,analytic,0,direct
+19,54,73194344,analytic,0,direct
+19,54,73194340,rebuilt,350,transition proposal
+19,55,73194350,rebuilt,339,transition proposal
+19,55,73194354,analytic,0,direct
+19,56,73194364,analytic,0,direct
+19,56,73194360,rebuilt,328,transition proposal
+19,57,73194370,rebuilt,346,transition proposal
+19,57,73194374,analytic,0,direct
+19,58,73194384,analytic,0,direct
+19,58,73194380,rebuilt,322,transition proposal
+19,59,73194390,rebuilt,349,transition proposal
+19,59,73194394,analytic,0,direct
+19,60,73194404,analytic,0,direct
+19,60,73194400,rebuilt,324,transition proposal
+19,61,73194410,rebuilt,331,transition proposal
+19,61,73194414,analytic,0,direct
+19,62,73194424,analytic,0,direct
+19,62,73194420,rebuilt,320,transition proposal
+19,63,73194430,rebuilt,321,transition proposal
+19,63,73194434,analytic,0,direct
+19,64,73194444,analytic,0,direct
+19,64,73194440,rebuilt,347,transition proposal
+19,65,73194450,rebuilt,318,transition proposal
+19,65,73194454,analytic,0,direct
+19,66,73194464,analytic,0,direct
+19,66,73194460,rebuilt,329,transition proposal
+19,67,73194470,rebuilt,306,transition proposal
+19,67,73194474,analytic,0,direct
+19,68,73194484,analytic,0,direct
+19,68,73194480,rebuilt,320,transition proposal
+19,69,73194490,rebuilt,318,transition proposal
+19,69,73194494,analytic,0,direct
+19,70,73194504,analytic,0,direct
+19,70,73194500,rebuilt,360,transition proposal
+19,71,73194510,rebuilt,303,transition proposal
+19,71,73194514,analytic,0,direct
+19,72,73194524,analytic,0,direct
+19,72,73194520,rebuilt,339,transition proposal
+19,73,73194530,rebuilt,315,transition proposal
+19,73,73194534,analytic,0,direct
+19,74,73194544,analytic,0,direct
+19,74,73194540,rebuilt,355,transition proposal
+19,75,73194550,rebuilt,340,transition proposal
+19,75,73194554,analytic,0,direct
+19,76,73194564,analytic,0,direct
+19,76,73194560,rebuilt,325,transition proposal
+19,77,73194570,rebuilt,324,transition proposal
+19,77,73194574,analytic,0,direct
+19,78,73194584,analytic,0,direct
+19,78,73194580,rebuilt,305,transition proposal
+19,79,73194590,rebuilt,306,transition proposal
+19,79,73194594,analytic,0,direct
+19,80,73194604,analytic,0,direct
+19,80,73194600,rebuilt,312,transition proposal
+19,81,73194610,rebuilt,286,transition proposal
+19,81,73194614,analytic,0,direct
+19,82,73194624,analytic,0,direct
+19,82,73194620,rebuilt,329,transition proposal
+19,83,73194630,rebuilt,353,transition proposal
+19,83,73194634,analytic,0,direct
+19,84,73194644,analytic,0,direct
+19,84,73194640,rebuilt,357,transition proposal
+19,85,73194650,rebuilt,296,transition proposal
+19,85,73194654,analytic,0,direct
+19,86,73194664,analytic,0,direct
+19,86,73194660,rebuilt,331,transition proposal
+19,87,73194670,rebuilt,332,transition proposal
+19,87,73194674,analytic,0,direct
+19,88,73194684,analytic,0,direct
+19,88,73194680,rebuilt,305,transition proposal
+19,89,73194690,rebuilt,293,transition proposal
+19,89,73194694,analytic,0,direct
+19,90,73194704,analytic,0,direct
+19,90,73194700,rebuilt,309,transition proposal
+19,91,73194710,rebuilt,319,transition proposal
+19,91,73194714,analytic,0,direct
+19,92,73194724,analytic,0,direct
+19,92,73194720,rebuilt,347,transition proposal
+19,93,73194730,rebuilt,324,transition proposal
+19,93,73194734,analytic,0,direct
+19,94,73194744,analytic,0,direct
+19,94,73194740,rebuilt,299,transition proposal
+19,95,73194750,rebuilt,322,transition proposal
+19,95,73194754,analytic,0,direct
+19,96,73194764,analytic,0,direct
+19,96,73194760,rebuilt,333,transition proposal
+19,97,73194770,rebuilt,355,transition proposal
+19,97,73194774,analytic,0,direct
+19,98,73194784,analytic,0,direct
+19,98,73194780,rebuilt,298,transition proposal
+19,99,73194790,rebuilt,319,transition proposal
+19,99,73194794,analytic,0,direct
+19,100,73194804,analytic,0,direct
+19,100,73194800,rebuilt,332,transition proposal
+19,101,73194810,rebuilt,320,transition proposal
+19,101,73194814,analytic,0,direct
+19,102,73194824,analytic,0,direct
+19,102,73194820,rebuilt,306,transition proposal
+19,103,73194830,rebuilt,354,transition proposal
+19,103,73194834,analytic,0,direct
+19,104,73194844,analytic,0,direct
+19,104,73194840,rebuilt,344,transition proposal
+19,105,73194850,rebuilt,316,transition proposal
+19,105,73194854,analytic,0,direct
+19,106,73194864,analytic,0,direct
+19,106,73194860,rebuilt,360,transition proposal
+19,107,73194870,rebuilt,332,transition proposal
+19,107,73194874,analytic,0,direct
+19,108,73194884,analytic,0,direct
+19,108,73194880,rebuilt,350,transition proposal
+19,109,73194890,rebuilt,367,transition proposal
+19,109,73194894,analytic,0,direct
+19,110,73194904,analytic,0,direct
+19,110,73194900,rebuilt,328,transition proposal
+19,111,73194910,rebuilt,323,transition proposal
+19,111,73194914,analytic,0,direct
+19,112,73194924,analytic,0,direct
+19,112,73194920,rebuilt,307,transition proposal
+19,113,73194930,rebuilt,326,transition proposal
+19,113,73194934,analytic,0,direct
+19,114,73194944,analytic,0,direct
+19,114,73194940,rebuilt,339,transition proposal
+19,115,73194950,rebuilt,320,transition proposal
+19,115,73194954,analytic,0,direct
+19,116,73194964,analytic,0,direct
+19,116,73194960,rebuilt,342,transition proposal
+19,117,73194970,rebuilt,312,transition proposal
+19,117,73194974,analytic,0,direct
+19,118,73194984,analytic,0,direct
+19,118,73194980,rebuilt,298,transition proposal
+19,119,73194990,rebuilt,354,transition proposal
+19,119,73194994,analytic,0,direct
+19,120,73195004,analytic,0,direct
+19,120,73195000,rebuilt,290,transition proposal
+19,121,73195010,rebuilt,315,transition proposal
+19,121,73195014,analytic,0,direct
+19,122,73195024,analytic,0,direct
+19,122,73195020,rebuilt,328,transition proposal
+19,123,73195030,rebuilt,319,transition proposal
+19,123,73195034,analytic,0,direct
+19,124,73195044,analytic,0,direct
+19,124,73195040,rebuilt,330,transition proposal
+19,125,73195050,rebuilt,326,transition proposal
+19,125,73195054,analytic,0,direct
+19,126,73195064,analytic,0,direct
+19,126,73195060,rebuilt,351,transition proposal
+19,127,73195070,rebuilt,327,transition proposal
+19,127,73195074,analytic,0,direct
+19,128,73195084,analytic,0,direct
+19,128,73195080,rebuilt,308,transition proposal
+19,129,73195090,rebuilt,304,transition proposal
+19,129,73195094,analytic,0,direct
+19,130,73195104,analytic,0,direct
+19,130,73195100,rebuilt,306,transition proposal
+19,131,73195110,rebuilt,335,transition proposal
+19,131,73195114,analytic,0,direct
+19,132,73195124,analytic,0,direct
+19,132,73195120,rebuilt,361,transition proposal
+19,133,73195130,rebuilt,331,transition proposal
+19,133,73195134,analytic,0,direct
+19,134,73195144,analytic,0,direct
+19,134,73195140,rebuilt,330,transition proposal
+19,135,73195150,rebuilt,311,transition proposal
+19,135,73195154,analytic,0,direct
+19,136,73195164,analytic,0,direct
+19,136,73195160,rebuilt,335,transition proposal
+19,137,73195170,rebuilt,346,transition proposal
+19,137,73195174,analytic,0,direct
+19,138,73195184,analytic,0,direct
+19,138,73195180,rebuilt,350,transition proposal
+19,139,73195190,rebuilt,306,transition proposal
+19,139,73195194,analytic,0,direct
+19,140,73195204,analytic,0,direct
+19,140,73195200,rebuilt,334,transition proposal
+19,141,73195210,rebuilt,319,transition proposal
+19,141,73195214,analytic,0,direct
+19,142,73195224,analytic,0,direct
+19,142,73195220,rebuilt,360,transition proposal
+19,143,73195230,rebuilt,317,transition proposal
+19,143,73195234,analytic,0,direct
+19,144,73195244,analytic,0,direct
+19,144,73195240,rebuilt,300,transition proposal
+19,145,73195250,rebuilt,321,transition proposal
+19,145,73195254,analytic,0,direct
+19,146,73195264,analytic,0,direct
+19,146,73195260,rebuilt,349,transition proposal
+19,147,73195270,rebuilt,362,transition proposal
+19,147,73195274,analytic,0,direct
+19,148,73195284,analytic,0,direct
+19,148,73195280,rebuilt,312,transition proposal
+19,149,73195290,rebuilt,326,transition proposal
+19,149,73195294,analytic,0,direct
+19,150,73195304,analytic,0,direct
+19,150,73195300,rebuilt,323,transition proposal
+19,151,73195310,rebuilt,345,transition proposal
+19,151,73195314,analytic,0,direct
+19,152,73195324,analytic,0,direct
+19,152,73195320,rebuilt,293,transition proposal
+19,153,73195330,rebuilt,339,transition proposal
+19,153,73195334,analytic,0,direct
+19,154,73195344,analytic,0,direct
+19,154,73195340,rebuilt,335,transition proposal
+19,155,73195350,rebuilt,344,transition proposal
+19,155,73195354,analytic,0,direct
+19,156,73195364,analytic,0,direct
+19,156,73195360,rebuilt,320,transition proposal
+19,157,73195370,rebuilt,301,transition proposal
+19,157,73195374,analytic,0,direct
+19,158,73195384,analytic,0,direct
+19,158,73195380,rebuilt,301,transition proposal
+19,159,73195390,rebuilt,314,transition proposal
+19,159,73195394,analytic,0,direct
+19,160,73195404,analytic,0,direct
+19,160,73195400,rebuilt,305,transition proposal
+19,161,73195410,rebuilt,314,transition proposal
+19,161,73195414,analytic,0,direct
+19,162,73195424,analytic,0,direct
+19,162,73195420,rebuilt,327,transition proposal
+19,163,73195430,rebuilt,345,transition proposal
+19,163,73195434,analytic,0,direct
+19,164,73195444,analytic,0,direct
+19,164,73195440,rebuilt,340,transition proposal
+19,165,73195450,rebuilt,313,transition proposal
+19,165,73195454,analytic,0,direct
+19,166,73195464,analytic,0,direct
+19,166,73195460,rebuilt,305,transition proposal
+19,167,73195470,rebuilt,345,transition proposal
+19,167,73195474,analytic,0,direct
+19,168,73195484,analytic,0,direct
+19,168,73195480,rebuilt,333,transition proposal
+19,169,73195490,rebuilt,331,transition proposal
+19,169,73195494,analytic,0,direct
+19,170,73195504,analytic,0,direct
+19,170,73195500,rebuilt,305,transition proposal
+19,171,73195510,rebuilt,319,transition proposal
+19,171,73195514,analytic,0,direct
+19,172,73195524,analytic,0,direct
+19,172,73195520,rebuilt,342,transition proposal
+19,173,73195530,rebuilt,306,transition proposal
+19,173,73195534,analytic,0,direct
+19,174,73195544,analytic,0,direct
+19,174,73195540,rebuilt,312,transition proposal
+19,175,73195550,rebuilt,306,transition proposal
+19,175,73195554,analytic,0,direct
+19,176,73195564,analytic,0,direct
+19,176,73195560,rebuilt,320,transition proposal
+19,177,73195570,rebuilt,304,transition proposal
+19,177,73195574,analytic,0,direct
+19,178,73195584,analytic,0,direct
+19,178,73195580,rebuilt,326,transition proposal
+19,179,73195590,rebuilt,327,transition proposal
+19,179,73195594,analytic,0,direct
+19,180,73195604,analytic,0,direct
+19,180,73195600,rebuilt,315,transition proposal
+19,181,73195610,rebuilt,310,transition proposal
+19,181,73195614,analytic,0,direct
+19,182,73195624,analytic,0,direct
+19,182,73195620,rebuilt,332,transition proposal
+19,183,73195630,rebuilt,346,transition proposal
+19,183,73195634,analytic,0,direct
+19,184,73195644,analytic,0,direct
+19,184,73195640,rebuilt,331,transition proposal
+19,185,73195650,rebuilt,297,transition proposal
+19,185,73195654,analytic,0,direct
+19,186,73195664,analytic,0,direct
+19,186,73195660,rebuilt,297,transition proposal
+19,187,73195670,rebuilt,340,transition proposal
+19,187,73195674,analytic,0,direct
+19,188,73195684,analytic,0,direct
+19,188,73195680,rebuilt,363,transition proposal
+19,189,73195690,rebuilt,320,transition proposal
+19,189,73195694,analytic,0,direct
+19,190,73195704,analytic,0,direct
+19,190,73195700,rebuilt,321,transition proposal
+19,191,73195710,rebuilt,340,transition proposal
+19,191,73195714,analytic,0,direct
+19,192,73195724,analytic,0,direct
+19,192,73195720,rebuilt,334,transition proposal
+19,193,73195730,rebuilt,335,transition proposal
+19,193,73195734,analytic,0,direct
+19,194,73195744,analytic,0,direct
+19,194,73195740,rebuilt,346,transition proposal
+19,195,73195750,rebuilt,343,transition proposal
+19,195,73195754,analytic,0,direct
+19,196,73195764,analytic,0,direct
+19,196,73195760,rebuilt,321,transition proposal
+19,197,73195770,rebuilt,354,transition proposal
+19,197,73195774,analytic,0,direct
+19,198,73195784,analytic,0,direct
+19,198,73195780,rebuilt,312,transition proposal
+19,199,73195790,rebuilt,296,transition proposal
+19,199,73195794,analytic,0,direct
+19,200,73195804,analytic,0,direct
+19,200,73195800,rebuilt,336,transition proposal
+19,201,73195810,rebuilt,316,transition proposal
+19,201,73195814,analytic,0,direct
+19,202,73195824,analytic,0,direct
+19,202,73195820,rebuilt,362,transition proposal
+19,203,73195830,rebuilt,357,transition proposal
+19,203,73195834,analytic,0,direct
+19,204,73195844,analytic,0,direct
+19,204,73195840,rebuilt,305,transition proposal
+19,205,73195850,rebuilt,330,transition proposal
+19,205,73195854,analytic,0,direct
+19,206,73195864,analytic,0,direct
+19,206,73195860,rebuilt,327,transition proposal
+19,207,73195870,rebuilt,317,transition proposal
+19,207,73195874,analytic,0,direct
+19,208,73195884,analytic,0,direct
+19,208,73195880,rebuilt,285,transition proposal
+19,209,73195890,rebuilt,294,transition proposal
+19,209,73195894,analytic,0,direct
+19,210,73195904,analytic,0,direct
+19,210,73195900,rebuilt,359,transition proposal
+19,211,73195910,rebuilt,320,transition proposal
+19,211,73195914,analytic,0,direct
+19,212,73195924,analytic,0,direct
+19,212,73195920,rebuilt,338,transition proposal
+19,213,73195930,rebuilt,317,transition proposal
+19,213,73195934,analytic,0,direct
+19,214,73195944,analytic,0,direct
+19,214,73195940,rebuilt,328,transition proposal
+19,215,73195950,rebuilt,305,transition proposal
+19,215,73195954,analytic,0,direct
+19,216,73195964,analytic,0,direct
+19,216,73195960,rebuilt,334,transition proposal
+19,217,73195970,rebuilt,291,transition proposal
+19,217,73195974,analytic,0,direct
+19,218,73195984,analytic,0,direct
+19,218,73195980,rebuilt,312,transition proposal
+19,219,73195990,rebuilt,319,transition proposal
+19,219,73195994,analytic,0,direct
+19,220,73196004,analytic,0,direct
+19,220,73196000,rebuilt,348,transition proposal
+19,221,73196010,rebuilt,279,transition proposal
+19,221,73196014,analytic,0,direct
+19,222,73196024,analytic,0,direct
+19,222,73196020,rebuilt,343,transition proposal
+19,223,73196030,rebuilt,323,transition proposal
+19,223,73196034,analytic,0,direct
+19,224,73196044,analytic,0,direct
+19,224,73196040,rebuilt,346,transition proposal
+19,225,73196050,rebuilt,316,transition proposal
+19,225,73196054,analytic,0,direct
+19,226,73196064,analytic,0,direct
+19,226,73196060,rebuilt,296,transition proposal
+19,227,73196070,rebuilt,334,transition proposal
+19,227,73196074,analytic,0,direct
+19,228,73196084,analytic,0,direct
+19,228,73196080,rebuilt,319,transition proposal
+19,229,73196090,rebuilt,362,transition proposal
+19,229,73196094,analytic,0,direct
+19,230,73196104,analytic,0,direct
+19,230,73196100,rebuilt,320,transition proposal
+19,231,73196110,rebuilt,328,transition proposal
+19,231,73196114,analytic,0,direct
+19,232,73196124,analytic,0,direct
+19,232,73196120,rebuilt,318,transition proposal
+19,233,73196130,rebuilt,356,transition proposal
+19,233,73196134,analytic,0,direct
+19,234,73196144,analytic,0,direct
+19,234,73196140,rebuilt,336,transition proposal
+19,235,73196150,rebuilt,319,transition proposal
+19,235,73196154,analytic,0,direct
+19,236,73196164,analytic,0,direct
+19,236,73196160,rebuilt,292,transition proposal
+19,237,73196170,rebuilt,331,transition proposal
+19,237,73196174,analytic,0,direct
+19,238,73196184,analytic,0,direct
+19,238,73196180,rebuilt,296,transition proposal
+19,239,73196190,rebuilt,299,transition proposal
+19,239,73196194,analytic,0,direct
+19,240,73196204,analytic,0,direct
+19,240,73196200,rebuilt,298,transition proposal
+19,241,73196210,rebuilt,334,transition proposal
+19,241,73196214,analytic,0,direct
+19,242,73196224,analytic,0,direct
+19,242,73196220,rebuilt,348,transition proposal
+19,243,73196230,rebuilt,315,transition proposal
+19,243,73196234,analytic,0,direct
+19,244,73196244,analytic,0,direct
+19,244,73196240,rebuilt,288,transition proposal
+19,245,73196250,rebuilt,344,transition proposal
+19,245,73196254,analytic,0,direct
+19,246,73196264,analytic,0,direct
+19,246,73196260,rebuilt,316,transition proposal
+19,247,73196270,rebuilt,294,transition proposal
+19,247,73196274,analytic,0,direct
+19,248,73196284,analytic,0,direct
+19,248,73196280,rebuilt,313,transition proposal
+19,249,73196290,rebuilt,308,transition proposal
+19,249,73196294,analytic,0,direct
+19,250,73196304,analytic,0,direct
+19,250,73196300,rebuilt,325,transition proposal
+19,251,73196310,rebuilt,346,transition proposal
+19,251,73196314,analytic,0,direct
+19,252,73196324,analytic,0,direct
+19,252,73196320,rebuilt,331,transition proposal
+19,253,73196330,rebuilt,335,transition proposal
+19,253,73196334,analytic,0,direct
+19,254,73196344,analytic,0,direct
+19,254,73196340,rebuilt,343,transition proposal
+19,255,73196350,rebuilt,315,transition proposal
+19,255,73196354,analytic,0,direct
+19,256,73196364,analytic,0,direct
+19,256,73196360,rebuilt,295,transition proposal
+19,257,73196370,rebuilt,313,transition proposal
+19,257,73196374,analytic,0,direct
+19,258,73196384,analytic,0,direct
+19,258,73196380,rebuilt,322,transition proposal
+19,259,73196390,rebuilt,336,transition proposal
+19,259,73196394,analytic,0,direct
+19,260,73196404,analytic,0,direct
+19,260,73196400,rebuilt,316,transition proposal
+19,261,73196410,rebuilt,316,transition proposal
+19,261,73196414,analytic,0,direct
+19,262,73196424,analytic,0,direct
+19,262,73196420,rebuilt,301,transition proposal
+19,263,73196430,rebuilt,313,transition proposal
+19,263,73196434,analytic,0,direct
+19,264,73196444,analytic,0,direct
+19,264,73196440,rebuilt,316,transition proposal
+19,265,73196450,rebuilt,343,transition proposal
+19,265,73196454,analytic,0,direct
+19,266,73196464,analytic,0,direct
+19,266,73196460,rebuilt,317,transition proposal
+19,267,73196470,rebuilt,297,transition proposal
+19,267,73196474,analytic,0,direct
+19,268,73196484,analytic,0,direct
+19,268,73196480,rebuilt,316,transition proposal
+19,269,73196490,rebuilt,325,transition proposal
+19,269,73196494,analytic,0,direct
+19,270,73196504,analytic,0,direct
+19,270,73196500,rebuilt,356,transition proposal
+19,271,73196510,rebuilt,314,transition proposal
+19,271,73196514,analytic,0,direct
+19,272,73196524,analytic,0,direct
+19,272,73196520,rebuilt,300,transition proposal
+19,273,73196530,rebuilt,300,transition proposal
+19,273,73196534,analytic,0,direct
+19,274,73196544,analytic,0,direct
+19,274,73196540,rebuilt,269,transition proposal
+19,275,73196550,rebuilt,336,transition proposal
+19,275,73196554,analytic,0,direct
+19,276,73196564,analytic,0,direct
+19,276,73196560,rebuilt,342,transition proposal
+19,277,73196570,rebuilt,358,transition proposal
+19,277,73196574,analytic,0,direct
+19,278,73196584,analytic,0,direct
+19,278,73196580,rebuilt,310,transition proposal
+19,279,73196590,rebuilt,314,transition proposal
+19,279,73196594,analytic,0,direct
+19,280,73196604,analytic,0,direct
+19,280,73196600,rebuilt,334,transition proposal
+19,281,73196610,rebuilt,320,transition proposal
+19,281,73196614,analytic,0,direct
+19,282,73196624,analytic,0,direct
+19,282,73196620,rebuilt,341,transition proposal
+19,283,73196630,rebuilt,356,transition proposal
+19,283,73196634,analytic,0,direct
+19,284,73196644,analytic,0,direct
+19,284,73196640,rebuilt,322,transition proposal
+19,285,73196650,rebuilt,324,transition proposal
+19,285,73196654,analytic,0,direct
+19,286,73196664,analytic,0,direct
+19,286,73196660,rebuilt,323,transition proposal
+19,287,73196670,rebuilt,309,transition proposal
+19,287,73196674,analytic,0,direct
+19,288,73196684,analytic,0,direct
+19,288,73196680,rebuilt,321,transition proposal
+19,289,73196690,rebuilt,329,transition proposal
+19,289,73196694,analytic,0,direct
+19,290,73196704,analytic,0,direct
+19,290,73196700,rebuilt,340,transition proposal
+19,291,73196710,rebuilt,347,transition proposal
+19,291,73196714,analytic,0,direct
+19,292,73196724,analytic,0,direct
+19,292,73196720,rebuilt,348,transition proposal
+19,293,73196730,rebuilt,316,transition proposal
+19,293,73196734,analytic,0,direct
+19,294,73196744,analytic,0,direct
+19,294,73196740,rebuilt,313,transition proposal
+19,295,73196750,rebuilt,321,transition proposal
+19,295,73196754,analytic,0,direct
+19,296,73196764,analytic,0,direct
+19,296,73196760,rebuilt,327,transition proposal
+19,297,73196770,rebuilt,329,transition proposal
+19,297,73196774,analytic,0,direct
+19,298,73196784,analytic,0,direct
+19,298,73196780,rebuilt,310,transition proposal
+19,299,73196790,rebuilt,309,transition proposal
+19,299,73196794,analytic,0,direct
+19,300,73196804,analytic,0,direct
+19,300,73196800,rebuilt,344,transition proposal
+19,301,73196810,rebuilt,342,transition proposal
+19,301,73196814,analytic,0,direct
+19,302,73196824,analytic,0,direct
+19,302,73196820,rebuilt,307,transition proposal
+19,303,73196830,rebuilt,320,transition proposal
+19,303,73196834,analytic,0,direct
+19,304,73196844,analytic,0,direct
+19,304,73196840,rebuilt,350,transition proposal
+19,305,73196850,rebuilt,336,transition proposal
+19,305,73196854,analytic,0,direct
+19,306,73196864,analytic,0,direct
+19,306,73196860,rebuilt,321,transition proposal
+19,307,73196870,rebuilt,316,transition proposal
+19,307,73196874,analytic,0,direct
+19,308,73196884,analytic,0,direct
+19,308,73196880,rebuilt,355,transition proposal
+19,309,73196890,rebuilt,330,transition proposal
+19,309,73196894,analytic,0,direct
+19,310,73196904,analytic,0,direct
+19,310,73196900,rebuilt,326,transition proposal
+19,311,73196910,rebuilt,338,transition proposal
+19,311,73196914,analytic,0,direct
+19,312,73196924,analytic,0,direct
+19,312,73196920,rebuilt,347,transition proposal
+19,313,73196930,rebuilt,306,transition proposal
+19,313,73196934,analytic,0,direct
+19,314,73196944,analytic,0,direct
+19,314,73196940,rebuilt,295,transition proposal
+19,315,73196950,rebuilt,320,transition proposal
+19,315,73196954,analytic,0,direct
+19,316,73196964,analytic,0,direct
+19,316,73196960,rebuilt,330,transition proposal
+19,317,73196970,rebuilt,306,transition proposal
+19,317,73196974,analytic,0,direct
+19,318,73196984,analytic,0,direct
+19,318,73196980,rebuilt,323,transition proposal
+19,319,73196990,rebuilt,298,transition proposal
+19,319,73196994,analytic,0,direct
+19,320,73197004,analytic,0,direct
+19,320,73197000,rebuilt,325,transition proposal
+19,321,73197010,rebuilt,352,transition proposal
+19,321,73197014,analytic,0,direct
+19,322,73197024,analytic,0,direct
+19,322,73197020,rebuilt,270,transition proposal
+19,323,73197030,rebuilt,299,transition proposal
+19,323,73197034,analytic,0,direct
+19,324,73197044,analytic,0,direct
+19,324,73197040,rebuilt,320,transition proposal
+19,325,73197050,rebuilt,310,transition proposal
+19,325,73197054,analytic,0,direct
+19,326,73197064,analytic,0,direct
+19,326,73197060,rebuilt,375,transition proposal
+19,327,73197070,rebuilt,351,transition proposal
+19,327,73197074,analytic,0,direct
+19,328,73197084,analytic,0,direct
+19,328,73197080,rebuilt,325,transition proposal
+19,329,73197090,rebuilt,345,transition proposal
+19,329,73197094,analytic,0,direct
+19,330,73197104,analytic,0,direct
+19,330,73197100,rebuilt,310,transition proposal
+19,331,73197110,rebuilt,329,transition proposal
+19,331,73197114,analytic,0,direct
+19,332,73197124,analytic,0,direct
+19,332,73197120,rebuilt,328,transition proposal
+19,333,73197130,rebuilt,337,transition proposal
+19,333,73197134,analytic,0,direct
+19,334,73197144,analytic,0,direct
+19,334,73197140,rebuilt,328,transition proposal
+19,335,73197150,rebuilt,318,transition proposal
+19,335,73197154,analytic,0,direct
+19,336,73197164,analytic,0,direct
+19,336,73197160,rebuilt,313,transition proposal
+19,337,73197170,rebuilt,326,transition proposal
+19,337,73197174,analytic,0,direct
+19,338,73197184,analytic,0,direct
+19,338,73197180,rebuilt,321,transition proposal
+19,339,73197190,rebuilt,313,transition proposal
+19,339,73197194,analytic,0,direct
+19,340,73197204,analytic,0,direct
+19,340,73197200,rebuilt,346,transition proposal
+19,341,73197210,rebuilt,317,transition proposal
+19,341,73197214,analytic,0,direct
+19,342,73197224,analytic,0,direct
+19,342,73197220,rebuilt,332,transition proposal
+19,343,73197230,rebuilt,338,transition proposal
+19,343,73197234,analytic,0,direct
+19,344,73197244,analytic,0,direct
+19,344,73197240,rebuilt,304,transition proposal
+19,345,73197250,rebuilt,318,transition proposal
+19,345,73197254,analytic,0,direct
+19,346,73197264,analytic,0,direct
+19,346,73197260,rebuilt,321,transition proposal
+19,347,73197270,rebuilt,312,transition proposal
+19,347,73197274,analytic,0,direct
+19,348,73197284,analytic,0,direct
+19,348,73197280,rebuilt,328,transition proposal
+19,349,73197290,rebuilt,314,transition proposal
+19,349,73197294,analytic,0,direct
+19,350,73197304,analytic,0,direct
+19,350,73197300,rebuilt,348,transition proposal
+19,351,73197310,rebuilt,319,transition proposal
+19,351,73197314,analytic,0,direct
+19,352,73197324,analytic,0,direct
+19,352,73197320,rebuilt,355,transition proposal
+19,353,73197330,rebuilt,336,transition proposal
+19,353,73197334,analytic,0,direct
+19,354,73197344,analytic,0,direct
+19,354,73197340,rebuilt,322,transition proposal
+19,355,73197350,rebuilt,316,transition proposal
+19,355,73197354,analytic,0,direct
+19,356,73197364,analytic,0,direct
+19,356,73197360,rebuilt,342,transition proposal
+19,357,73197370,rebuilt,342,transition proposal
+19,357,73197374,analytic,0,direct
+19,358,73197384,analytic,0,direct
+19,358,73197380,rebuilt,283,transition proposal
+19,359,73197390,rebuilt,330,transition proposal
+19,359,73197394,analytic,0,direct
+19,360,73197404,analytic,0,direct
+19,360,73197400,rebuilt,305,transition proposal
+19,361,73197410,rebuilt,303,transition proposal
+19,361,73197414,analytic,0,direct
+19,362,73197424,analytic,0,direct
+19,362,73197420,rebuilt,312,transition proposal
+19,363,73197430,rebuilt,326,transition proposal
+19,363,73197434,analytic,0,direct
+19,364,73197444,analytic,0,direct
+19,364,73197440,rebuilt,327,transition proposal
+19,365,73197450,rebuilt,334,transition proposal
+19,365,73197454,analytic,0,direct
+19,366,73197464,analytic,0,direct
+19,366,73197460,rebuilt,318,transition proposal
+19,367,73197470,rebuilt,341,transition proposal
+19,367,73197474,analytic,0,direct
+19,368,73197484,analytic,0,direct
+19,368,73197480,rebuilt,328,transition proposal
+19,369,73197490,rebuilt,311,transition proposal
+19,369,73197494,analytic,0,direct
+19,370,73197504,analytic,0,direct
+19,370,73197500,rebuilt,349,transition proposal
+19,371,73197510,rebuilt,341,transition proposal
+19,371,73197514,analytic,0,direct
+19,372,73197524,analytic,0,direct
+19,372,73197520,rebuilt,336,transition proposal
+19,373,73197530,rebuilt,310,transition proposal
+19,373,73197534,analytic,0,direct
+19,374,73197544,analytic,0,direct
+19,374,73197540,rebuilt,325,transition proposal
+19,375,73197550,rebuilt,319,transition proposal
+19,375,73197554,analytic,0,direct
+19,376,73197564,analytic,0,direct
+19,376,73197560,rebuilt,316,transition proposal
+19,377,73197570,rebuilt,327,transition proposal
+19,377,73197574,analytic,0,direct
+19,378,73197584,analytic,0,direct
+19,378,73197580,rebuilt,332,transition proposal
+19,379,73197590,rebuilt,343,transition proposal
+19,379,73197594,analytic,0,direct
+19,380,73197604,analytic,0,direct
+19,380,73197600,rebuilt,315,transition proposal
+19,381,73197610,rebuilt,315,transition proposal
+19,381,73197614,analytic,0,direct
+19,382,73197624,analytic,0,direct
+19,382,73197620,rebuilt,333,transition proposal
+19,383,73197630,rebuilt,310,transition proposal
+19,383,73197634,analytic,0,direct
+19,384,73197644,analytic,0,direct
+19,384,73197640,rebuilt,350,transition proposal
+19,385,73197650,rebuilt,311,transition proposal
+19,385,73197654,analytic,0,direct
+19,386,73197664,analytic,0,direct
+19,386,73197660,rebuilt,308,transition proposal
+19,387,73197670,rebuilt,343,transition proposal
+19,387,73197674,analytic,0,direct
+19,388,73197684,analytic,0,direct
+19,388,73197680,rebuilt,335,transition proposal
+19,389,73197690,rebuilt,335,transition proposal
+19,389,73197694,analytic,0,direct
+19,390,73197704,analytic,0,direct
+19,390,73197700,rebuilt,316,transition proposal
+19,391,73197710,rebuilt,296,transition proposal
+19,391,73197714,analytic,0,direct
+19,392,73197724,analytic,0,direct
+19,392,73197720,rebuilt,334,transition proposal
+19,393,73197730,rebuilt,315,transition proposal
+19,393,73197734,analytic,0,direct
+19,394,73197744,analytic,0,direct
+19,394,73197740,rebuilt,321,transition proposal
+19,395,73197750,rebuilt,313,transition proposal
+19,395,73197754,analytic,0,direct
+19,396,73197764,analytic,0,direct
+19,396,73197760,rebuilt,350,transition proposal
+19,397,73197770,rebuilt,325,transition proposal
+19,397,73197774,analytic,0,direct
+19,398,73197784,analytic,0,direct
+19,398,73197780,rebuilt,312,transition proposal
+19,399,73197790,rebuilt,345,transition proposal
+19,399,73197794,analytic,0,direct
+19,400,73197804,analytic,0,direct
+19,400,73197800,rebuilt,305,transition proposal
+19,401,73197810,rebuilt,308,transition proposal
+19,401,73197814,analytic,0,direct
+19,402,73197824,analytic,0,direct
+19,402,73197820,rebuilt,313,transition proposal
+19,403,73197830,rebuilt,314,transition proposal
+19,403,73197834,analytic,0,direct
+19,404,73197844,analytic,0,direct
+19,404,73197840,rebuilt,315,transition proposal
+19,405,73197850,rebuilt,331,transition proposal
+19,405,73197854,analytic,0,direct
+19,406,73197864,analytic,0,direct
+19,406,73197860,rebuilt,360,transition proposal
+19,407,73197870,rebuilt,322,transition proposal
+19,407,73197874,analytic,0,direct
+19,408,73197884,analytic,0,direct
+19,408,73197880,rebuilt,329,transition proposal
+19,409,73197890,rebuilt,351,transition proposal
+19,409,73197894,analytic,0,direct
+19,410,73197904,analytic,0,direct
+19,410,73197900,rebuilt,312,transition proposal
+19,411,73197910,rebuilt,316,transition proposal
+19,411,73197914,analytic,0,direct
+19,412,73197924,analytic,0,direct
+19,412,73197920,rebuilt,301,transition proposal
+19,413,73197930,rebuilt,346,transition proposal
+19,413,73197934,analytic,0,direct
+19,414,73197944,analytic,0,direct
+19,414,73197940,rebuilt,324,transition proposal
+19,415,73197950,rebuilt,329,transition proposal
+19,415,73197954,analytic,0,direct
+19,416,73197964,analytic,0,direct
+19,416,73197960,rebuilt,329,transition proposal
+19,417,73197970,rebuilt,320,transition proposal
+19,417,73197974,analytic,0,direct
+19,418,73197984,analytic,0,direct
+19,418,73197980,rebuilt,329,transition proposal
+19,419,73197990,rebuilt,336,transition proposal
+19,419,73197994,analytic,0,direct
+19,420,73198004,analytic,0,direct
+19,420,73198000,rebuilt,333,transition proposal
+19,421,73198010,rebuilt,320,transition proposal
+19,421,73198014,analytic,0,direct
+19,422,73198024,analytic,0,direct
+19,422,73198020,rebuilt,295,transition proposal
+19,423,73198030,rebuilt,307,transition proposal
+19,423,73198034,analytic,0,direct
+19,424,73198044,analytic,0,direct
+19,424,73198040,rebuilt,352,transition proposal
+19,425,73198050,rebuilt,349,transition proposal
+19,425,73198054,analytic,0,direct
+19,426,73198064,analytic,0,direct
+19,426,73198060,rebuilt,357,transition proposal
+19,427,73198070,rebuilt,365,transition proposal
+19,427,73198074,analytic,0,direct
+19,428,73198084,analytic,0,direct
+19,428,73198080,rebuilt,344,transition proposal
+19,429,73198090,rebuilt,329,transition proposal
+19,429,73198094,analytic,0,direct
+19,430,73198104,analytic,0,direct
+19,430,73198100,rebuilt,321,transition proposal
+19,431,73198110,rebuilt,292,transition proposal
+19,431,73198114,analytic,0,direct
+19,432,73198124,analytic,0,direct
+19,432,73198120,rebuilt,339,transition proposal
+19,433,73198130,rebuilt,352,transition proposal
+19,433,73198134,analytic,0,direct
+19,434,73198144,analytic,0,direct
+19,434,73198140,rebuilt,305,transition proposal
+19,435,73198150,rebuilt,343,transition proposal
+19,435,73198154,analytic,0,direct
+19,436,73198164,analytic,0,direct
+19,436,73198160,rebuilt,354,transition proposal
+19,437,73198170,rebuilt,341,transition proposal
+19,437,73198174,analytic,0,direct
+19,438,73198184,analytic,0,direct
+19,438,73198180,rebuilt,368,transition proposal
+19,439,73198190,rebuilt,328,transition proposal
+19,439,73198194,analytic,0,direct
+19,440,73198204,analytic,0,direct
+19,440,73198200,rebuilt,347,transition proposal
+19,441,73198210,rebuilt,331,transition proposal
+19,441,73198214,analytic,0,direct
+19,442,73198224,analytic,0,direct
+19,442,73198220,rebuilt,350,transition proposal
+19,443,73198230,rebuilt,336,transition proposal
+19,443,73198234,analytic,0,direct
+19,444,73198244,analytic,0,direct
+19,444,73198240,rebuilt,334,transition proposal
+19,445,73198250,rebuilt,357,transition proposal
+19,445,73198254,analytic,0,direct
+19,446,73198264,analytic,0,direct
+19,446,73198260,rebuilt,329,transition proposal
+19,447,73198270,rebuilt,304,transition proposal
+19,447,73198274,analytic,0,direct
+19,448,73198284,analytic,0,direct
+19,448,73198280,rebuilt,286,transition proposal
+19,449,73198290,rebuilt,317,transition proposal
+19,449,73198294,analytic,0,direct
+19,450,73198304,analytic,0,direct
+19,450,73198300,rebuilt,339,transition proposal
+19,451,73198310,rebuilt,292,transition proposal
+19,451,73198314,analytic,0,direct
+19,452,73198324,analytic,0,direct
+19,452,73198320,rebuilt,306,transition proposal
+19,453,73198330,rebuilt,314,transition proposal
+19,453,73198334,analytic,0,direct
+19,454,73198344,analytic,0,direct
+19,454,73198340,rebuilt,298,transition proposal
+19,455,73198350,rebuilt,319,transition proposal
+19,455,73198354,analytic,0,direct
+19,456,73198364,analytic,0,direct
+19,456,73198360,rebuilt,326,transition proposal
+19,457,73198370,rebuilt,291,transition proposal
+19,457,73198374,analytic,0,direct
+19,458,73198384,analytic,0,direct
+19,458,73198380,rebuilt,324,transition proposal
+19,459,73198390,rebuilt,322,transition proposal
+19,459,73198394,analytic,0,direct
+19,460,73198404,analytic,0,direct
+19,460,73198400,rebuilt,312,transition proposal
+19,461,73198410,rebuilt,334,transition proposal
+19,461,73198414,analytic,0,direct
+19,462,73198424,analytic,0,direct
+19,462,73198420,rebuilt,300,transition proposal
+19,463,73198430,rebuilt,340,transition proposal
+19,463,73198434,analytic,0,direct
+19,464,73198444,analytic,0,direct
+19,464,73198440,rebuilt,340,transition proposal
+19,465,73198450,rebuilt,338,transition proposal
+19,465,73198454,analytic,0,direct
+19,466,73198464,analytic,0,direct
+19,466,73198460,rebuilt,309,transition proposal
+19,467,73198470,rebuilt,354,transition proposal
+19,467,73198474,analytic,0,direct
+19,468,73198484,analytic,0,direct
+19,468,73198480,rebuilt,320,transition proposal
+19,469,73198490,rebuilt,284,transition proposal
+19,469,73198494,analytic,0,direct
+19,470,73198504,analytic,0,direct
+19,470,73198500,rebuilt,363,transition proposal
+19,471,73198510,rebuilt,313,transition proposal
+19,471,73198514,analytic,0,direct
+19,472,73198524,analytic,0,direct
+19,472,73198520,rebuilt,268,transition proposal
+19,473,73198530,rebuilt,321,transition proposal
+19,473,73198534,analytic,0,direct
+19,474,73198544,analytic,0,direct
+19,474,73198540,rebuilt,332,transition proposal
+19,475,73198550,rebuilt,308,transition proposal
+19,475,73198554,analytic,0,direct
+19,476,73198564,analytic,0,direct
+19,476,73198560,rebuilt,332,transition proposal
+19,477,73198570,rebuilt,330,transition proposal
+19,477,73198574,analytic,0,direct
+19,478,73198584,analytic,0,direct
+19,478,73198580,rebuilt,299,transition proposal
+19,479,73198590,rebuilt,353,transition proposal
+19,479,73198594,analytic,0,direct
+19,480,73198604,analytic,0,direct
+19,480,73198600,rebuilt,326,transition proposal
+19,481,73198610,rebuilt,298,transition proposal
+19,481,73198614,analytic,0,direct
+19,482,73198624,analytic,0,direct
+19,482,73198620,rebuilt,335,transition proposal
+19,483,73198630,rebuilt,353,transition proposal
+19,483,73198634,analytic,0,direct
+19,484,73198644,analytic,0,direct
+19,484,73198640,rebuilt,310,transition proposal
+19,485,73198650,rebuilt,306,transition proposal
+19,485,73198654,analytic,0,direct
+19,486,73198664,analytic,0,direct
+19,486,73198660,rebuilt,342,transition proposal
+19,487,73198670,rebuilt,323,transition proposal
+19,487,73198674,analytic,0,direct
+19,488,73198684,analytic,0,direct
+19,488,73198680,rebuilt,362,transition proposal
+19,489,73198690,rebuilt,312,transition proposal
+19,489,73198694,analytic,0,direct
+19,490,73198704,analytic,0,direct
+19,490,73198700,rebuilt,315,transition proposal
+19,491,73198710,rebuilt,311,transition proposal
+19,491,73198714,analytic,0,direct
+19,492,73198724,analytic,0,direct
+19,492,73198720,rebuilt,329,transition proposal
+19,493,73198730,rebuilt,322,transition proposal
+19,493,73198734,analytic,0,direct
+19,494,73198744,analytic,0,direct
+19,494,73198740,rebuilt,289,transition proposal
+19,495,73198750,rebuilt,347,transition proposal
+19,495,73198754,analytic,0,direct
+19,496,73198764,analytic,0,direct
+19,496,73198760,rebuilt,321,transition proposal
+19,497,73198770,rebuilt,302,transition proposal
+19,497,73198774,analytic,0,direct
+19,498,73198784,analytic,0,direct
+19,498,73198780,rebuilt,340,transition proposal
+19,499,73198790,rebuilt,327,transition proposal
+19,499,73198794,analytic,0,direct
+19,500,73198804,analytic,0,direct
+19,500,73198800,rebuilt,392,transition proposal
+19,501,73198810,rebuilt,321,transition proposal
+19,501,73198814,analytic,0,direct
+19,502,73198824,analytic,0,direct
+19,502,73198820,rebuilt,314,transition proposal
+19,503,73198830,rebuilt,327,transition proposal
+19,503,73198834,analytic,0,direct
+19,504,73198844,analytic,0,direct
+19,504,73198840,rebuilt,309,transition proposal
+19,505,73198850,rebuilt,273,transition proposal
+19,505,73198854,analytic,0,direct
+19,506,73198864,analytic,0,direct
+19,506,73198860,rebuilt,326,transition proposal
+19,507,73198870,rebuilt,320,transition proposal
+19,507,73198874,analytic,0,direct
+19,508,73198884,analytic,0,direct
+19,508,73198880,rebuilt,358,transition proposal
+19,509,73198890,rebuilt,320,transition proposal
+19,509,73198894,analytic,0,direct
+19,510,73198904,analytic,0,direct
+19,510,73198900,rebuilt,314,transition proposal
+19,511,73198910,rebuilt,322,transition proposal
+19,511,73198914,analytic,0,direct
+19,512,73198924,analytic,0,direct
+19,512,73198920,rebuilt,312,transition proposal
+19,513,73198930,rebuilt,364,transition proposal
+19,513,73198934,analytic,0,direct
+19,514,73198944,analytic,0,direct
+19,514,73198940,rebuilt,282,transition proposal
+19,515,73198950,rebuilt,314,transition proposal
+19,515,73198954,analytic,0,direct
+19,516,73198964,analytic,0,direct
+19,516,73198960,rebuilt,311,transition proposal
+19,517,73198970,rebuilt,336,transition proposal
+19,517,73198974,analytic,0,direct
+19,518,73198984,analytic,0,direct
+19,518,73198980,rebuilt,329,transition proposal
+19,519,73198990,rebuilt,339,transition proposal
+19,519,73198994,analytic,0,direct
+19,520,73199004,analytic,0,direct
+19,520,73199000,rebuilt,297,transition proposal
+19,521,73199010,rebuilt,314,transition proposal
+19,521,73199014,analytic,0,direct
+19,522,73199024,analytic,0,direct
+19,522,73199020,rebuilt,347,transition proposal
+19,523,73199030,rebuilt,301,transition proposal
+19,523,73199034,analytic,0,direct
+19,524,73199044,analytic,0,direct
+19,524,73199040,rebuilt,299,transition proposal
+19,525,73199050,rebuilt,330,transition proposal
+19,525,73199054,analytic,0,direct
+19,526,73199064,analytic,0,direct
+19,526,73199060,rebuilt,318,transition proposal
+19,527,73199070,rebuilt,302,transition proposal
+19,527,73199074,analytic,0,direct
+19,528,73199084,analytic,0,direct
+19,528,73199080,rebuilt,347,transition proposal
+19,529,73199090,rebuilt,340,transition proposal
+19,529,73199094,analytic,0,direct
+19,530,73199104,analytic,0,direct
+19,530,73199100,rebuilt,304,transition proposal
+19,531,73199110,rebuilt,351,transition proposal
+19,531,73199114,analytic,0,direct
+19,532,73199124,analytic,0,direct
+19,532,73199120,rebuilt,316,transition proposal
+19,533,73199130,rebuilt,312,transition proposal
+19,533,73199134,analytic,0,direct
+19,534,73199144,analytic,0,direct
+19,534,73199140,rebuilt,336,transition proposal
+19,535,73199150,rebuilt,357,transition proposal
+19,535,73199154,analytic,0,direct
+19,536,73199164,analytic,0,direct
+19,536,73199160,rebuilt,364,transition proposal
+19,537,73199170,rebuilt,306,transition proposal
+19,537,73199174,analytic,0,direct
+19,538,73199184,analytic,0,direct
+19,538,73199180,rebuilt,332,transition proposal
+19,539,73199190,rebuilt,256,transition proposal
+19,539,73199194,analytic,0,direct
+19,540,73199204,analytic,0,direct
+19,540,73199200,rebuilt,343,transition proposal
+19,541,73199210,rebuilt,285,transition proposal
+19,541,73199214,analytic,0,direct
+19,542,73199224,analytic,0,direct
+19,542,73199220,rebuilt,316,transition proposal
+19,543,73199230,rebuilt,336,transition proposal
+19,543,73199234,analytic,0,direct
+19,544,73199244,analytic,0,direct
+19,544,73199240,rebuilt,346,transition proposal
+19,545,73199250,rebuilt,312,transition proposal
+19,545,73199254,analytic,0,direct
+19,546,73199264,analytic,0,direct
+19,546,73199260,rebuilt,339,transition proposal
+19,547,73199270,rebuilt,327,transition proposal
+19,547,73199274,analytic,0,direct
+19,548,73199284,analytic,0,direct
+19,548,73199280,rebuilt,309,transition proposal
+19,549,73199290,rebuilt,286,transition proposal
+19,549,73199294,analytic,0,direct
+19,550,73199304,analytic,0,direct
+19,550,73199300,rebuilt,298,transition proposal
+19,551,73199310,rebuilt,286,transition proposal
+19,551,73199314,analytic,0,direct
+19,552,73199324,analytic,0,direct
+19,552,73199320,rebuilt,332,transition proposal
+19,553,73199330,rebuilt,378,transition proposal
+19,553,73199334,analytic,0,direct
+19,554,73199344,analytic,0,direct
+19,554,73199340,rebuilt,300,transition proposal
+19,555,73199350,rebuilt,320,transition proposal
+19,555,73199354,analytic,0,direct
+19,556,73199364,analytic,0,direct
+19,556,73199360,rebuilt,318,transition proposal
+19,557,73199370,rebuilt,330,transition proposal
+19,557,73199374,analytic,0,direct
+19,558,73199384,analytic,0,direct
+19,558,73199380,rebuilt,320,transition proposal
+19,559,73199390,rebuilt,306,transition proposal
+19,559,73199394,analytic,0,direct
+19,560,73199404,analytic,0,direct
+19,560,73199400,rebuilt,322,transition proposal
+19,561,73199410,rebuilt,307,transition proposal
+19,561,73199414,analytic,0,direct
+19,562,73199424,analytic,0,direct
+19,562,73199420,rebuilt,332,transition proposal
+19,563,73199430,rebuilt,313,transition proposal
+19,563,73199434,analytic,0,direct
+19,564,73199444,analytic,0,direct
+19,564,73199440,rebuilt,318,transition proposal
+19,565,73199450,rebuilt,320,transition proposal
+19,565,73199454,analytic,0,direct
+19,566,73199464,analytic,0,direct
+19,566,73199460,rebuilt,308,transition proposal
+19,567,73199470,rebuilt,338,transition proposal
+19,567,73199474,analytic,0,direct
+19,568,73199484,analytic,0,direct
+19,568,73199480,rebuilt,301,transition proposal
+19,569,73199490,rebuilt,338,transition proposal
+19,569,73199494,analytic,0,direct
+19,570,73199504,analytic,0,direct
+19,570,73199500,rebuilt,372,transition proposal
+19,571,73199510,rebuilt,336,transition proposal
+19,571,73199514,analytic,0,direct
+19,572,73199524,analytic,0,direct
+19,572,73199520,rebuilt,339,transition proposal
+19,573,73199530,rebuilt,339,transition proposal
+19,573,73199534,analytic,0,direct
+19,574,73199544,analytic,0,direct
+19,574,73199540,rebuilt,345,transition proposal
+19,575,73199550,rebuilt,318,transition proposal
+19,575,73199554,analytic,0,direct
+19,576,73199564,analytic,0,direct
+19,576,73199560,rebuilt,300,transition proposal
+19,577,73199570,rebuilt,316,transition proposal
+19,577,73199574,analytic,0,direct
+19,578,73199584,analytic,0,direct
+19,578,73199580,rebuilt,312,transition proposal
+19,579,73199590,rebuilt,317,transition proposal
+19,579,73199594,analytic,0,direct
+19,580,73199604,analytic,0,direct
+19,580,73199600,rebuilt,299,transition proposal
+19,581,73199610,rebuilt,344,transition proposal
+19,581,73199614,analytic,0,direct
+19,582,73199624,analytic,0,direct
+19,582,73199620,rebuilt,300,transition proposal
+19,583,73199630,rebuilt,309,transition proposal
+19,583,73199634,analytic,0,direct
+19,584,73199644,analytic,0,direct
+19,584,73199640,rebuilt,323,transition proposal
+19,585,73199650,rebuilt,294,transition proposal
+19,585,73199654,analytic,0,direct
+19,586,73199664,analytic,0,direct
+19,586,73199660,rebuilt,290,transition proposal
+19,587,73199670,rebuilt,327,transition proposal
+19,587,73199674,analytic,0,direct
+19,588,73199684,analytic,0,direct
+19,588,73199680,rebuilt,347,transition proposal
+19,589,73199690,rebuilt,310,transition proposal
+19,589,73199694,analytic,0,direct
+19,590,73199704,analytic,0,direct
+19,590,73199700,rebuilt,330,transition proposal
+19,591,73199710,rebuilt,335,transition proposal
+19,591,73199714,analytic,0,direct
+19,592,73199724,analytic,0,direct
+19,592,73199720,rebuilt,327,transition proposal
+19,593,73199730,rebuilt,316,transition proposal
+19,593,73199734,analytic,0,direct
+19,594,73199744,analytic,0,direct
+19,594,73199740,rebuilt,340,transition proposal
+19,595,73199750,rebuilt,317,transition proposal
+19,595,73199754,analytic,0,direct
+19,596,73199764,analytic,0,direct
+19,596,73199760,rebuilt,314,transition proposal
+19,597,73199770,rebuilt,310,transition proposal
+19,597,73199774,analytic,0,direct
+19,598,73199784,analytic,0,direct
+19,598,73199780,rebuilt,341,transition proposal
+19,599,73199790,rebuilt,323,transition proposal
+19,599,73199794,analytic,0,direct
+19,600,73199804,analytic,0,direct
+19,600,73199800,rebuilt,347,transition proposal
+19,601,73199810,rebuilt,335,transition proposal
+19,601,73199814,analytic,0,direct
+19,602,73199824,analytic,0,direct
+19,602,73199820,rebuilt,336,transition proposal
+19,603,73199830,rebuilt,309,transition proposal
+19,603,73199834,analytic,0,direct
+19,604,73199844,analytic,0,direct
+19,604,73199840,rebuilt,305,transition proposal
+19,605,73199850,rebuilt,307,transition proposal
+19,605,73199854,analytic,0,direct
+19,606,73199864,analytic,0,direct
+19,606,73199860,rebuilt,328,transition proposal
+19,607,73199870,rebuilt,292,transition proposal
+19,607,73199874,analytic,0,direct
+19,608,73199884,analytic,0,direct
+19,608,73199880,rebuilt,320,transition proposal
+19,609,73199890,rebuilt,335,transition proposal
+19,609,73199894,analytic,0,direct
+19,610,73199904,analytic,0,direct
+19,610,73199900,rebuilt,338,transition proposal
+19,611,73199910,rebuilt,326,transition proposal
+19,611,73199914,analytic,0,direct
+19,612,73199924,analytic,0,direct
+19,612,73199920,rebuilt,299,transition proposal
+19,613,73199930,rebuilt,350,transition proposal
+19,613,73199934,analytic,0,direct
+19,614,73199944,analytic,0,direct
+19,614,73199940,rebuilt,320,transition proposal
+19,615,73199950,rebuilt,321,transition proposal
+19,615,73199954,analytic,0,direct
+19,616,73199964,analytic,0,direct
+19,616,73199960,rebuilt,318,transition proposal
+19,617,73199970,rebuilt,295,transition proposal
+19,617,73199974,analytic,0,direct
+19,618,73199984,analytic,0,direct
+19,618,73199980,rebuilt,326,transition proposal
+19,619,73199990,rebuilt,342,transition proposal
+19,619,73199994,analytic,0,direct
+19,620,73200004,analytic,0,direct
+19,620,73200000,rebuilt,373,transition proposal
+19,621,73200010,rebuilt,304,transition proposal
+19,621,73200014,analytic,0,direct
+19,622,73200024,analytic,0,direct
+19,622,73200020,rebuilt,322,transition proposal
+19,623,73200030,rebuilt,352,transition proposal
+19,623,73200034,analytic,0,direct
+19,624,73200044,analytic,0,direct
+19,624,73200040,rebuilt,308,transition proposal
+19,625,73200050,rebuilt,345,transition proposal
+19,625,73200054,analytic,0,direct
+19,626,73200064,analytic,0,direct
+19,626,73200060,rebuilt,301,transition proposal
+19,627,73200070,rebuilt,325,transition proposal
+19,627,73200074,analytic,0,direct
+19,628,73200084,analytic,0,direct
+19,628,73200080,rebuilt,328,transition proposal
+19,629,73200090,rebuilt,315,transition proposal
+19,629,73200094,analytic,0,direct
+19,630,73200104,analytic,0,direct
+19,630,73200100,rebuilt,357,transition proposal
+19,631,73200110,rebuilt,330,transition proposal
+19,631,73200114,analytic,0,direct
+19,632,73200124,analytic,0,direct
+19,632,73200120,rebuilt,347,transition proposal
+19,633,73200130,rebuilt,322,transition proposal
+19,633,73200134,analytic,0,direct
+19,634,73200144,analytic,0,direct
+19,634,73200140,rebuilt,342,transition proposal
+19,635,73200150,rebuilt,331,transition proposal
+19,635,73200154,analytic,0,direct
+19,636,73200164,analytic,0,direct
+19,636,73200160,rebuilt,340,transition proposal
+19,637,73200170,rebuilt,318,transition proposal
+19,637,73200174,analytic,0,direct
+19,638,73200184,analytic,0,direct
+19,638,73200180,rebuilt,306,transition proposal
+19,639,73200190,rebuilt,338,transition proposal
+19,639,73200194,analytic,0,direct
+19,640,73200204,analytic,0,direct
+19,640,73200200,rebuilt,342,transition proposal
+19,641,73200210,rebuilt,348,transition proposal
+19,641,73200214,analytic,0,direct
+19,642,73200224,analytic,0,direct
+19,642,73200220,rebuilt,295,transition proposal
+19,643,73200230,rebuilt,364,transition proposal
+19,643,73200234,analytic,0,direct
+19,644,73200244,analytic,0,direct
+19,644,73200240,rebuilt,318,transition proposal
+19,645,73200250,rebuilt,364,transition proposal
+19,645,73200254,analytic,0,direct
+19,646,73200264,analytic,0,direct
+19,646,73200260,rebuilt,306,transition proposal
+19,647,73200270,rebuilt,312,transition proposal
+19,647,73200274,analytic,0,direct
+19,648,73200284,analytic,0,direct
+19,648,73200280,rebuilt,340,transition proposal
+19,649,73200290,rebuilt,329,transition proposal
+19,649,73200294,analytic,0,direct
+19,650,73200304,analytic,0,direct
+19,650,73200300,rebuilt,316,transition proposal
+19,651,73200310,rebuilt,339,transition proposal
+19,651,73200314,analytic,0,direct
+19,652,73200324,analytic,0,direct
+19,652,73200320,rebuilt,307,transition proposal
+19,653,73200330,rebuilt,328,transition proposal
+19,653,73200334,analytic,0,direct
+19,654,73200344,analytic,0,direct
+19,654,73200340,rebuilt,311,transition proposal
+19,655,73200350,rebuilt,336,transition proposal
+19,655,73200354,analytic,0,direct
+19,656,73200364,analytic,0,direct
+19,656,73200360,rebuilt,327,transition proposal
+19,657,73200370,rebuilt,315,transition proposal
+19,657,73200374,analytic,0,direct
+19,658,73200384,analytic,0,direct
+19,658,73200380,rebuilt,319,transition proposal
+19,659,73200390,rebuilt,332,transition proposal
+19,659,73200394,analytic,0,direct
+19,660,73200404,analytic,0,direct
+19,660,73200400,rebuilt,288,transition proposal
+19,661,73200410,rebuilt,341,transition proposal
+19,661,73200414,analytic,0,direct
+19,662,73200424,analytic,0,direct
+19,662,73200420,rebuilt,327,transition proposal
+19,663,73200430,rebuilt,353,transition proposal
+19,663,73200434,analytic,0,direct
+19,664,73200444,analytic,0,direct
+19,664,73200440,rebuilt,315,transition proposal
+19,665,73200450,rebuilt,339,transition proposal
+19,665,73200454,analytic,0,direct
+19,666,73200464,analytic,0,direct
+19,666,73200460,rebuilt,330,transition proposal
+19,667,73200470,rebuilt,320,transition proposal
+19,667,73200474,analytic,0,direct
+19,668,73200484,analytic,0,direct
+19,668,73200480,rebuilt,339,transition proposal
+19,669,73200490,rebuilt,324,transition proposal
+19,669,73200494,analytic,0,direct
+19,670,73200504,analytic,0,direct
+19,670,73200500,rebuilt,311,transition proposal
+19,671,73200510,rebuilt,310,transition proposal
+19,671,73200514,analytic,0,direct
+19,672,73200524,analytic,0,direct
+19,672,73200520,rebuilt,336,transition proposal
+19,673,73200530,rebuilt,321,transition proposal
+19,673,73200534,analytic,0,direct
+19,674,73200544,analytic,0,direct
+19,674,73200540,rebuilt,298,transition proposal
+19,675,73200550,rebuilt,310,transition proposal
+19,675,73200554,analytic,0,direct
+19,676,73200564,analytic,0,direct
+19,676,73200560,rebuilt,362,transition proposal
+19,677,73200570,rebuilt,312,transition proposal
+19,677,73200574,analytic,0,direct
+19,678,73200584,analytic,0,direct
+19,678,73200580,rebuilt,340,transition proposal
+19,679,73200590,rebuilt,288,transition proposal
+19,679,73200594,analytic,0,direct
+19,680,73200604,analytic,0,direct
+19,680,73200600,rebuilt,295,transition proposal
+19,681,73200610,rebuilt,342,transition proposal
+19,681,73200614,analytic,0,direct
+19,682,73200624,analytic,0,direct
+19,682,73200620,rebuilt,320,transition proposal
+19,683,73200630,rebuilt,345,transition proposal
+19,683,73200634,analytic,0,direct
+19,684,73200644,analytic,0,direct
+19,684,73200640,rebuilt,339,transition proposal
+19,685,73200650,rebuilt,304,transition proposal
+19,685,73200654,analytic,0,direct
+19,686,73200664,analytic,0,direct
+19,686,73200660,rebuilt,347,transition proposal
+19,687,73200670,rebuilt,306,transition proposal
+19,687,73200674,analytic,0,direct
+19,688,73200684,analytic,0,direct
+19,688,73200680,rebuilt,335,transition proposal
+19,689,73200690,rebuilt,338,transition proposal
+19,689,73200694,analytic,0,direct
+19,690,73200704,analytic,0,direct
+19,690,73200700,rebuilt,341,transition proposal
+19,691,73200710,rebuilt,312,transition proposal
+19,691,73200714,analytic,0,direct
+19,692,73200724,analytic,0,direct
+19,692,73200720,rebuilt,317,transition proposal
+19,693,73200730,rebuilt,321,transition proposal
+19,693,73200734,analytic,0,direct
+19,694,73200744,analytic,0,direct
+19,694,73200740,rebuilt,307,transition proposal
+19,695,73200750,rebuilt,352,transition proposal
+19,695,73200754,analytic,0,direct
+19,696,73200764,analytic,0,direct
+19,696,73200760,rebuilt,320,transition proposal
+19,697,73200770,rebuilt,305,transition proposal
+19,697,73200774,analytic,0,direct
+19,698,73200784,analytic,0,direct
+19,698,73200780,rebuilt,305,transition proposal
+19,699,73200790,rebuilt,323,transition proposal
+19,699,73200794,analytic,0,direct
+19,700,73200804,analytic,0,direct
+19,700,73200800,rebuilt,332,transition proposal
+19,701,73200810,rebuilt,327,transition proposal
+19,701,73200814,analytic,0,direct
+19,702,73200824,analytic,0,direct
+19,702,73200820,rebuilt,298,transition proposal
+19,703,73200830,rebuilt,305,transition proposal
+19,703,73200834,analytic,0,direct
+19,704,73200844,analytic,0,direct
+19,704,73200840,rebuilt,314,transition proposal
+19,705,73200850,rebuilt,332,transition proposal
+19,705,73200854,analytic,0,direct
+19,706,73200864,analytic,0,direct
+19,706,73200860,rebuilt,336,transition proposal
+19,707,73200870,rebuilt,308,transition proposal
+19,707,73200874,analytic,0,direct
+19,708,73200884,analytic,0,direct
+19,708,73200880,rebuilt,348,transition proposal
+19,709,73200890,rebuilt,267,transition proposal
+19,709,73200894,analytic,0,direct
+19,710,73200904,analytic,0,direct
+19,710,73200900,rebuilt,303,transition proposal
+19,711,73200910,rebuilt,317,transition proposal
+19,711,73200914,analytic,0,direct
+19,712,73200924,analytic,0,direct
+19,712,73200920,rebuilt,317,transition proposal
+19,713,73200930,rebuilt,343,transition proposal
+19,713,73200934,analytic,0,direct
+19,714,73200944,analytic,0,direct
+19,714,73200940,rebuilt,298,transition proposal
+19,715,73200950,rebuilt,330,transition proposal
+19,715,73200954,analytic,0,direct
+19,716,73200964,analytic,0,direct
+19,716,73200960,rebuilt,305,transition proposal
+19,717,73200970,rebuilt,307,transition proposal
+19,717,73200974,analytic,0,direct
+19,718,73200984,analytic,0,direct
+19,718,73200980,rebuilt,307,transition proposal
+19,719,73200990,rebuilt,334,transition proposal
+19,719,73200994,analytic,0,direct
+19,720,73201004,analytic,0,direct
+19,720,73201000,rebuilt,355,transition proposal
+19,721,73201010,rebuilt,326,transition proposal
+19,721,73201014,analytic,0,direct
+19,722,73201024,analytic,0,direct
+19,722,73201020,rebuilt,312,transition proposal
+19,723,73201030,rebuilt,323,transition proposal
+19,723,73201034,analytic,0,direct
+19,724,73201044,analytic,0,direct
+19,724,73201040,rebuilt,335,transition proposal
+19,725,73201050,rebuilt,300,transition proposal
+19,725,73201054,analytic,0,direct
+19,726,73201064,analytic,0,direct
+19,726,73201060,rebuilt,349,transition proposal
+19,727,73201070,rebuilt,340,transition proposal
+19,727,73201074,analytic,0,direct
+19,728,73201084,analytic,0,direct
+19,728,73201080,rebuilt,311,transition proposal
+19,729,73201090,rebuilt,312,transition proposal
+19,729,73201094,analytic,0,direct
+19,730,73201104,analytic,0,direct
+19,730,73201100,rebuilt,350,transition proposal
+19,731,73201110,rebuilt,308,transition proposal
+19,731,73201114,analytic,0,direct
+19,732,73201124,analytic,0,direct
+19,732,73201120,rebuilt,334,transition proposal
+19,733,73201130,rebuilt,322,transition proposal
+19,733,73201134,analytic,0,direct
+19,734,73201144,analytic,0,direct
+19,734,73201140,rebuilt,325,transition proposal
+19,735,73201150,rebuilt,316,transition proposal
+19,735,73201154,analytic,0,direct
+19,736,73201164,analytic,0,direct
+19,736,73201160,rebuilt,329,transition proposal
+19,737,73201170,rebuilt,330,transition proposal
+19,737,73201174,analytic,0,direct
+19,738,73201184,analytic,0,direct
+19,738,73201180,rebuilt,311,transition proposal
+19,739,73201190,rebuilt,333,transition proposal
+19,739,73201194,analytic,0,direct
+19,740,73201204,analytic,0,direct
+19,740,73201200,rebuilt,304,transition proposal
+19,741,73201210,rebuilt,318,transition proposal
+19,741,73201214,analytic,0,direct
+19,742,73201224,analytic,0,direct
+19,742,73201220,rebuilt,341,transition proposal
+19,743,73201230,rebuilt,366,transition proposal
+19,743,73201234,analytic,0,direct
+19,744,73201244,analytic,0,direct
+19,744,73201240,rebuilt,305,transition proposal
+19,745,73201250,rebuilt,350,transition proposal
+19,745,73201254,analytic,0,direct
+19,746,73201264,analytic,0,direct
+19,746,73201260,rebuilt,303,transition proposal
+19,747,73201270,rebuilt,321,transition proposal
+19,747,73201274,analytic,0,direct
+19,748,73201284,analytic,0,direct
+19,748,73201280,rebuilt,319,transition proposal
+19,749,73201290,rebuilt,351,transition proposal
+19,749,73201294,analytic,0,direct
+19,750,73201304,analytic,0,direct
+19,750,73201300,rebuilt,317,transition proposal
+19,751,73201310,rebuilt,316,transition proposal
+19,751,73201314,analytic,0,direct
+19,752,73201324,analytic,0,direct
+19,752,73201320,rebuilt,321,transition proposal
+19,753,73201330,rebuilt,349,transition proposal
+19,753,73201334,analytic,0,direct
+19,754,73201344,analytic,0,direct
+19,754,73201340,rebuilt,355,transition proposal
+19,755,73201350,rebuilt,323,transition proposal
+19,755,73201354,analytic,0,direct
+19,756,73201364,analytic,0,direct
+19,756,73201360,rebuilt,327,transition proposal
+19,757,73201370,rebuilt,316,transition proposal
+19,757,73201374,analytic,0,direct
+19,758,73201384,analytic,0,direct
+19,758,73201380,rebuilt,319,transition proposal
+19,759,73201390,rebuilt,340,transition proposal
+19,759,73201394,analytic,0,direct
+19,760,73201404,analytic,0,direct
+19,760,73201400,rebuilt,302,transition proposal
+19,761,73201410,rebuilt,333,transition proposal
+19,761,73201414,analytic,0,direct
+19,762,73201424,analytic,0,direct
+19,762,73201420,rebuilt,310,transition proposal
+19,763,73201430,rebuilt,313,transition proposal
+19,763,73201434,analytic,0,direct
+19,764,73201444,analytic,0,direct
+19,764,73201440,rebuilt,309,transition proposal
+19,765,73201450,rebuilt,368,transition proposal
+19,765,73201454,analytic,0,direct
+19,766,73201464,analytic,0,direct
+19,766,73201460,rebuilt,322,transition proposal
+19,767,73201470,rebuilt,328,transition proposal
+19,767,73201474,analytic,0,direct
+20,0,73293804,analytic,0,direct
+20,0,73293800,rebuilt,568,transition proposal
+20,0,73293802,leap,0,event proposal
+20,1,73293810,rebuilt,604,transition proposal
+20,1,73293812,leap,0,event proposal
+20,1,73293814,analytic,0,direct
+20,2,73293822,leap,0,event proposal
+20,2,73293824,analytic,0,direct
+20,2,73293820,rebuilt,575,transition proposal
+20,3,73293834,analytic,0,direct
+20,3,73293830,rebuilt,541,transition proposal
+20,3,73293832,leap,0,event proposal
+20,4,73293840,rebuilt,579,transition proposal
+20,4,73293842,leap,0,event proposal
+20,4,73293844,analytic,0,direct
+20,5,73293852,leap,0,event proposal
+20,5,73293854,analytic,0,direct
+20,5,73293850,rebuilt,539,transition proposal
+20,6,73293864,analytic,0,direct
+20,6,73293860,rebuilt,557,transition proposal
+20,6,73293862,leap,0,event proposal
+20,7,73293870,rebuilt,577,transition proposal
+20,7,73293872,leap,0,event proposal
+20,7,73293874,analytic,0,direct
+20,8,73293882,leap,0,event proposal
+20,8,73293884,analytic,0,direct
+20,8,73293880,rebuilt,552,transition proposal
+20,9,73293894,analytic,0,direct
+20,9,73293890,rebuilt,555,transition proposal
+20,9,73293892,leap,0,event proposal
+20,10,73293900,rebuilt,553,transition proposal
+20,10,73293902,leap,0,event proposal
+20,10,73293904,analytic,0,direct
+20,11,73293912,leap,0,event proposal
+20,11,73293914,analytic,0,direct
+20,11,73293910,rebuilt,595,transition proposal
+20,12,73293924,analytic,0,direct
+20,12,73293920,rebuilt,517,transition proposal
+20,12,73293922,leap,0,event proposal
+20,13,73293930,rebuilt,600,transition proposal
+20,13,73293932,leap,0,event proposal
+20,13,73293934,analytic,0,direct
+20,14,73293942,leap,0,event proposal
+20,14,73293944,analytic,0,direct
+20,14,73293940,rebuilt,534,transition proposal
+20,15,73293954,analytic,0,direct
+20,15,73293950,rebuilt,564,transition proposal
+20,15,73293952,leap,0,event proposal
+20,16,73293960,rebuilt,569,transition proposal
+20,16,73293962,leap,0,event proposal
+20,16,73293964,analytic,0,direct
+20,17,73293972,leap,0,event proposal
+20,17,73293974,analytic,0,direct
+20,17,73293970,rebuilt,551,transition proposal
+20,18,73293984,analytic,0,direct
+20,18,73293980,rebuilt,518,transition proposal
+20,18,73293982,leap,0,event proposal
+20,19,73293990,rebuilt,515,transition proposal
+20,19,73293992,leap,0,event proposal
+20,19,73293994,analytic,0,direct
+20,20,73294002,leap,0,event proposal
+20,20,73294004,analytic,0,direct
+20,20,73294000,rebuilt,543,transition proposal
+20,21,73294014,analytic,0,direct
+20,21,73294010,rebuilt,535,transition proposal
+20,21,73294012,leap,0,event proposal
+20,22,73294020,rebuilt,549,transition proposal
+20,22,73294022,leap,0,event proposal
+20,22,73294024,analytic,0,direct
+20,23,73294032,leap,0,event proposal
+20,23,73294034,analytic,0,direct
+20,23,73294030,rebuilt,538,transition proposal
+20,24,73294044,analytic,0,direct
+20,24,73294040,rebuilt,555,transition proposal
+20,24,73294042,leap,0,event proposal
+20,25,73294050,rebuilt,518,transition proposal
+20,25,73294052,leap,0,event proposal
+20,25,73294054,analytic,0,direct
+20,26,73294062,leap,0,event proposal
+20,26,73294064,analytic,0,direct
+20,26,73294060,rebuilt,587,transition proposal
+20,27,73294074,analytic,0,direct
+20,27,73294070,rebuilt,597,transition proposal
+20,27,73294072,leap,0,event proposal
+20,28,73294080,rebuilt,591,transition proposal
+20,28,73294082,leap,0,event proposal
+20,28,73294084,analytic,0,direct
+20,29,73294092,leap,0,event proposal
+20,29,73294094,analytic,0,direct
+20,29,73294090,rebuilt,540,transition proposal
+20,30,73294104,analytic,0,direct
+20,30,73294100,rebuilt,542,transition proposal
+20,30,73294102,leap,0,event proposal
+20,31,73294110,rebuilt,522,transition proposal
+20,31,73294112,leap,0,event proposal
+20,31,73294114,analytic,0,direct
+20,32,73294122,leap,0,event proposal
+20,32,73294124,analytic,0,direct
+20,32,73294120,rebuilt,564,transition proposal
+20,33,73294134,analytic,0,direct
+20,33,73294130,rebuilt,533,transition proposal
+20,33,73294132,leap,0,event proposal
+20,34,73294140,rebuilt,613,transition proposal
+20,34,73294142,leap,0,event proposal
+20,34,73294144,analytic,0,direct
+20,35,73294152,leap,0,event proposal
+20,35,73294154,analytic,0,direct
+20,35,73294150,rebuilt,579,transition proposal
+20,36,73294164,analytic,0,direct
+20,36,73294160,rebuilt,602,transition proposal
+20,36,73294162,leap,0,event proposal
+20,37,73294170,rebuilt,570,transition proposal
+20,37,73294172,leap,0,event proposal
+20,37,73294174,analytic,0,direct
+20,38,73294182,leap,0,event proposal
+20,38,73294184,analytic,0,direct
+20,38,73294180,rebuilt,589,transition proposal
+20,39,73294194,analytic,0,direct
+20,39,73294190,rebuilt,583,transition proposal
+20,39,73294192,leap,0,event proposal
+20,40,73294200,rebuilt,578,transition proposal
+20,40,73294202,leap,0,event proposal
+20,40,73294204,analytic,0,direct
+20,41,73294212,leap,0,event proposal
+20,41,73294214,analytic,0,direct
+20,41,73294210,rebuilt,568,transition proposal
+20,42,73294224,analytic,0,direct
+20,42,73294220,rebuilt,545,transition proposal
+20,42,73294222,leap,0,event proposal
+20,43,73294230,rebuilt,597,transition proposal
+20,43,73294232,leap,0,event proposal
+20,43,73294234,analytic,0,direct
+20,44,73294242,leap,0,event proposal
+20,44,73294244,analytic,0,direct
+20,44,73294240,rebuilt,580,transition proposal
+20,45,73294254,analytic,0,direct
+20,45,73294250,rebuilt,554,transition proposal
+20,45,73294252,leap,0,event proposal
+20,46,73294260,rebuilt,539,transition proposal
+20,46,73294262,leap,0,event proposal
+20,46,73294264,analytic,0,direct
+20,47,73294272,leap,0,event proposal
+20,47,73294274,analytic,0,direct
+20,47,73294270,rebuilt,535,transition proposal
+20,48,73294284,analytic,0,direct
+20,48,73294280,rebuilt,548,transition proposal
+20,48,73294282,leap,0,event proposal
+20,49,73294290,rebuilt,563,transition proposal
+20,49,73294292,leap,0,event proposal
+20,49,73294294,analytic,0,direct
+20,50,73294302,leap,0,event proposal
+20,50,73294304,analytic,0,direct
+20,50,73294300,rebuilt,572,transition proposal
+20,51,73294314,analytic,0,direct
+20,51,73294310,rebuilt,568,transition proposal
+20,51,73294312,leap,0,event proposal
+20,52,73294320,rebuilt,574,transition proposal
+20,52,73294322,leap,0,event proposal
+20,52,73294324,analytic,0,direct
+20,53,73294332,leap,0,event proposal
+20,53,73294334,analytic,0,direct
+20,53,73294330,rebuilt,608,transition proposal
+20,54,73294344,analytic,0,direct
+20,54,73294340,rebuilt,531,transition proposal
+20,54,73294342,leap,0,event proposal
+20,55,73294350,rebuilt,558,transition proposal
+20,55,73294352,leap,0,event proposal
+20,55,73294354,analytic,0,direct
+20,56,73294362,leap,0,event proposal
+20,56,73294364,analytic,0,direct
+20,56,73294360,rebuilt,553,transition proposal
+20,57,73294374,analytic,0,direct
+20,57,73294370,rebuilt,527,transition proposal
+20,57,73294372,leap,0,event proposal
+20,58,73294380,rebuilt,551,transition proposal
+20,58,73294382,leap,0,event proposal
+20,58,73294384,analytic,0,direct
+20,59,73294392,leap,0,event proposal
+20,59,73294394,analytic,0,direct
+20,59,73294390,rebuilt,576,transition proposal
+20,60,73294404,analytic,0,direct
+20,60,73294400,rebuilt,571,transition proposal
+20,60,73294402,leap,0,event proposal
+20,61,73294410,rebuilt,531,transition proposal
+20,61,73294412,leap,0,event proposal
+20,61,73294414,analytic,0,direct
+20,62,73294422,leap,0,event proposal
+20,62,73294424,analytic,0,direct
+20,62,73294420,rebuilt,600,transition proposal
+20,63,73294434,analytic,0,direct
+20,63,73294430,rebuilt,536,transition proposal
+20,63,73294432,leap,0,event proposal
+20,64,73294440,rebuilt,604,transition proposal
+20,64,73294442,leap,0,event proposal
+20,64,73294444,analytic,0,direct
+20,65,73294452,leap,0,event proposal
+20,65,73294454,analytic,0,direct
+20,65,73294450,rebuilt,594,transition proposal
+20,66,73294464,analytic,0,direct
+20,66,73294460,rebuilt,570,transition proposal
+20,66,73294462,leap,0,event proposal
+20,67,73294470,rebuilt,529,transition proposal
+20,67,73294472,leap,0,event proposal
+20,67,73294474,analytic,0,direct
+20,68,73294482,leap,0,event proposal
+20,68,73294484,analytic,0,direct
+20,68,73294480,rebuilt,560,transition proposal
+20,69,73294494,analytic,0,direct
+20,69,73294490,rebuilt,564,transition proposal
+20,69,73294492,leap,0,event proposal
+20,70,73294500,rebuilt,554,transition proposal
+20,70,73294502,leap,0,event proposal
+20,70,73294504,analytic,0,direct
+20,71,73294512,leap,0,event proposal
+20,71,73294514,analytic,0,direct
+20,71,73294510,rebuilt,552,transition proposal
+20,72,73294524,analytic,0,direct
+20,72,73294520,rebuilt,610,transition proposal
+20,72,73294522,leap,0,event proposal
+20,73,73294530,rebuilt,601,transition proposal
+20,73,73294532,leap,0,event proposal
+20,73,73294534,analytic,0,direct
+20,74,73294542,leap,0,event proposal
+20,74,73294544,analytic,0,direct
+20,74,73294540,rebuilt,562,transition proposal
+20,75,73294554,analytic,0,direct
+20,75,73294550,rebuilt,575,transition proposal
+20,75,73294552,leap,0,event proposal
+20,76,73294560,rebuilt,584,transition proposal
+20,76,73294562,leap,0,event proposal
+20,76,73294564,analytic,0,direct
+20,77,73294572,leap,0,event proposal
+20,77,73294574,analytic,0,direct
+20,77,73294570,rebuilt,528,transition proposal
+20,78,73294584,analytic,0,direct
+20,78,73294580,rebuilt,546,transition proposal
+20,78,73294582,leap,0,event proposal
+20,79,73294590,rebuilt,562,transition proposal
+20,79,73294592,leap,0,event proposal
+20,79,73294594,analytic,0,direct
+20,80,73294602,leap,0,event proposal
+20,80,73294604,analytic,0,direct
+20,80,73294600,rebuilt,556,transition proposal
+20,81,73294614,analytic,0,direct
+20,81,73294610,rebuilt,529,transition proposal
+20,81,73294612,leap,0,event proposal
+20,82,73294620,rebuilt,574,transition proposal
+20,82,73294622,leap,0,event proposal
+20,82,73294624,analytic,0,direct
+20,83,73294632,leap,0,event proposal
+20,83,73294634,analytic,0,direct
+20,83,73294630,rebuilt,528,transition proposal
+20,84,73294644,analytic,0,direct
+20,84,73294640,rebuilt,551,transition proposal
+20,84,73294642,leap,0,event proposal
+20,85,73294650,rebuilt,541,transition proposal
+20,85,73294652,leap,0,event proposal
+20,85,73294654,analytic,0,direct
+20,86,73294662,leap,0,event proposal
+20,86,73294664,analytic,0,direct
+20,86,73294660,rebuilt,558,transition proposal
+20,87,73294674,analytic,0,direct
+20,87,73294670,rebuilt,575,transition proposal
+20,87,73294672,leap,0,event proposal
+20,88,73294680,rebuilt,531,transition proposal
+20,88,73294682,leap,0,event proposal
+20,88,73294684,analytic,0,direct
+20,89,73294692,leap,0,event proposal
+20,89,73294694,analytic,0,direct
+20,89,73294690,rebuilt,518,transition proposal
+20,90,73294704,analytic,0,direct
+20,90,73294700,rebuilt,557,transition proposal
+20,90,73294702,leap,0,event proposal
+20,91,73294710,rebuilt,528,transition proposal
+20,91,73294712,leap,0,event proposal
+20,91,73294714,analytic,0,direct
+20,92,73294722,leap,0,event proposal
+20,92,73294724,analytic,0,direct
+20,92,73294720,rebuilt,552,transition proposal
+20,93,73294734,analytic,0,direct
+20,93,73294730,rebuilt,533,transition proposal
+20,93,73294732,leap,0,event proposal
+20,94,73294740,rebuilt,565,transition proposal
+20,94,73294742,leap,0,event proposal
+20,94,73294744,analytic,0,direct
+20,95,73294752,leap,0,event proposal
+20,95,73294754,analytic,0,direct
+20,95,73294750,rebuilt,616,transition proposal
+20,96,73294764,analytic,0,direct
+20,96,73294760,rebuilt,523,transition proposal
+20,96,73294762,leap,0,event proposal
+20,97,73294770,rebuilt,556,transition proposal
+20,97,73294772,leap,0,event proposal
+20,97,73294774,analytic,0,direct
+20,98,73294782,leap,0,event proposal
+20,98,73294784,analytic,0,direct
+20,98,73294780,rebuilt,550,transition proposal
+20,99,73294794,analytic,0,direct
+20,99,73294790,rebuilt,572,transition proposal
+20,99,73294792,leap,0,event proposal
+20,100,73294800,rebuilt,551,transition proposal
+20,100,73294802,leap,0,event proposal
+20,100,73294804,analytic,0,direct
+20,101,73294812,leap,0,event proposal
+20,101,73294814,analytic,0,direct
+20,101,73294810,rebuilt,550,transition proposal
+20,102,73294824,analytic,0,direct
+20,102,73294820,rebuilt,578,transition proposal
+20,102,73294822,leap,0,event proposal
+20,103,73294830,rebuilt,615,transition proposal
+20,103,73294832,leap,0,event proposal
+20,103,73294834,analytic,0,direct
+20,104,73294842,leap,0,event proposal
+20,104,73294844,analytic,0,direct
+20,104,73294840,rebuilt,584,transition proposal
+20,105,73294854,analytic,0,direct
+20,105,73294850,rebuilt,534,transition proposal
+20,105,73294852,leap,0,event proposal
+20,106,73294860,rebuilt,536,transition proposal
+20,106,73294862,leap,0,event proposal
+20,106,73294864,analytic,0,direct
+20,107,73294872,leap,0,event proposal
+20,107,73294874,analytic,0,direct
+20,107,73294870,rebuilt,612,transition proposal
+20,108,73294884,analytic,0,direct
+20,108,73294880,rebuilt,568,transition proposal
+20,108,73294882,leap,0,event proposal
+20,109,73294890,rebuilt,560,transition proposal
+20,109,73294892,leap,0,event proposal
+20,109,73294894,analytic,0,direct
+20,110,73294902,leap,0,event proposal
+20,110,73294904,analytic,0,direct
+20,110,73294900,rebuilt,534,transition proposal
+20,111,73294914,analytic,0,direct
+20,111,73294910,rebuilt,589,transition proposal
+20,111,73294912,leap,0,event proposal
+20,112,73294920,rebuilt,577,transition proposal
+20,112,73294922,leap,0,event proposal
+20,112,73294924,analytic,0,direct
+20,113,73294932,leap,0,event proposal
+20,113,73294934,analytic,0,direct
+20,113,73294930,rebuilt,552,transition proposal
+20,114,73294944,analytic,0,direct
+20,114,73294940,rebuilt,601,transition proposal
+20,114,73294942,leap,0,event proposal
+20,115,73294950,rebuilt,567,transition proposal
+20,115,73294952,leap,0,event proposal
+20,115,73294954,analytic,0,direct
+20,116,73294962,leap,0,event proposal
+20,116,73294964,analytic,0,direct
+20,116,73294960,rebuilt,585,transition proposal
+20,117,73294974,analytic,0,direct
+20,117,73294970,rebuilt,583,transition proposal
+20,117,73294972,leap,0,event proposal
+20,118,73294980,rebuilt,544,transition proposal
+20,118,73294982,leap,0,event proposal
+20,118,73294984,analytic,0,direct
+20,119,73294992,leap,0,event proposal
+20,119,73294994,analytic,0,direct
+20,119,73294990,rebuilt,561,transition proposal
+20,120,73295004,analytic,0,direct
+20,120,73295000,rebuilt,578,transition proposal
+20,120,73295002,leap,0,event proposal
+20,121,73295010,rebuilt,538,transition proposal
+20,121,73295012,leap,0,event proposal
+20,121,73295014,analytic,0,direct
+20,122,73295022,leap,0,event proposal
+20,122,73295024,analytic,0,direct
+20,122,73295020,rebuilt,563,transition proposal
+20,123,73295034,analytic,0,direct
+20,123,73295030,rebuilt,559,transition proposal
+20,123,73295032,leap,0,event proposal
+20,124,73295040,rebuilt,532,transition proposal
+20,124,73295042,leap,0,event proposal
+20,124,73295044,analytic,0,direct
+20,125,73295052,leap,0,event proposal
+20,125,73295054,analytic,0,direct
+20,125,73295050,rebuilt,586,transition proposal
+20,126,73295064,analytic,0,direct
+20,126,73295060,rebuilt,594,transition proposal
+20,126,73295062,leap,0,event proposal
+20,127,73295070,rebuilt,595,transition proposal
+20,127,73295072,leap,0,event proposal
+20,127,73295074,analytic,0,direct
+20,128,73295082,leap,0,event proposal
+20,128,73295084,analytic,0,direct
+20,128,73295080,rebuilt,625,transition proposal
+20,129,73295094,analytic,0,direct
+20,129,73295090,rebuilt,542,transition proposal
+20,129,73295092,leap,0,event proposal
+20,130,73295100,rebuilt,578,transition proposal
+20,130,73295102,leap,0,event proposal
+20,130,73295104,analytic,0,direct
+20,131,73295112,leap,0,event proposal
+20,131,73295114,analytic,0,direct
+20,131,73295110,rebuilt,565,transition proposal
+20,132,73295124,analytic,0,direct
+20,132,73295120,rebuilt,541,transition proposal
+20,132,73295122,leap,0,event proposal
+20,133,73295130,rebuilt,612,transition proposal
+20,133,73295132,leap,0,event proposal
+20,133,73295134,analytic,0,direct
+20,134,73295142,leap,0,event proposal
+20,134,73295144,analytic,0,direct
+20,134,73295140,rebuilt,577,transition proposal
+20,135,73295154,analytic,0,direct
+20,135,73295150,rebuilt,584,transition proposal
+20,135,73295152,leap,0,event proposal
+20,136,73295160,rebuilt,588,transition proposal
+20,136,73295162,leap,0,event proposal
+20,136,73295164,analytic,0,direct
+20,137,73295172,leap,0,event proposal
+20,137,73295174,analytic,0,direct
+20,137,73295170,rebuilt,565,transition proposal
+20,138,73295184,analytic,0,direct
+20,138,73295180,rebuilt,562,transition proposal
+20,138,73295182,leap,0,event proposal
+20,139,73295190,rebuilt,568,transition proposal
+20,139,73295192,leap,0,event proposal
+20,139,73295194,analytic,0,direct
+20,140,73295202,leap,0,event proposal
+20,140,73295204,analytic,0,direct
+20,140,73295200,rebuilt,560,transition proposal
+20,141,73295214,analytic,0,direct
+20,141,73295210,rebuilt,560,transition proposal
+20,141,73295212,leap,0,event proposal
+20,142,73295220,rebuilt,583,transition proposal
+20,142,73295222,leap,0,event proposal
+20,142,73295224,analytic,0,direct
+20,143,73295232,leap,0,event proposal
+20,143,73295234,analytic,0,direct
+20,143,73295230,rebuilt,567,transition proposal
+20,144,73295244,analytic,0,direct
+20,144,73295240,rebuilt,553,transition proposal
+20,144,73295242,leap,0,event proposal
+20,145,73295250,rebuilt,609,transition proposal
+20,145,73295252,leap,0,event proposal
+20,145,73295254,analytic,0,direct
+20,146,73295262,leap,0,event proposal
+20,146,73295264,analytic,0,direct
+20,146,73295260,rebuilt,596,transition proposal
+20,147,73295274,analytic,0,direct
+20,147,73295270,rebuilt,483,transition proposal
+20,147,73295272,leap,0,event proposal
+20,148,73295280,rebuilt,570,transition proposal
+20,148,73295282,leap,0,event proposal
+20,148,73295284,analytic,0,direct
+20,149,73295292,leap,0,event proposal
+20,149,73295294,analytic,0,direct
+20,149,73295290,rebuilt,578,transition proposal
+20,150,73295304,analytic,0,direct
+20,150,73295300,rebuilt,551,transition proposal
+20,150,73295302,leap,0,event proposal
+20,151,73295310,rebuilt,576,transition proposal
+20,151,73295312,leap,0,event proposal
+20,151,73295314,analytic,0,direct
+20,152,73295322,leap,0,event proposal
+20,152,73295324,analytic,0,direct
+20,152,73295320,rebuilt,590,transition proposal
+20,153,73295334,analytic,0,direct
+20,153,73295330,rebuilt,522,transition proposal
+20,153,73295332,leap,0,event proposal
+20,154,73295340,rebuilt,579,transition proposal
+20,154,73295342,leap,0,event proposal
+20,154,73295344,analytic,0,direct
+20,155,73295352,leap,0,event proposal
+20,155,73295354,analytic,0,direct
+20,155,73295350,rebuilt,546,transition proposal
+20,156,73295364,analytic,0,direct
+20,156,73295360,rebuilt,576,transition proposal
+20,156,73295362,leap,0,event proposal
+20,157,73295370,rebuilt,539,transition proposal
+20,157,73295372,leap,0,event proposal
+20,157,73295374,analytic,0,direct
+20,158,73295382,leap,0,event proposal
+20,158,73295384,analytic,0,direct
+20,158,73295380,rebuilt,562,transition proposal
+20,159,73295394,analytic,0,direct
+20,159,73295390,rebuilt,591,transition proposal
+20,159,73295392,leap,0,event proposal
+20,160,73295400,rebuilt,545,transition proposal
+20,160,73295402,leap,0,event proposal
+20,160,73295404,analytic,0,direct
+20,161,73295412,leap,0,event proposal
+20,161,73295414,analytic,0,direct
+20,161,73295410,rebuilt,566,transition proposal
+20,162,73295424,analytic,0,direct
+20,162,73295420,rebuilt,589,transition proposal
+20,162,73295422,leap,0,event proposal
+20,163,73295430,rebuilt,601,transition proposal
+20,163,73295432,leap,0,event proposal
+20,163,73295434,analytic,0,direct
+20,164,73295442,leap,0,event proposal
+20,164,73295444,analytic,0,direct
+20,164,73295440,rebuilt,565,transition proposal
+20,165,73295454,analytic,0,direct
+20,165,73295450,rebuilt,586,transition proposal
+20,165,73295452,leap,0,event proposal
+20,166,73295460,rebuilt,543,transition proposal
+20,166,73295462,leap,0,event proposal
+20,166,73295464,analytic,0,direct
+20,167,73295472,leap,0,event proposal
+20,167,73295474,analytic,0,direct
+20,167,73295470,rebuilt,551,transition proposal
+20,168,73295484,analytic,0,direct
+20,168,73295480,rebuilt,591,transition proposal
+20,168,73295482,leap,0,event proposal
+20,169,73295490,rebuilt,569,transition proposal
+20,169,73295492,leap,0,event proposal
+20,169,73295494,analytic,0,direct
+20,170,73295502,leap,0,event proposal
+20,170,73295504,analytic,0,direct
+20,170,73295500,rebuilt,542,transition proposal
+20,171,73295514,analytic,0,direct
+20,171,73295510,rebuilt,569,transition proposal
+20,171,73295512,leap,0,event proposal
+20,172,73295520,rebuilt,540,transition proposal
+20,172,73295522,leap,0,event proposal
+20,172,73295524,analytic,0,direct
+20,173,73295532,leap,0,event proposal
+20,173,73295534,analytic,0,direct
+20,173,73295530,rebuilt,537,transition proposal
+20,174,73295544,analytic,0,direct
+20,174,73295540,rebuilt,569,transition proposal
+20,174,73295542,leap,0,event proposal
+20,175,73295550,rebuilt,588,transition proposal
+20,175,73295552,leap,0,event proposal
+20,175,73295554,analytic,0,direct
+20,176,73295562,leap,0,event proposal
+20,176,73295564,analytic,0,direct
+20,176,73295560,rebuilt,529,transition proposal
+20,177,73295574,analytic,0,direct
+20,177,73295570,rebuilt,633,transition proposal
+20,177,73295572,leap,0,event proposal
+20,178,73295580,rebuilt,566,transition proposal
+20,178,73295582,leap,0,event proposal
+20,178,73295584,analytic,0,direct
+20,179,73295592,leap,0,event proposal
+20,179,73295594,analytic,0,direct
+20,179,73295590,rebuilt,589,transition proposal
+20,180,73295604,analytic,0,direct
+20,180,73295600,rebuilt,560,transition proposal
+20,180,73295602,leap,0,event proposal
+20,181,73295610,rebuilt,594,transition proposal
+20,181,73295612,leap,0,event proposal
+20,181,73295614,analytic,0,direct
+20,182,73295622,leap,0,event proposal
+20,182,73295624,analytic,0,direct
+20,182,73295620,rebuilt,620,transition proposal
+20,183,73295634,analytic,0,direct
+20,183,73295630,rebuilt,582,transition proposal
+20,183,73295632,leap,0,event proposal
+20,184,73295640,rebuilt,555,transition proposal
+20,184,73295642,leap,0,event proposal
+20,184,73295644,analytic,0,direct
+20,185,73295652,leap,0,event proposal
+20,185,73295654,analytic,0,direct
+20,185,73295650,rebuilt,550,transition proposal
+20,186,73295664,analytic,0,direct
+20,186,73295660,rebuilt,511,transition proposal
+20,186,73295662,leap,0,event proposal
+20,187,73295670,rebuilt,531,transition proposal
+20,187,73295672,leap,0,event proposal
+20,187,73295674,analytic,0,direct
+20,188,73295682,leap,0,event proposal
+20,188,73295684,analytic,0,direct
+20,188,73295680,rebuilt,590,transition proposal
+20,189,73295694,analytic,0,direct
+20,189,73295690,rebuilt,579,transition proposal
+20,189,73295692,leap,0,event proposal
+20,190,73295700,rebuilt,535,transition proposal
+20,190,73295702,leap,0,event proposal
+20,190,73295704,analytic,0,direct
+20,191,73295712,leap,0,event proposal
+20,191,73295714,analytic,0,direct
+20,191,73295710,rebuilt,560,transition proposal
+20,192,73295724,analytic,0,direct
+20,192,73295720,rebuilt,506,transition proposal
+20,192,73295722,leap,0,event proposal
+20,193,73295730,rebuilt,555,transition proposal
+20,193,73295732,leap,0,event proposal
+20,193,73295734,analytic,0,direct
+20,194,73295742,leap,0,event proposal
+20,194,73295744,analytic,0,direct
+20,194,73295740,rebuilt,547,transition proposal
+20,195,73295754,analytic,0,direct
+20,195,73295750,rebuilt,549,transition proposal
+20,195,73295752,leap,0,event proposal
+20,196,73295760,rebuilt,592,transition proposal
+20,196,73295762,leap,0,event proposal
+20,196,73295764,analytic,0,direct
+20,197,73295772,leap,0,event proposal
+20,197,73295774,analytic,0,direct
+20,197,73295770,rebuilt,563,transition proposal
+20,198,73295784,analytic,0,direct
+20,198,73295780,rebuilt,593,transition proposal
+20,198,73295782,leap,0,event proposal
+20,199,73295790,rebuilt,549,transition proposal
+20,199,73295792,leap,0,event proposal
+20,199,73295794,analytic,0,direct
+20,200,73295802,leap,0,event proposal
+20,200,73295804,analytic,0,direct
+20,200,73295800,rebuilt,546,transition proposal
+20,201,73295814,analytic,0,direct
+20,201,73295810,rebuilt,575,transition proposal
+20,201,73295812,leap,0,event proposal
+20,202,73295820,rebuilt,630,transition proposal
+20,202,73295822,leap,0,event proposal
+20,202,73295824,analytic,0,direct
+20,203,73295832,leap,0,event proposal
+20,203,73295834,analytic,0,direct
+20,203,73295830,rebuilt,591,transition proposal
+20,204,73295844,analytic,0,direct
+20,204,73295840,rebuilt,605,transition proposal
+20,204,73295842,leap,0,event proposal
+20,205,73295850,rebuilt,551,transition proposal
+20,205,73295852,leap,0,event proposal
+20,205,73295854,analytic,0,direct
+20,206,73295862,leap,0,event proposal
+20,206,73295864,analytic,0,direct
+20,206,73295860,rebuilt,524,transition proposal
+20,207,73295874,analytic,0,direct
+20,207,73295870,rebuilt,563,transition proposal
+20,207,73295872,leap,0,event proposal
+20,208,73295880,rebuilt,553,transition proposal
+20,208,73295882,leap,0,event proposal
+20,208,73295884,analytic,0,direct
+20,209,73295892,leap,0,event proposal
+20,209,73295894,analytic,0,direct
+20,209,73295890,rebuilt,572,transition proposal
+20,210,73295904,analytic,0,direct
+20,210,73295900,rebuilt,591,transition proposal
+20,210,73295902,leap,0,event proposal
+20,211,73295910,rebuilt,579,transition proposal
+20,211,73295912,leap,0,event proposal
+20,211,73295914,analytic,0,direct
+20,212,73295922,leap,0,event proposal
+20,212,73295924,analytic,0,direct
+20,212,73295920,rebuilt,543,transition proposal
+20,213,73295934,analytic,0,direct
+20,213,73295930,rebuilt,568,transition proposal
+20,213,73295932,leap,0,event proposal
+20,214,73295940,rebuilt,583,transition proposal
+20,214,73295942,leap,0,event proposal
+20,214,73295944,analytic,0,direct
+20,215,73295952,leap,0,event proposal
+20,215,73295954,analytic,0,direct
+20,215,73295950,rebuilt,572,transition proposal
+20,216,73295964,analytic,0,direct
+20,216,73295960,rebuilt,525,transition proposal
+20,216,73295962,leap,0,event proposal
+20,217,73295970,rebuilt,586,transition proposal
+20,217,73295972,leap,0,event proposal
+20,217,73295974,analytic,0,direct
+20,218,73295982,leap,0,event proposal
+20,218,73295984,analytic,0,direct
+20,218,73295980,rebuilt,570,transition proposal
+20,219,73295994,analytic,0,direct
+20,219,73295990,rebuilt,628,transition proposal
+20,219,73295992,leap,0,event proposal
+20,220,73296000,rebuilt,555,transition proposal
+20,220,73296002,leap,0,event proposal
+20,220,73296004,analytic,0,direct
+20,221,73296012,leap,0,event proposal
+20,221,73296014,analytic,0,direct
+20,221,73296010,rebuilt,535,transition proposal
+20,222,73296024,analytic,0,direct
+20,222,73296020,rebuilt,632,transition proposal
+20,222,73296022,leap,0,event proposal
+20,223,73296030,rebuilt,562,transition proposal
+20,223,73296032,leap,0,event proposal
+20,223,73296034,analytic,0,direct
+20,224,73296042,leap,0,event proposal
+20,224,73296044,analytic,0,direct
+20,224,73296040,rebuilt,580,transition proposal
+20,225,73296054,analytic,0,direct
+20,225,73296050,rebuilt,574,transition proposal
+20,225,73296052,leap,0,event proposal
+20,226,73296060,rebuilt,587,transition proposal
+20,226,73296062,leap,0,event proposal
+20,226,73296064,analytic,0,direct
+20,227,73296072,leap,0,event proposal
+20,227,73296074,analytic,0,direct
+20,227,73296070,rebuilt,568,transition proposal
+20,228,73296084,analytic,0,direct
+20,228,73296080,rebuilt,570,transition proposal
+20,228,73296082,leap,0,event proposal
+20,229,73296090,rebuilt,546,transition proposal
+20,229,73296092,leap,0,event proposal
+20,229,73296094,analytic,0,direct
+20,230,73296102,leap,0,event proposal
+20,230,73296104,analytic,0,direct
+20,230,73296100,rebuilt,595,transition proposal
+20,231,73296114,analytic,0,direct
+20,231,73296110,rebuilt,580,transition proposal
+20,231,73296112,leap,0,event proposal
+20,232,73296120,rebuilt,537,transition proposal
+20,232,73296122,leap,0,event proposal
+20,232,73296124,analytic,0,direct
+20,233,73296132,leap,0,event proposal
+20,233,73296134,analytic,0,direct
+20,233,73296130,rebuilt,556,transition proposal
+20,234,73296144,analytic,0,direct
+20,234,73296140,rebuilt,570,transition proposal
+20,234,73296142,leap,0,event proposal
+20,235,73296150,rebuilt,563,transition proposal
+20,235,73296152,leap,0,event proposal
+20,235,73296154,analytic,0,direct
+20,236,73296162,leap,0,event proposal
+20,236,73296164,analytic,0,direct
+20,236,73296160,rebuilt,580,transition proposal
+20,237,73296174,analytic,0,direct
+20,237,73296170,rebuilt,603,transition proposal
+20,237,73296172,leap,0,event proposal
+20,238,73296180,rebuilt,546,transition proposal
+20,238,73296182,leap,0,event proposal
+20,238,73296184,analytic,0,direct
+20,239,73296192,leap,0,event proposal
+20,239,73296194,analytic,0,direct
+20,239,73296190,rebuilt,586,transition proposal
+20,240,73296204,analytic,0,direct
+20,240,73296200,rebuilt,532,transition proposal
+20,240,73296202,leap,0,event proposal
+20,241,73296210,rebuilt,562,transition proposal
+20,241,73296212,leap,0,event proposal
+20,241,73296214,analytic,0,direct
+20,242,73296222,leap,0,event proposal
+20,242,73296224,analytic,0,direct
+20,242,73296220,rebuilt,530,transition proposal
+20,243,73296234,analytic,0,direct
+20,243,73296230,rebuilt,595,transition proposal
+20,243,73296232,leap,0,event proposal
+20,244,73296240,rebuilt,591,transition proposal
+20,244,73296242,leap,0,event proposal
+20,244,73296244,analytic,0,direct
+20,245,73296252,leap,0,event proposal
+20,245,73296254,analytic,0,direct
+20,245,73296250,rebuilt,596,transition proposal
+20,246,73296264,analytic,0,direct
+20,246,73296260,rebuilt,573,transition proposal
+20,246,73296262,leap,0,event proposal
+20,247,73296270,rebuilt,531,transition proposal
+20,247,73296272,leap,0,event proposal
+20,247,73296274,analytic,0,direct
+20,248,73296282,leap,0,event proposal
+20,248,73296284,analytic,0,direct
+20,248,73296280,rebuilt,583,transition proposal
+20,249,73296294,analytic,0,direct
+20,249,73296290,rebuilt,550,transition proposal
+20,249,73296292,leap,0,event proposal
+20,250,73296300,rebuilt,524,transition proposal
+20,250,73296302,leap,0,event proposal
+20,250,73296304,analytic,0,direct
+20,251,73296312,leap,0,event proposal
+20,251,73296314,analytic,0,direct
+20,251,73296310,rebuilt,539,transition proposal
+20,252,73296324,analytic,0,direct
+20,252,73296320,rebuilt,554,transition proposal
+20,252,73296322,leap,0,event proposal
+20,253,73296330,rebuilt,567,transition proposal
+20,253,73296332,leap,0,event proposal
+20,253,73296334,analytic,0,direct
+20,254,73296342,leap,0,event proposal
+20,254,73296344,analytic,0,direct
+20,254,73296340,rebuilt,521,transition proposal
+20,255,73296354,analytic,0,direct
+20,255,73296350,rebuilt,551,transition proposal
+20,255,73296352,leap,0,event proposal
+21,0,73393804,analytic,0,direct
+21,0,73393800,rebuilt,329,transition proposal
+21,1,73393810,rebuilt,341,transition proposal
+21,1,73393814,analytic,0,direct
+21,2,73393824,analytic,0,direct
+21,2,73393820,rebuilt,329,transition proposal
+21,3,73393830,rebuilt,316,transition proposal
+21,3,73393834,analytic,0,direct
+21,4,73393844,analytic,0,direct
+21,4,73393840,rebuilt,316,transition proposal
+21,5,73393850,rebuilt,339,transition proposal
+21,5,73393854,analytic,0,direct
+21,6,73393864,analytic,0,direct
+21,6,73393860,rebuilt,309,transition proposal
+21,7,73393870,rebuilt,345,transition proposal
+21,7,73393874,analytic,0,direct
+21,8,73393884,analytic,0,direct
+21,8,73393880,rebuilt,330,transition proposal
+21,9,73393890,rebuilt,317,transition proposal
+21,9,73393894,analytic,0,direct
+21,10,73393904,analytic,0,direct
+21,10,73393900,rebuilt,332,transition proposal
+21,11,73393910,rebuilt,288,transition proposal
+21,11,73393914,analytic,0,direct
+21,12,73393924,analytic,0,direct
+21,12,73393920,rebuilt,315,transition proposal
+21,13,73393930,rebuilt,325,transition proposal
+21,13,73393934,analytic,0,direct
+21,14,73393944,analytic,0,direct
+21,14,73393940,rebuilt,354,transition proposal
+21,15,73393950,rebuilt,302,transition proposal
+21,15,73393954,analytic,0,direct
+21,16,73393964,analytic,0,direct
+21,16,73393960,rebuilt,351,transition proposal
+21,17,73393970,rebuilt,318,transition proposal
+21,17,73393974,analytic,0,direct
+21,18,73393984,analytic,0,direct
+21,18,73393980,rebuilt,357,transition proposal
+21,19,73393990,rebuilt,320,transition proposal
+21,19,73393994,analytic,0,direct
+21,20,73394004,analytic,0,direct
+21,20,73394000,rebuilt,336,transition proposal
+21,21,73394010,rebuilt,339,transition proposal
+21,21,73394014,analytic,0,direct
+21,22,73394024,analytic,0,direct
+21,22,73394020,rebuilt,358,transition proposal
+21,23,73394030,rebuilt,330,transition proposal
+21,23,73394034,analytic,0,direct
+21,24,73394044,analytic,0,direct
+21,24,73394040,rebuilt,334,transition proposal
+21,25,73394050,rebuilt,335,transition proposal
+21,25,73394054,analytic,0,direct
+21,26,73394064,analytic,0,direct
+21,26,73394060,rebuilt,331,transition proposal
+21,27,73394070,rebuilt,345,transition proposal
+21,27,73394074,analytic,0,direct
+21,28,73394084,analytic,0,direct
+21,28,73394080,rebuilt,336,transition proposal
+21,29,73394090,rebuilt,348,transition proposal
+21,29,73394094,analytic,0,direct
+21,30,73394104,analytic,0,direct
+21,30,73394100,rebuilt,323,transition proposal
+21,31,73394110,rebuilt,335,transition proposal
+21,31,73394114,analytic,0,direct
+21,32,73394124,analytic,0,direct
+21,32,73394120,rebuilt,291,transition proposal
+21,33,73394130,rebuilt,302,transition proposal
+21,33,73394134,analytic,0,direct
+21,34,73394144,analytic,0,direct
+21,34,73394140,rebuilt,345,transition proposal
+21,35,73394150,rebuilt,310,transition proposal
+21,35,73394154,analytic,0,direct
+21,36,73394164,analytic,0,direct
+21,36,73394160,rebuilt,314,transition proposal
+21,37,73394170,rebuilt,322,transition proposal
+21,37,73394174,analytic,0,direct
+21,38,73394184,analytic,0,direct
+21,38,73394180,rebuilt,307,transition proposal
+21,39,73394190,rebuilt,324,transition proposal
+21,39,73394194,analytic,0,direct
+21,40,73394204,analytic,0,direct
+21,40,73394200,rebuilt,325,transition proposal
+21,41,73394210,rebuilt,293,transition proposal
+21,41,73394214,analytic,0,direct
+21,42,73394224,analytic,0,direct
+21,42,73394220,rebuilt,301,transition proposal
+21,43,73394230,rebuilt,306,transition proposal
+21,43,73394234,analytic,0,direct
+21,44,73394244,analytic,0,direct
+21,44,73394240,rebuilt,294,transition proposal
+21,45,73394250,rebuilt,299,transition proposal
+21,45,73394254,analytic,0,direct
+21,46,73394264,analytic,0,direct
+21,46,73394260,rebuilt,349,transition proposal
+21,47,73394270,rebuilt,303,transition proposal
+21,47,73394274,analytic,0,direct
+21,48,73394284,analytic,0,direct
+21,48,73394280,rebuilt,311,transition proposal
+21,49,73394290,rebuilt,317,transition proposal
+21,49,73394294,analytic,0,direct
+21,50,73394304,analytic,0,direct
+21,50,73394300,rebuilt,311,transition proposal
+21,51,73394310,rebuilt,300,transition proposal
+21,51,73394314,analytic,0,direct
+21,52,73394324,analytic,0,direct
+21,52,73394320,rebuilt,332,transition proposal
+21,53,73394330,rebuilt,334,transition proposal
+21,53,73394334,analytic,0,direct
+21,54,73394344,analytic,0,direct
+21,54,73394340,rebuilt,324,transition proposal
+21,55,73394350,rebuilt,328,transition proposal
+21,55,73394354,analytic,0,direct
+21,56,73394364,analytic,0,direct
+21,56,73394360,rebuilt,377,transition proposal
+21,57,73394370,rebuilt,347,transition proposal
+21,57,73394374,analytic,0,direct
+21,58,73394384,analytic,0,direct
+21,58,73394380,rebuilt,320,transition proposal
+21,59,73394390,rebuilt,323,transition proposal
+21,59,73394394,analytic,0,direct
+21,60,73394404,analytic,0,direct
+21,60,73394400,rebuilt,379,transition proposal
+21,61,73394410,rebuilt,313,transition proposal
+21,61,73394414,analytic,0,direct
+21,62,73394424,analytic,0,direct
+21,62,73394420,rebuilt,319,transition proposal
+21,63,73394430,rebuilt,308,transition proposal
+21,63,73394434,analytic,0,direct
+21,64,73394444,analytic,0,direct
+21,64,73394440,rebuilt,304,transition proposal
+21,65,73394450,rebuilt,328,transition proposal
+21,65,73394454,analytic,0,direct
+21,66,73394464,analytic,0,direct
+21,66,73394460,rebuilt,314,transition proposal
+21,67,73394470,rebuilt,344,transition proposal
+21,67,73394474,analytic,0,direct
+21,68,73394484,analytic,0,direct
+21,68,73394480,rebuilt,327,transition proposal
+21,69,73394490,rebuilt,333,transition proposal
+21,69,73394494,analytic,0,direct
+21,70,73394504,analytic,0,direct
+21,70,73394500,rebuilt,325,transition proposal
+21,71,73394510,rebuilt,341,transition proposal
+21,71,73394514,analytic,0,direct
+21,72,73394524,analytic,0,direct
+21,72,73394520,rebuilt,306,transition proposal
+21,73,73394530,rebuilt,324,transition proposal
+21,73,73394534,analytic,0,direct
+21,74,73394544,analytic,0,direct
+21,74,73394540,rebuilt,345,transition proposal
+21,75,73394550,rebuilt,355,transition proposal
+21,75,73394554,analytic,0,direct
+21,76,73394564,analytic,0,direct
+21,76,73394560,rebuilt,312,transition proposal
+21,77,73394570,rebuilt,300,transition proposal
+21,77,73394574,analytic,0,direct
+21,78,73394584,analytic,0,direct
+21,78,73394580,rebuilt,291,transition proposal
+21,79,73394590,rebuilt,310,transition proposal
+21,79,73394594,analytic,0,direct
+21,80,73394604,analytic,0,direct
+21,80,73394600,rebuilt,303,transition proposal
+21,81,73394610,rebuilt,325,transition proposal
+21,81,73394614,analytic,0,direct
+21,82,73394624,analytic,0,direct
+21,82,73394620,rebuilt,352,transition proposal
+21,83,73394630,rebuilt,345,transition proposal
+21,83,73394634,analytic,0,direct
+21,84,73394644,analytic,0,direct
+21,84,73394640,rebuilt,324,transition proposal
+21,85,73394650,rebuilt,317,transition proposal
+21,85,73394654,analytic,0,direct
+21,86,73394664,analytic,0,direct
+21,86,73394660,rebuilt,300,transition proposal
+21,87,73394670,rebuilt,348,transition proposal
+21,87,73394674,analytic,0,direct
+21,88,73394684,analytic,0,direct
+21,88,73394680,rebuilt,306,transition proposal
+21,89,73394690,rebuilt,347,transition proposal
+21,89,73394694,analytic,0,direct
+21,90,73394704,analytic,0,direct
+21,90,73394700,rebuilt,362,transition proposal
+21,91,73394710,rebuilt,343,transition proposal
+21,91,73394714,analytic,0,direct
+21,92,73394724,analytic,0,direct
+21,92,73394720,rebuilt,309,transition proposal
+21,93,73394730,rebuilt,352,transition proposal
+21,93,73394734,analytic,0,direct
+21,94,73394744,analytic,0,direct
+21,94,73394740,rebuilt,323,transition proposal
+21,95,73394750,rebuilt,334,transition proposal
+21,95,73394754,analytic,0,direct
+21,96,73394764,analytic,0,direct
+21,96,73394760,rebuilt,328,transition proposal
+21,97,73394770,rebuilt,299,transition proposal
+21,97,73394774,analytic,0,direct
+21,98,73394784,analytic,0,direct
+21,98,73394780,rebuilt,330,transition proposal
+21,99,73394790,rebuilt,331,transition proposal
+21,99,73394794,analytic,0,direct
+21,100,73394804,analytic,0,direct
+21,100,73394800,rebuilt,313,transition proposal
+21,101,73394810,rebuilt,335,transition proposal
+21,101,73394814,analytic,0,direct
+21,102,73394824,analytic,0,direct
+21,102,73394820,rebuilt,295,transition proposal
+21,103,73394830,rebuilt,342,transition proposal
+21,103,73394834,analytic,0,direct
+21,104,73394844,analytic,0,direct
+21,104,73394840,rebuilt,311,transition proposal
+21,105,73394850,rebuilt,365,transition proposal
+21,105,73394854,analytic,0,direct
+21,106,73394864,analytic,0,direct
+21,106,73394860,rebuilt,343,transition proposal
+21,107,73394870,rebuilt,312,transition proposal
+21,107,73394874,analytic,0,direct
+21,108,73394884,analytic,0,direct
+21,108,73394880,rebuilt,333,transition proposal
+21,109,73394890,rebuilt,333,transition proposal
+21,109,73394894,analytic,0,direct
+21,110,73394904,analytic,0,direct
+21,110,73394900,rebuilt,313,transition proposal
+21,111,73394910,rebuilt,336,transition proposal
+21,111,73394914,analytic,0,direct
+21,112,73394924,analytic,0,direct
+21,112,73394920,rebuilt,328,transition proposal
+21,113,73394930,rebuilt,316,transition proposal
+21,113,73394934,analytic,0,direct
+21,114,73394944,analytic,0,direct
+21,114,73394940,rebuilt,286,transition proposal
+21,115,73394950,rebuilt,320,transition proposal
+21,115,73394954,analytic,0,direct
+21,116,73394964,analytic,0,direct
+21,116,73394960,rebuilt,323,transition proposal
+21,117,73394970,rebuilt,313,transition proposal
+21,117,73394974,analytic,0,direct
+21,118,73394984,analytic,0,direct
+21,118,73394980,rebuilt,298,transition proposal
+21,119,73394990,rebuilt,316,transition proposal
+21,119,73394994,analytic,0,direct
+21,120,73395004,analytic,0,direct
+21,120,73395000,rebuilt,323,transition proposal
+21,121,73395010,rebuilt,320,transition proposal
+21,121,73395014,analytic,0,direct
+21,122,73395024,analytic,0,direct
+21,122,73395020,rebuilt,331,transition proposal
+21,123,73395030,rebuilt,365,transition proposal
+21,123,73395034,analytic,0,direct
+21,124,73395044,analytic,0,direct
+21,124,73395040,rebuilt,315,transition proposal
+21,125,73395050,rebuilt,320,transition proposal
+21,125,73395054,analytic,0,direct
+21,126,73395064,analytic,0,direct
+21,126,73395060,rebuilt,292,transition proposal
+21,127,73395070,rebuilt,331,transition proposal
+21,127,73395074,analytic,0,direct
+21,128,73395084,analytic,0,direct
+21,128,73395080,rebuilt,312,transition proposal
+21,129,73395090,rebuilt,347,transition proposal
+21,129,73395094,analytic,0,direct
+21,130,73395104,analytic,0,direct
+21,130,73395100,rebuilt,318,transition proposal
+21,131,73395110,rebuilt,305,transition proposal
+21,131,73395114,analytic,0,direct
+21,132,73395124,analytic,0,direct
+21,132,73395120,rebuilt,303,transition proposal
+21,133,73395130,rebuilt,335,transition proposal
+21,133,73395134,analytic,0,direct
+21,134,73395144,analytic,0,direct
+21,134,73395140,rebuilt,283,transition proposal
+21,135,73395150,rebuilt,363,transition proposal
+21,135,73395154,analytic,0,direct
+21,136,73395164,analytic,0,direct
+21,136,73395160,rebuilt,286,transition proposal
+21,137,73395170,rebuilt,310,transition proposal
+21,137,73395174,analytic,0,direct
+21,138,73395184,analytic,0,direct
+21,138,73395180,rebuilt,350,transition proposal
+21,139,73395190,rebuilt,305,transition proposal
+21,139,73395194,analytic,0,direct
+21,140,73395204,analytic,0,direct
+21,140,73395200,rebuilt,346,transition proposal
+21,141,73395210,rebuilt,325,transition proposal
+21,141,73395214,analytic,0,direct
+21,142,73395224,analytic,0,direct
+21,142,73395220,rebuilt,315,transition proposal
+21,143,73395230,rebuilt,356,transition proposal
+21,143,73395234,analytic,0,direct
+21,144,73395244,analytic,0,direct
+21,144,73395240,rebuilt,333,transition proposal
+21,145,73395250,rebuilt,306,transition proposal
+21,145,73395254,analytic,0,direct
+21,146,73395264,analytic,0,direct
+21,146,73395260,rebuilt,339,transition proposal
+21,147,73395270,rebuilt,355,transition proposal
+21,147,73395274,analytic,0,direct
+21,148,73395284,analytic,0,direct
+21,148,73395280,rebuilt,336,transition proposal
+21,149,73395290,rebuilt,344,transition proposal
+21,149,73395294,analytic,0,direct
+21,150,73395304,analytic,0,direct
+21,150,73395300,rebuilt,308,transition proposal
+21,151,73395310,rebuilt,324,transition proposal
+21,151,73395314,analytic,0,direct
+21,152,73395324,analytic,0,direct
+21,152,73395320,rebuilt,345,transition proposal
+21,153,73395330,rebuilt,338,transition proposal
+21,153,73395334,analytic,0,direct
+21,154,73395344,analytic,0,direct
+21,154,73395340,rebuilt,341,transition proposal
+21,155,73395350,rebuilt,331,transition proposal
+21,155,73395354,analytic,0,direct
+21,156,73395364,analytic,0,direct
+21,156,73395360,rebuilt,357,transition proposal
+21,157,73395370,rebuilt,336,transition proposal
+21,157,73395374,analytic,0,direct
+21,158,73395384,analytic,0,direct
+21,158,73395380,rebuilt,331,transition proposal
+21,159,73395390,rebuilt,323,transition proposal
+21,159,73395394,analytic,0,direct
+21,160,73395404,analytic,0,direct
+21,160,73395400,rebuilt,362,transition proposal
+21,161,73395410,rebuilt,321,transition proposal
+21,161,73395414,analytic,0,direct
+21,162,73395424,analytic,0,direct
+21,162,73395420,rebuilt,318,transition proposal
+21,163,73395430,rebuilt,338,transition proposal
+21,163,73395434,analytic,0,direct
+21,164,73395444,analytic,0,direct
+21,164,73395440,rebuilt,332,transition proposal
+21,165,73395450,rebuilt,330,transition proposal
+21,165,73395454,analytic,0,direct
+21,166,73395464,analytic,0,direct
+21,166,73395460,rebuilt,322,transition proposal
+21,167,73395470,rebuilt,339,transition proposal
+21,167,73395474,analytic,0,direct
+21,168,73395484,analytic,0,direct
+21,168,73395480,rebuilt,331,transition proposal
+21,169,73395490,rebuilt,301,transition proposal
+21,169,73395494,analytic,0,direct
+21,170,73395504,analytic,0,direct
+21,170,73395500,rebuilt,310,transition proposal
+21,171,73395510,rebuilt,339,transition proposal
+21,171,73395514,analytic,0,direct
+21,172,73395524,analytic,0,direct
+21,172,73395520,rebuilt,314,transition proposal
+21,173,73395530,rebuilt,303,transition proposal
+21,173,73395534,analytic,0,direct
+21,174,73395544,analytic,0,direct
+21,174,73395540,rebuilt,318,transition proposal
+21,175,73395550,rebuilt,333,transition proposal
+21,175,73395554,analytic,0,direct
+21,176,73395564,analytic,0,direct
+21,176,73395560,rebuilt,321,transition proposal
+21,177,73395570,rebuilt,356,transition proposal
+21,177,73395574,analytic,0,direct
+21,178,73395584,analytic,0,direct
+21,178,73395580,rebuilt,332,transition proposal
+21,179,73395590,rebuilt,324,transition proposal
+21,179,73395594,analytic,0,direct
+21,180,73395604,analytic,0,direct
+21,180,73395600,rebuilt,320,transition proposal
+21,181,73395610,rebuilt,322,transition proposal
+21,181,73395614,analytic,0,direct
+21,182,73395624,analytic,0,direct
+21,182,73395620,rebuilt,332,transition proposal
+21,183,73395630,rebuilt,330,transition proposal
+21,183,73395634,analytic,0,direct
+21,184,73395644,analytic,0,direct
+21,184,73395640,rebuilt,303,transition proposal
+21,185,73395650,rebuilt,325,transition proposal
+21,185,73395654,analytic,0,direct
+21,186,73395664,analytic,0,direct
+21,186,73395660,rebuilt,336,transition proposal
+21,187,73395670,rebuilt,365,transition proposal
+21,187,73395674,analytic,0,direct
+21,188,73395684,analytic,0,direct
+21,188,73395680,rebuilt,336,transition proposal
+21,189,73395690,rebuilt,320,transition proposal
+21,189,73395694,analytic,0,direct
+21,190,73395704,analytic,0,direct
+21,190,73395700,rebuilt,320,transition proposal
+21,191,73395710,rebuilt,292,transition proposal
+21,191,73395714,analytic,0,direct
+21,192,73395724,analytic,0,direct
+21,192,73395720,rebuilt,317,transition proposal
+21,193,73395730,rebuilt,322,transition proposal
+21,193,73395734,analytic,0,direct
+21,194,73395744,analytic,0,direct
+21,194,73395740,rebuilt,327,transition proposal
+21,195,73395750,rebuilt,314,transition proposal
+21,195,73395754,analytic,0,direct
+21,196,73395764,analytic,0,direct
+21,196,73395760,rebuilt,328,transition proposal
+21,197,73395770,rebuilt,332,transition proposal
+21,197,73395774,analytic,0,direct
+21,198,73395784,analytic,0,direct
+21,198,73395780,rebuilt,321,transition proposal
+21,199,73395790,rebuilt,302,transition proposal
+21,199,73395794,analytic,0,direct
+21,200,73395804,analytic,0,direct
+21,200,73395800,rebuilt,347,transition proposal
+21,201,73395810,rebuilt,296,transition proposal
+21,201,73395814,analytic,0,direct
+21,202,73395824,analytic,0,direct
+21,202,73395820,rebuilt,346,transition proposal
+21,203,73395830,rebuilt,324,transition proposal
+21,203,73395834,analytic,0,direct
+21,204,73395844,analytic,0,direct
+21,204,73395840,rebuilt,309,transition proposal
+21,205,73395850,rebuilt,291,transition proposal
+21,205,73395854,analytic,0,direct
+21,206,73395864,analytic,0,direct
+21,206,73395860,rebuilt,289,transition proposal
+21,207,73395870,rebuilt,320,transition proposal
+21,207,73395874,analytic,0,direct
+21,208,73395884,analytic,0,direct
+21,208,73395880,rebuilt,372,transition proposal
+21,209,73395890,rebuilt,323,transition proposal
+21,209,73395894,analytic,0,direct
+21,210,73395904,analytic,0,direct
+21,210,73395900,rebuilt,321,transition proposal
+21,211,73395910,rebuilt,329,transition proposal
+21,211,73395914,analytic,0,direct
+21,212,73395924,analytic,0,direct
+21,212,73395920,rebuilt,358,transition proposal
+21,213,73395930,rebuilt,328,transition proposal
+21,213,73395934,analytic,0,direct
+21,214,73395944,analytic,0,direct
+21,214,73395940,rebuilt,307,transition proposal
+21,215,73395950,rebuilt,329,transition proposal
+21,215,73395954,analytic,0,direct
+21,216,73395964,analytic,0,direct
+21,216,73395960,rebuilt,313,transition proposal
+21,217,73395970,rebuilt,327,transition proposal
+21,217,73395974,analytic,0,direct
+21,218,73395984,analytic,0,direct
+21,218,73395980,rebuilt,297,transition proposal
+21,219,73395990,rebuilt,318,transition proposal
+21,219,73395994,analytic,0,direct
+21,220,73396004,analytic,0,direct
+21,220,73396000,rebuilt,339,transition proposal
+21,221,73396010,rebuilt,324,transition proposal
+21,221,73396014,analytic,0,direct
+21,222,73396024,analytic,0,direct
+21,222,73396020,rebuilt,309,transition proposal
+21,223,73396030,rebuilt,331,transition proposal
+21,223,73396034,analytic,0,direct
+21,224,73396044,analytic,0,direct
+21,224,73396040,rebuilt,309,transition proposal
+21,225,73396050,rebuilt,350,transition proposal
+21,225,73396054,analytic,0,direct
+21,226,73396064,analytic,0,direct
+21,226,73396060,rebuilt,325,transition proposal
+21,227,73396070,rebuilt,317,transition proposal
+21,227,73396074,analytic,0,direct
+21,228,73396084,analytic,0,direct
+21,228,73396080,rebuilt,319,transition proposal
+21,229,73396090,rebuilt,321,transition proposal
+21,229,73396094,analytic,0,direct
+21,230,73396104,analytic,0,direct
+21,230,73396100,rebuilt,277,transition proposal
+21,231,73396110,rebuilt,324,transition proposal
+21,231,73396114,analytic,0,direct
+21,232,73396124,analytic,0,direct
+21,232,73396120,rebuilt,318,transition proposal
+21,233,73396130,rebuilt,333,transition proposal
+21,233,73396134,analytic,0,direct
+21,234,73396144,analytic,0,direct
+21,234,73396140,rebuilt,311,transition proposal
+21,235,73396150,rebuilt,324,transition proposal
+21,235,73396154,analytic,0,direct
+21,236,73396164,analytic,0,direct
+21,236,73396160,rebuilt,357,transition proposal
+21,237,73396170,rebuilt,351,transition proposal
+21,237,73396174,analytic,0,direct
+21,238,73396184,analytic,0,direct
+21,238,73396180,rebuilt,322,transition proposal
+21,239,73396190,rebuilt,317,transition proposal
+21,239,73396194,analytic,0,direct
+21,240,73396204,analytic,0,direct
+21,240,73396200,rebuilt,290,transition proposal
+21,241,73396210,rebuilt,330,transition proposal
+21,241,73396214,analytic,0,direct
+21,242,73396224,analytic,0,direct
+21,242,73396220,rebuilt,305,transition proposal
+21,243,73396230,rebuilt,280,transition proposal
+21,243,73396234,analytic,0,direct
+21,244,73396244,analytic,0,direct
+21,244,73396240,rebuilt,332,transition proposal
+21,245,73396250,rebuilt,310,transition proposal
+21,245,73396254,analytic,0,direct
+21,246,73396264,analytic,0,direct
+21,246,73396260,rebuilt,316,transition proposal
+21,247,73396270,rebuilt,361,transition proposal
+21,247,73396274,analytic,0,direct
+21,248,73396284,analytic,0,direct
+21,248,73396280,rebuilt,321,transition proposal
+21,249,73396290,rebuilt,338,transition proposal
+21,249,73396294,analytic,0,direct
+21,250,73396304,analytic,0,direct
+21,250,73396300,rebuilt,332,transition proposal
+21,251,73396310,rebuilt,312,transition proposal
+21,251,73396314,analytic,0,direct
+21,252,73396324,analytic,0,direct
+21,252,73396320,rebuilt,313,transition proposal
+21,253,73396330,rebuilt,346,transition proposal
+21,253,73396334,analytic,0,direct
+21,254,73396344,analytic,0,direct
+21,254,73396340,rebuilt,302,transition proposal
+21,255,73396350,rebuilt,333,transition proposal
+21,255,73396354,analytic,0,direct

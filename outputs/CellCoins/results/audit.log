@@ -1,0 +1,7 @@
+PASS exact overlap at six batch sizes and all 64 adaptive interleavings
+query-branch success versus unconditional at q=2/5: 9/10 2/5
+PASS detailed balance, exact discounted recurrence and first-hit distributions
+PASS N 1 sum of first-hit TV charges 0.03125
+PASS N 4 sum of first-hit TV charges 0.05186302
+PASS N 12 sum of first-hit TV charges 0.0939568
+PASS N 32 sum of first-hit TV charges 0.18432546

@@ -1,0 +1,3 @@
+# Additional comparator
+
+This is an explicitly supplementary control, motivated by the audit of the primary comparison. Its author received no field data or primary timings. The benchmark operator had already seen the primary results. Keep the same coupled inputs, clocks, bounds, diagnostics and laws. Compare the independent reconstruction with the older dyadic Gaussian tree adapted to arbitrary dates, at 16 fresh paths per long-chain arm and 8 per shorter arm with alternating order. Measure each arm in this new session, with separate compilation, and record new tree process peaks. Memory tracing of Python excludes the native vector heap. Use whole-process RSS to assess this. Primary summaries remain unchanged.

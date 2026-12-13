@@ -1,0 +1,23 @@
+compile wall_ms children_cpu_ms 135.33925 151.53699999999998
+finished 0 0 68719476736 {'rebuilt': 24, 'original': 24, 'leap': 24}
+finished 1 1 68719476736 {'rebuilt': 24, 'original': 24, 'leap': 24}
+finished 2 2 68719476736 {'rebuilt': 24, 'original': 24, 'leap': 24}
+finished 3 3 68719476736 {'rebuilt': 24, 'original': 24, 'leap': 24}
+finished 4 4 68719476736 {'rebuilt': 24, 'original': 24, 'leap': 24, 'shear': 24}
+finished 5 1 2048 {'rebuilt': 16, 'leap': 16}
+finished 6 2 2048 {'rebuilt': 16, 'leap': 16}
+finished 7 3 2048 {'rebuilt': 16, 'leap': 16}
+finished 8 1 4194304 {'rebuilt': 16, 'leap': 16}
+finished 9 2 4194304 {'rebuilt': 16, 'leap': 16}
+finished 10 3 4194304 {'rebuilt': 16, 'leap': 16}
+finished 11 1 268435456 {'rebuilt': 16, 'leap': 16}
+finished 12 2 268435456 {'rebuilt': 16, 'leap': 16}
+finished 13 3 268435456 {'rebuilt': 16, 'leap': 16}
+finished 14 0 0 {'rebuilt': 64, 'original': 64}
+finished 15 1 0 {'rebuilt': 64, 'original': 64}
+finished 16 2 0 {'rebuilt': 64, 'original': 64}
+finished 17 3 0 {'rebuilt': 64, 'original': 64}
+finished 18 4 0 {'rebuilt': 64, 'original': 64, 'shear': 64}
+finished 19 5 0 {'rebuilt': 768, 'analytic': 768}
+finished 20 6 68719476736 {'rebuilt': 256, 'leap': 256, 'analytic': 256}
+finished 21 6 0 {'rebuilt': 256, 'analytic': 256}

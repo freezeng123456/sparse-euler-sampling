@@ -1,0 +1,5 @@
+[0, {"rss0": 34914304, "peak_rss": 35127296, "traced_peak": 10772, "payload": 384, "calls": 112991}]
+[1, {"rss0": 34881536, "peak_rss": 35094528, "traced_peak": 9045, "payload": 168, "calls": 53052}]
+[2, {"rss0": 34865152, "peak_rss": 35078144, "traced_peak": 9822, "payload": 288, "calls": 62568}]
+[3, {"rss0": 34865152, "peak_rss": 35078144, "traced_peak": 8896, "payload": 168, "calls": 55401}]
+[4, {"rss0": 34832384, "peak_rss": 35061760, "traced_peak": 16771, "payload": 6144, "calls": 139879}]
