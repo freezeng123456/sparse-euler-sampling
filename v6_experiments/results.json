@@ -1,0 +1,751 @@
+{
+  "version": "v6.1",
+  "all_passed": true,
+  "total_elapsed_s": 0.39857966599999994,
+  "suite1_cev_rao_blackwell": {
+    "passed": true,
+    "elapsed_s": 0.07717495799999996,
+    "degenerate_max_abs_err_digital": 0.0,
+    "degenerate_max_abs_err_call": 0.0,
+    "degenerate_max_abs_err_blackbox": 0.0,
+    "digital_beta_hat": 1.341251597828905,
+    "digital_mlmc_estimate": 0.5075138158760686,
+    "digital_mlmc_se": 0.002627567558557733,
+    "digital_ref_hard_estimate": 0.5128166666666667,
+    "digital_ref_hard_se": 0.002040587730099018,
+    "digital_unbiased_z_score": 1.5939426175161935,
+    "blackbox_16pt_beta_hat": 0.9151363388196255
+  },
+  "suite2_shrinkage_richardson_rateguard": {
+    "passed": true,
+    "elapsed_s": 0.23438800000000004,
+    "clark_cameron_beta_hat": 2.307479617229939,
+    "clark_cameron_alpha_hat": 1.1691783934409026,
+    "clark_cameron_exact_ref": 0.24964514171403812,
+    "coarse_mean_lambda": 0.9989217415018288,
+    "coarse_min_lambda": 0.9988535929961916,
+    "coarse_mean_alpha_hat": 1.2799731972940187,
+    "coarse_rmse_mlmc": 0.00934028349310892,
+    "coarse_rmse_rich": 0.0032424234213330972,
+    "coarse_rmse_reduction": 0.6528559948180058,
+    "coarse_mean_rich_se": 0.0012711178190499732,
+    "zero_bias_mean_lambda": 0.0,
+    "zero_bias_single_lambda": 0.0,
+    "pareto_nu1p5_xi_hat": 0.656253557825758,
+    "pareto_nu1p5_xi_ucb95": 0.7650520616953236,
+    "pareto_nu1p5_lambda": 0.0,
+    "gaussian_50rep_false_zero_rate": 0.0,
+    "gaussian_50rep_mean_xi_hat": -0.11996811046848213
+  },
+  "suite3_pava_adversarial": {
+    "passed": true,
+    "n": 100000,
+    "weight_span": 999486.4103884242,
+    "elapsed_s": 0.000925375000000006,
+    "elapsed_with_x_sort_s": 0.011129125000000073,
+    "is_monotone": true,
+    "min_adjacent_diff": 0.0,
+    "rel_weighted_l2_error": 3.549311641205939e-16,
+    "rel_weighted_l2_error_with_x": 3.549311641205939e-16,
+    "kkt_max_violation": 5.163652587193593e-17,
+    "kkt_end_residual": 5.140697749917757e-17
+  },
+  "frozen_v6_checks": [
+    {
+      "name": "frozen_v6_assert_L66",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(np.isfinite(dig_vals))",
+      "actual": true,
+      "passed": true,
+      "detail": "NaN/Inf detected in smooth_digital_call at sigma -> 0"
+    },
+    {
+      "name": "frozen_v6_assert_L67",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(np.isfinite(call_vals))",
+      "actual": true,
+      "passed": true,
+      "detail": "NaN/Inf detected in smooth_bachelier_call at sigma -> 0"
+    },
+    {
+      "name": "frozen_v6_assert_L68",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(np.isfinite(bb_vals))",
+      "actual": true,
+      "passed": true,
+      "detail": "NaN/Inf detected in smooth_blackbox_payoff at sigma -> 0"
+    },
+    {
+      "name": "frozen_v6_assert_L74",
+      "category": "frozen_v6_threshold",
+      "threshold": "max_err_dig <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "Digital degenerate limit error 0.0 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L75",
+      "category": "frozen_v6_threshold",
+      "threshold": "max_err_call <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "Call degenerate limit error 0.0 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L76",
+      "category": "frozen_v6_threshold",
+      "threshold": "max_err_bb <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "Blackbox degenerate limit error 0.0 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L81",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(np.isfinite(d_zero)) and np.all(np.isfinite(y_zero))",
+      "actual": true,
+      "passed": true,
+      "detail": "NaN/Inf on absorbing x0=0 CEV"
+    },
+    {
+      "name": "frozen_v6_assert_L82",
+      "category": "frozen_v6_threshold",
+      "threshold": "float(np.max(np.abs(y_zero))) == 0.0",
+      "actual": true,
+      "passed": true,
+      "detail": "Expected exact 0.0 at absorbing x0=0, K=0"
+    },
+    {
+      "name": "frozen_v6_assert_L107",
+      "category": "frozen_v6_threshold",
+      "threshold": "beta_dig >= 0.90",
+      "actual": true,
+      "passed": true,
+      "detail": "CEV digital beta_hat=1.3413 < 0.90"
+    },
+    {
+      "name": "frozen_v6_assert_L108",
+      "category": "frozen_v6_threshold",
+      "threshold": "mlmc_se_dig <= 0.012",
+      "actual": true,
+      "passed": true,
+      "detail": "CEV digital SE=0.002628 > 0.012"
+    },
+    {
+      "name": "frozen_v6_assert_L109",
+      "category": "frozen_v6_threshold",
+      "threshold": "z_score_unbiased <= 3.0",
+      "actual": true,
+      "passed": true,
+      "detail": "CEV digital unbiasedness z-score=1.594 > 3.0"
+    },
+    {
+      "name": "frozen_v6_assert_L121",
+      "category": "frozen_v6_threshold",
+      "threshold": "beta_bb >= 0.85",
+      "actual": true,
+      "passed": true,
+      "detail": "CEV blackbox (16-pt stratified) beta_hat=0.9151 < 0.85"
+    },
+    {
+      "name": "frozen_v6_assert_L153",
+      "category": "frozen_v6_threshold",
+      "threshold": "cc_beta >= 1.60",
+      "actual": true,
+      "passed": true,
+      "detail": "Clark-Cameron call beta_hat=2.3075 < 1.60"
+    },
+    {
+      "name": "frozen_v6_assert_L190",
+      "category": "frozen_v6_threshold",
+      "threshold": "mean_lambda_coarse >= 0.50",
+      "actual": true,
+      "passed": true,
+      "detail": "Coarse large-bias mean lambda=0.9989 < 0.50"
+    },
+    {
+      "name": "frozen_v6_assert_L191",
+      "category": "frozen_v6_threshold",
+      "threshold": "min_lambda_coarse >= 0.50",
+      "actual": true,
+      "passed": true,
+      "detail": "Coarse large-bias min lambda=0.9989 < 0.50"
+    },
+    {
+      "name": "frozen_v6_assert_L192",
+      "category": "frozen_v6_threshold",
+      "threshold": "rmse_reduction >= 0.25",
+      "actual": true,
+      "passed": true,
+      "detail": "Shrinkage Richardson RMSE reduction=65.29% < 25%"
+    },
+    {
+      "name": "frozen_v6_assert_L214",
+      "category": "frozen_v6_threshold",
+      "threshold": "mean_lambda_zero <= 0.20",
+      "actual": true,
+      "passed": true,
+      "detail": "Zero-bias mean lambda=0.0000 > 0.20"
+    },
+    {
+      "name": "frozen_v6_assert_L215",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_zero_single.lambda_weight <= 0.20",
+      "actual": true,
+      "passed": true,
+      "detail": "Zero-bias single lambda=0.0000 > 0.20"
+    },
+    {
+      "name": "frozen_v6_assert_L229",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_ht.rate_guard.xi_hat >= 0.50",
+      "actual": true,
+      "passed": true,
+      "detail": "Pareto(1.5) xi_hat=0.6563 < 0.50"
+    },
+    {
+      "name": "frozen_v6_assert_L230",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_ht.rate_guard.heavy_tail_freeze is True",
+      "actual": true,
+      "passed": true,
+      "detail": "RateGuard v2 failed to freeze on Pareto(1.5)"
+    },
+    {
+      "name": "frozen_v6_assert_L231",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_ht.lambda_weight == 0.0",
+      "actual": true,
+      "passed": true,
+      "detail": "Pareto(1.5) lambda=0.0 != 0.0"
+    },
+    {
+      "name": "frozen_v6_assert_L247",
+      "category": "frozen_v6_threshold",
+      "threshold": "false_zero_rate <= 0.10",
+      "actual": true,
+      "passed": true,
+      "detail": "Gaussian 50-rep false-zero rate=0.00% > 10%"
+    },
+    {
+      "name": "frozen_v6_assert_L324",
+      "category": "frozen_v6_threshold",
+      "threshold": "elapsed_pava <= 0.05",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA N=10^5 elapsed=0.0009s > 0.05s"
+    },
+    {
+      "name": "frozen_v6_assert_L325",
+      "category": "frozen_v6_threshold",
+      "threshold": "elapsed_pava_with_x <= 0.05",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA(with x sort) N=10^5 elapsed=0.0111s > 0.05s"
+    },
+    {
+      "name": "frozen_v6_assert_L326",
+      "category": "frozen_v6_threshold",
+      "threshold": "is_monotone",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA output not monotone: min diff = 0.0"
+    },
+    {
+      "name": "frozen_v6_assert_L327",
+      "category": "frozen_v6_threshold",
+      "threshold": "rel_l2_err <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA weighted L2 error=3.549e-16 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L328",
+      "category": "frozen_v6_threshold",
+      "threshold": "rel_l2_err_x <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA(with x) weighted L2 error=3.549e-16 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L329",
+      "category": "frozen_v6_threshold",
+      "threshold": "kkt_max_violation <= 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "PAVA KKT violation=5.164e-17 > 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L355",
+      "category": "frozen_v6_threshold",
+      "threshold": "total_elapsed < 20.0",
+      "actual": true,
+      "passed": true,
+      "detail": "Total benchmark runtime 0.40s >= 20.0s"
+    }
+  ],
+  "original_baseline_audit": {
+    "repo": "sparse-euler-sampling",
+    "original_problem_alignment": {
+      "title": "Sampling an Euler chain at sparse observation times",
+      "repo_files": {
+        "README.md": true,
+        "outputs/SparseReplication/rebuilt.py": true,
+        "outputs/SparseReplication/leap.py": true
+      },
+      "v6_exports": [
+        "CEVParams",
+        "Callable",
+        "ClarkCameronParams",
+        "DEGENERATE_SIGMA_REL_TOL",
+        "Dict",
+        "INV_SQRT_2PI",
+        "List",
+        "Optional",
+        "RateGuardResult",
+        "Sequence",
+        "ShrinkageRichardsonResult",
+        "Tuple",
+        "Z_95_ONE_SIDED",
+        "annotations",
+        "dataclass",
+        "estimate_mlmc_rates",
+        "exact_pava",
+        "median_of_means_diagnostic",
+        "ndtr",
+        "ndtri",
+        "np",
+        "rate_guard_v2",
+        "sample_split_shrinkage_richardson",
+        "sample_stratified_antithetic_normals",
+        "simulate_cev_level",
+        "simulate_clark_cameron_call_level",
+        "smooth_bachelier_call",
+        "smooth_blackbox_payoff",
+        "smooth_digital_call"
+      ],
+      "v5_exports": [
+        "Callable",
+        "CoupledQuantilePAVASamplerV51",
+        "Dict",
+        "ExactLinearGaussianSampler",
+        "List",
+        "Optional",
+        "RGDiagnosticsV51",
+        "SDEProblem",
+        "TailGuardedAntitheticRGV51",
+        "Tuple",
+        "annotations",
+        "central_diff_jacobian",
+        "dataclass",
+        "estimate_pot_pwm_tail_index",
+        "expm",
+        "field",
+        "math",
+        "ndtr",
+        "np",
+        "pava_isotonic",
+        "simulate_antithetic_level",
+        "time"
+      ],
+      "matched_v6": [],
+      "aligned": false,
+      "diagnosis": "v5.1 与冻结 v6.1 均已漂移至 CEV/Clark-Cameron MLMC + Richardson + PAVA，未实现 3D 多观测时刻联合分布精确 Euler 链抽样器。"
+    },
+    "comparisons": {
+      "original_3d_sparse_euler_micro": {
+        "n_steps": 16384,
+        "horizon": 1.0,
+        "obs_steps": [
+          4096,
+          8192,
+          12288,
+          16384
+        ],
+        "obs_times": [
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "joint_dim": 12,
+        "drift_field": "Revolve (3D bounded, ||b|| <= 1)",
+        "naive_dense_euler": {
+          "n_paths": 1024,
+          "drift_calls_per_path": 16384,
+          "elapsed_s": 0.6682694589999998
+        },
+        "original_rebuilt_exact": {
+          "available": true,
+          "n_paths": 256,
+          "avg_drift_calls_per_path": 234.66015625,
+          "drift_call_reduction_vs_dense": 69.82011885539261,
+          "elapsed_s": 1.644086541,
+          "joint_distribution_vs_dense": {
+            "joint_dim": 12,
+            "joint_mean_l2_err": 0.1365073972132827,
+            "joint_cov_fro_err": 0.6189155892956582,
+            "cross_time_cov_fro_err": 0.5147915988492937,
+            "per_time_marginals": {
+              "t=0.25": {
+                "mean_l2_err": 0.05557344434290165,
+                "cov_fro_err": 0.05187631708700472
+              },
+              "t=0.50": {
+                "mean_l2_err": 0.05887480465535134,
+                "cov_fro_err": 0.14738654699229153
+              },
+              "t=0.75": {
+                "mean_l2_err": 0.0497168166077937,
+                "cov_fro_err": 0.23738480057823994
+              },
+              "t=1.00": {
+                "mean_l2_err": 0.09801967813144757,
+                "cov_fro_err": 0.19308191622465606
+              }
+            },
+            "max_marginal_ks_12d": 0.083984375,
+            "min_marginal_ks_p": 0.10751643503239235,
+            "max_increment_ks_12d": 0.083984375,
+            "min_increment_ks_p": 0.10751643503239235,
+            "joint_energy_distance": 0.0,
+            "energy_perm_p_value": 1.0
+          }
+        },
+        "sparse_knot_baseline": {
+          "n_paths": 256,
+          "drift_calls_per_path": 4,
+          "elapsed_s": 0.0003268749999998377,
+          "joint_distribution_vs_dense": {
+            "joint_dim": 12,
+            "joint_mean_l2_err": 0.14770700621895966,
+            "joint_cov_fro_err": 0.6088229251467256,
+            "cross_time_cov_fro_err": 0.5030463479689958,
+            "per_time_marginals": {
+              "t=0.25": {
+                "mean_l2_err": 0.009941390140696664,
+                "cov_fro_err": 0.05143845186039188
+              },
+              "t=0.50": {
+                "mean_l2_err": 0.08813916633056687,
+                "cov_fro_err": 0.1610807400701991
+              },
+              "t=0.75": {
+                "mean_l2_err": 0.08937595910824413,
+                "cov_fro_err": 0.21646302514962926
+              },
+              "t=1.00": {
+                "mean_l2_err": 0.07721368881404632,
+                "cov_fro_err": 0.2053303815098616
+              }
+            },
+            "max_marginal_ks_12d": 0.087890625,
+            "min_marginal_ks_p": 0.0815095837619666,
+            "max_increment_ks_12d": 0.1005859375,
+            "min_increment_ks_p": 0.030370473681027233,
+            "joint_energy_distance": 0.0,
+            "energy_perm_p_value": 1.0
+          }
+        },
+        "v6_1_status": "not_implemented_due_to_problem_drift"
+      },
+      "original_2048_walltime_comparison": {
+        "n_steps": 2048,
+        "dates": [
+          512,
+          1024,
+          1536,
+          2048
+        ],
+        "obs_times": [
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "n_paths": 64,
+        "drift_field": "Revolve (L=1.0, H=2.0)",
+        "methods": {
+          "original_sampler": {
+            "available": true,
+            "setup_s": 1.3166999999647544e-05,
+            "total_s": 1.2849407080000006,
+            "per_path_ms": 20.07719856250001,
+            "avg_drift_calls_per_path": 153.046875
+          },
+          "rebuilt_sampler": {
+            "available": true,
+            "setup_s": 1.9833000000524237e-05,
+            "total_s": 0.2983912919999998,
+            "per_path_ms": 4.662363937499997,
+            "avg_drift_calls_per_path": 152.75
+          },
+          "c_reflection_leap": {
+            "available": true,
+            "setup_s": 0.5845228339999995,
+            "total_s": 0.012283958000000261,
+            "per_path_ms": 0.19193684375000408,
+            "avg_drift_calls_per_path": 53.296875
+          },
+          "step_euler_scalar": {
+            "available": true,
+            "setup_s": 0.0,
+            "total_s": 0.16184604200000052,
+            "per_path_ms": 2.528844406250008,
+            "avg_drift_calls_per_path": 2048.0
+          },
+          "step_euler_vectorized": {
+            "available": true,
+            "setup_s": 0.0,
+            "total_s": 0.021315459000000203,
+            "per_path_ms": 0.3330540468750032,
+            "avg_drift_calls_per_path": 2048.0
+          }
+        }
+      },
+      "clark_cameron_call": {
+        "reference": {
+          "value": 0.24873005603481466,
+          "se": 0.00059866296123276
+        },
+        "v6_1": {
+          "available": true,
+          "estimate": 0.08877089055850688,
+          "se": 0.0011829855855191539,
+          "abs_error": 0.15995916547630779,
+          "rmse": 0.1599635398294635,
+          "elapsed_s": 0.002185833999999609
+        },
+        "v5_1": {
+          "available": false,
+          "error": "TypeError: __init__() missing 1 required positional argument: 'noise_dim'"
+        },
+        "antithetic_mlmc": {
+          "estimate": 0.2476250574246262,
+          "se": 0.00731316829102005,
+          "abs_error": 0.0011049986101884512,
+          "rmse": 0.007396178228064784,
+          "elapsed_s": 0.001933124999999869
+        },
+        "fine_euler_mc": {
+          "estimate": 0.23968550157834245,
+          "se": 0.006389320530714423,
+          "abs_error": 0.009044554456472204,
+          "rmse": 0.011073724854821887,
+          "elapsed_s": 0.0018916250000007295
+        }
+      },
+      "cev_digital": {
+        "v6_1_smoothed": {
+          "available": true,
+          "estimate": -0.0030765624411930857,
+          "se": 0.0003775966354985884,
+          "elapsed_s": 0.003359958999999968
+        },
+        "v6_1_unsmoothed": {
+          "available": true,
+          "estimate": -0.003333333333333333,
+          "se": 0.0022109490950655143,
+          "elapsed_s": 0.002817333999999505
+        },
+        "fine_euler_mc": {
+          "estimate": 0.951229424500714,
+          "se": 0.0,
+          "elapsed_s": 0.0027612089999999867
+        }
+      },
+      "pava_isotonic_20k": {
+        "n_points": 20000,
+        "v6_1": {
+          "available": true,
+          "elapsed_s": 0.00040591600000006167,
+          "mono_viol": 0.0,
+          "l2_diff_vs_scipy": 0.0
+        },
+        "v5_1": {
+          "available": true,
+          "elapsed_s": 0.016260875000000397,
+          "mono_viol": 0.0
+        },
+        "scipy_isotonic": {
+          "available": true,
+          "elapsed_s": 0.00013945799999959263,
+          "mono_viol": 0.0
+        }
+      }
+    },
+    "checks": [
+      {
+        "name": "original_problem_alignment",
+        "category": "original_problem",
+        "threshold": "冻结 v6.1 须直接支持原问题（3D 稀疏观测时刻精确 Euler 链抽样）",
+        "actual": {
+          "aligned": false,
+          "matched_v6": [],
+          "v6_export_count": 29
+        },
+        "passed": false,
+        "detail": "v5.1 与冻结 v6.1 均已漂移至 CEV/Clark-Cameron MLMC + Richardson + PAVA，未实现 3D 多观测时刻联合分布精确 Euler 链抽样器。"
+      },
+      {
+        "name": "v6_original_joint_law_coverage",
+        "category": "original_problem_joint_law",
+        "threshold": "冻结 v6.1 可对 4 个稀疏观测时刻 (12D) 联合分布抽样并通过双样本检验",
+        "actual": "not_implemented",
+        "passed": false,
+        "detail": "冻结 v6.1 未实现多观测时刻联合分布抽样接口，无法参与 12D 联合分布检验。"
+      },
+      {
+        "name": "original_rebuilt_joint_law_match",
+        "category": "original_problem_joint_law",
+        "threshold": "原仓 rebuilt 12D 联合分布能量距离 p>=0.01 且 12 维边际最小 KS p>=0.001 且均值漂移调用<1000",
+        "actual": {
+          "energy_dist": 0.0,
+          "energy_p": 1.0,
+          "max_ks_12d": 0.083984375,
+          "min_ks_p": 0.10751643503239235,
+          "cross_time_cov_fro": 0.5147915988492937,
+          "avg_calls": 234.66015625
+        },
+        "passed": true,
+        "detail": "rebuilt 12D E=0.0000(p=1.000), cross_cov=0.515, calls=234.7/16384 vs sparse_knot E=0.0000(p=1.000)"
+      },
+      {
+        "name": "cc_v6_vs_antithetic_mlmc",
+        "category": "clark_cameron",
+        "threshold": "v6.1 RMSE <= 标准未外推 Antithetic MLMC",
+        "actual": {
+          "v6": 0.1599635398294635,
+          "mlmc": 0.007396178228064784
+        },
+        "passed": false,
+        "detail": "v6=0.15996 vs MLMC=0.00740"
+      },
+      {
+        "name": "cc_v6_vs_fine_mc",
+        "category": "clark_cameron",
+        "threshold": "v6.1 RMSE < 等预算细网格 Euler MC",
+        "actual": {
+          "v6": 0.1599635398294635,
+          "mc": 0.011073724854821887
+        },
+        "passed": false,
+        "detail": "v6=0.15996 vs MC=0.01107"
+      },
+      {
+        "name": "cc_v6_vs_v5",
+        "category": "clark_cameron",
+        "threshold": "v6.1 RMSE <= 旧版 v5.1",
+        "actual": {
+          "v6": 0.1599635398294635,
+          "v5": null,
+          "v5_err": "TypeError: __init__() missing 1 required positional argument: 'noise_dim'"
+        },
+        "passed": false,
+        "detail": "v6=0.15996 vs v5=None"
+      },
+      {
+        "name": "cev_v6_smooth_vs_unsmoothed",
+        "category": "cev_digital",
+        "threshold": "条件平滑 SE < 未平滑消融 SE",
+        "actual": {
+          "smooth_se": 0.0003775966354985884,
+          "unsmoothed_se": 0.0022109490950655143
+        },
+        "passed": true,
+        "detail": "smooth=0.00038 vs unsmoothed=0.00221"
+      },
+      {
+        "name": "cev_v6_vs_fine_mc_se",
+        "category": "cev_digital",
+        "threshold": "v6.1 平滑 MLMC SE < 等预算细网格 MC SE",
+        "actual": {
+          "v6_se": 0.0003775966354985884,
+          "mc_se": 0.0
+        },
+        "passed": false,
+        "detail": "v6=0.00038 vs MC=0.00000"
+      },
+      {
+        "name": "cev_v6_unbiased_vs_mc",
+        "category": "cev_digital",
+        "threshold": "与细网格 MC 一致性 |z| <= 3.0",
+        "actual": {
+          "z": 2527.315916578061,
+          "v6": -0.0030765624411930857,
+          "mc": 0.951229424500714
+        },
+        "passed": false,
+        "detail": "|z|=2527.316"
+      },
+      {
+        "name": "pava_v6_accuracy_vs_scipy",
+        "category": "pava_20k",
+        "threshold": "加权 L2 误差 <= 1e-10 且单调性违背 <= 1e-12",
+        "actual": {
+          "l2": 0.0,
+          "mono_viol": 0.0
+        },
+        "passed": true,
+        "detail": "L2=0.00e+00"
+      },
+      {
+        "name": "pava_v6_speed_vs_scipy",
+        "category": "pava_20k",
+        "threshold": "v6.1 耗时 <= scipy.optimize.isotonic_regression",
+        "actual": {
+          "v6_s": 0.00040591600000006167,
+          "scipy_s": 0.00013945799999959263
+        },
+        "passed": false,
+        "detail": "v6=0.41ms vs scipy=0.14ms"
+      },
+      {
+        "name": "pava_v6_speed_vs_v5",
+        "category": "pava_20k",
+        "threshold": "v6.1 耗时 <= 旧版 v5.1",
+        "actual": {
+          "v6_s": 0.00040591600000006167,
+          "v5_s": 0.016260875000000397
+        },
+        "passed": true,
+        "detail": "v6=0.41ms vs v5=16.26ms"
+      }
+    ],
+    "summary": {
+      "passed_count": 4,
+      "total_count": 12,
+      "failures": [
+        "original_problem_alignment",
+        "v6_original_joint_law_coverage",
+        "cc_v6_vs_antithetic_mlmc",
+        "cc_v6_vs_fine_mc",
+        "cc_v6_vs_v5",
+        "cev_v6_vs_fine_mc_se",
+        "cev_v6_unbiased_vs_mc",
+        "pava_v6_speed_vs_scipy"
+      ]
+    },
+    "elapsed_s": 5.502606957999999
+  },
+  "verification_summary": {
+    "frozen_v6_passed": 29,
+    "frozen_v6_failed": 0,
+    "frozen_v6_total": 29,
+    "audit_passed": 4,
+    "audit_failed": 8,
+    "audit_total": 12,
+    "original_problem_aligned": false,
+    "frozen_v6_failed_names": [],
+    "audit_failed_names": [
+      "original_problem_alignment",
+      "v6_original_joint_law_coverage",
+      "cc_v6_vs_antithetic_mlmc",
+      "cc_v6_vs_fine_mc",
+      "cc_v6_vs_v5",
+      "cev_v6_vs_fine_mc_se",
+      "cev_v6_unbiased_vs_mc",
+      "pava_v6_speed_vs_scipy"
+    ]
+  }
+}
