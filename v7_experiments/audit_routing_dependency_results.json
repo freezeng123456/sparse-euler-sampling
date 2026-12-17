@@ -1,0 +1,664 @@
+{
+  "elapsed_s": 1.88,
+  "adaptive_sparse_euler_class_deps": {
+    "_Stream": [],
+    "_BlockParams3D": [],
+    "AdaptiveSignedSeries3D": [],
+    "ExactHybridSparseSampler3D": [
+      "AdaptiveSignedSeries3D",
+      "_leap_mod"
+    ],
+    "GeneralDimSignedSeries": []
+  },
+  "import_isolation_tests": {
+    "block_leap": {
+      "blocked_module": "leap",
+      "import_succeeded": false,
+      "error": "ImportError: Audit-blocked module: leap"
+    },
+    "block_doubling": {
+      "blocked_module": "doubling",
+      "import_succeeded": false,
+      "error": "ImportError: Audit-blocked module: doubling"
+    }
+  },
+  "runtime_without_leap": {
+    "AdaptiveSignedSeries3D_N2048_ok": true,
+    "AdaptiveSignedSeries3D_N2e36_ok": true,
+    "AdaptiveSignedSeries3D_cont_ok": true,
+    "GeneralDimSignedSeries_d10_ok": true,
+    "ExactHybrid_H_inf_N2048_route": "adaptive_signed_series",
+    "ExactHybrid_H_inf_N2048_ok": true,
+    "ExactHybrid_H_fin_N2048_error_when_leap_removed": "RuntimeError: Forbidden access to legacy module `leap.setup`",
+    "leap_access_log": [
+      "setup"
+    ]
+  },
+  "exact_hybrid_routing_matrix": [
+    {
+      "case": "N=128, H=1.5, std_dates",
+      "N": 128,
+      "H": 1.5,
+      "route": "direct_euler",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2048, H=1.5, std_dates",
+      "N": 2048,
+      "H": 1.5,
+      "route": "c_reflection_leap",
+      "delegates_to_legacy_leap": true,
+      "impl_class": "_Sampler"
+    },
+    {
+      "case": "N=2^22, H=1.5, std_dates",
+      "N": 4194304,
+      "H": 1.5,
+      "route": "c_reflection_leap",
+      "delegates_to_legacy_leap": true,
+      "impl_class": "_Sampler"
+    },
+    {
+      "case": "N=2^23, H=1.5, std_dates",
+      "N": 8388608,
+      "H": 1.5,
+      "route": "c_reflection_leap",
+      "delegates_to_legacy_leap": true,
+      "impl_class": "_Sampler"
+    },
+    {
+      "case": "N=2^24, H=1.5, std_dates",
+      "N": 16777216,
+      "H": 1.5,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2^28, H=1.5, std_dates",
+      "N": 268435456,
+      "H": 1.5,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2^36, H=1.5, std_dates",
+      "N": 68719476736,
+      "H": 1.5,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2048, H=inf, std_dates",
+      "N": 2048,
+      "H": "inf",
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2^22, H=None, std_dates",
+      "N": 4194304,
+      "H": null,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=3000 (non-2048x), H=1.5",
+      "N": 3000,
+      "H": 1.5,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    },
+    {
+      "case": "N=2048, H=1.5, early_end",
+      "N": 2048,
+      "H": 1.5,
+      "route": "adaptive_signed_series",
+      "delegates_to_legacy_leap": false,
+      "impl_class": "AdaptiveSignedSeries3D"
+    }
+  ],
+  "v7_script_usage_summary": {
+    "scripts_using_ExactHybridSparseSampler3D": [
+      "benchmark_same_host_tree_vs_v7.py",
+      "benchmark_week1.py"
+    ],
+    "scripts_using_AdaptiveSignedSeries3D": [
+      "audit_n2048_equal_resource.py",
+      "benchmark_breakeven_ci_verification.py",
+      "benchmark_breakeven_verification.py",
+      "benchmark_cross_session_coverage.py",
+      "benchmark_general_dim_boundaries.py",
+      "benchmark_oracle_cost_conversion.py",
+      "benchmark_prospective_session_reliability.py",
+      "benchmark_s5_s6_b7.py",
+      "benchmark_same_host_tree_vs_v7.py",
+      "benchmark_stripped_net_benefit.py",
+      "benchmark_unseen_breakeven_replication.py",
+      "benchmark_week1.py"
+    ],
+    "scripts_using_GeneralDimSignedSeries": [
+      "audit_general_dim_distribution.py",
+      "audit_n2048_equal_resource.py",
+      "benchmark_general_dim_boundaries.py",
+      "benchmark_stripped_net_benefit.py",
+      "benchmark_week1.py"
+    ]
+  },
+  "old_repo_router_scan": [
+    {
+      "path": "outputs/SparseReplication/audit/numerics.py",
+      "match_count": 1,
+      "samples": [
+        "L153: print(\"switch k, r, float B-1, reference B-1:\", k, r,"
+      ]
+    },
+    {
+      "path": "outputs/SparseReplication/rebuilt.py",
+      "match_count": 10,
+      "samples": [
+        "L179: def _signed(self, z, x, n, tau, cutoff):",
+        "L190: return self._one(z, x, tau, cutoff)",
+        "L191: return self._multi(z, x, n, tau, cutoff)",
+        "L193: def _one(self, z, x, tau, cutoff):",
+        "L216: if cutoff is not None:"
+      ]
+    },
+    {
+      "path": "outputs/SparseReplication/rebuilt_v1.py",
+      "match_count": 10,
+      "samples": [
+        "L179: def _signed(self, z, x, n, tau, cutoff):",
+        "L190: return self._one(z, x, tau, cutoff)",
+        "L191: return self._multi(z, x, n, tau, cutoff)",
+        "L193: def _one(self, z, x, tau, cutoff):",
+        "L216: if cutoff is not None:"
+      ]
+    },
+    {
+      "path": "legacy/v2_v6_archive/v2_experiments/benchmark.py",
+      "match_count": 1,
+      "samples": [
+        "L15: routes to Rhee-Glynn Unbiased MLMC"
+      ]
+    },
+    {
+      "path": "legacy/v2_v6_archive/v4_experiments/benchmark.py",
+      "match_count": 15,
+      "samples": [
+        "L29: route_sde_strategy,",
+        "L213: \"exact_router\": {",
+        "L238: f\"  d={d}: ExactRouter {stats_lin['wall_time_s']:.4f}s (KS p={ks_lin.pvalue:.3f}) | \"",
+        "L413: \"v4_ExactLinearRouter\": {",
+        "L423: f\"v4 ExactLinearRouter={st_lin['wall_time_s']:.4f}s\""
+      ]
+    },
+    {
+      "path": "legacy/v2_v6_archive/v4_experiments/improved_algo.py",
+      "match_count": 11,
+      "samples": [
+        "L5: 1. Module A (Vectorized Block-Split / Stratified Exact Sampler + Auto-Router):",
+        "L10: (a) Exact Linear-Gaussian Transition Router (Van Loan matrix exponential +",
+        "L19: (c) Structural Auto-Router that detects connected components of the drift",
+        "L20: Jacobian and routes coupled nonlinear / non-gradient SDEs to Module B.",
+        "L408: Dispatch 1D layered Brownian bridge sampling:"
+      ]
+    }
+  ],
+  "all_v7_ast": [
+    {
+      "file": "adaptive_sparse_euler.py",
+      "imports": [
+        "__future__.annotations",
+        "decimal.Decimal",
+        "decimal.localcontext",
+        "doubling._octets",
+        "doubling._walk",
+        "doubling.double_coin",
+        "leap",
+        "math",
+        "numpy",
+        "operator",
+        "pathlib.Path",
+        "sys",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Optional",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [
+        "_Stream",
+        "_BlockParams3D",
+        "AdaptiveSignedSeries3D",
+        "ExactHybridSparseSampler3D",
+        "GeneralDimSignedSeries"
+      ],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 2,
+        "_leap_mod": 1,
+        "double_coin": 2
+      }
+    },
+    {
+      "file": "audit_general_dim_distribution.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.GeneralDimSignedSeries",
+        "adaptive_sparse_euler._Stream",
+        "adaptive_sparse_euler._gaps_exact_int",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "sys",
+        "time",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple"
+      ],
+      "class_defs": [
+        "InstrumentedGeneralDim"
+      ],
+      "symbol_refs": {
+        "GeneralDimSignedSeries": 1
+      }
+    },
+    {
+      "file": "audit_highdim_joint_dist.py",
+      "imports": [
+        "__future__.annotations",
+        "audit_general_dim_distribution.InstrumentedGeneralDim",
+        "audit_general_dim_distribution.chi2_sf_approx",
+        "audit_general_dim_distribution.dense_euler_batch",
+        "audit_highdim_moments_corr.make_strongly_coupled_nonsmooth_drift",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "sys",
+        "time",
+        "typing.Dict",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {}
+    },
+    {
+      "file": "audit_highdim_joint_power.py",
+      "imports": [
+        "__future__.annotations",
+        "audit_general_dim_distribution.InstrumentedGeneralDim",
+        "audit_general_dim_distribution.dense_euler_batch",
+        "audit_highdim_joint_dist.corr_matrix_perm_audit",
+        "audit_highdim_joint_dist.ed_and_mmd_perm_tests",
+        "audit_highdim_joint_dist.mardia_multivariate_normality",
+        "audit_highdim_joint_dist.sliced_cramer_wold_perm_test",
+        "audit_highdim_joint_dist.spawn_seeds",
+        "audit_highdim_moments_corr.make_strongly_coupled_nonsmooth_drift",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "sys",
+        "time",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {}
+    },
+    {
+      "file": "audit_highdim_moments_corr.py",
+      "imports": [
+        "__future__.annotations",
+        "audit_general_dim_distribution.InstrumentedGeneralDim",
+        "audit_general_dim_distribution.chi2_sf_approx",
+        "audit_general_dim_distribution.dense_euler_batch",
+        "audit_general_dim_distribution.ks_1sample_normal",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "sys",
+        "time",
+        "typing.Dict",
+        "typing.List",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {}
+    },
+    {
+      "file": "audit_n2048_equal_resource.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "adaptive_sparse_euler.GeneralDimSignedSeries",
+        "blind",
+        "json",
+        "leap",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "platform",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Optional",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1,
+        "GeneralDimSignedSeries": 1
+      }
+    },
+    {
+      "file": "benchmark_breakeven_ci_verification.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "benchmark_unseen_breakeven_replication._calibrate_scalar_work",
+        "benchmark_unseen_breakeven_replication._u1_lorenz_sat",
+        "benchmark_unseen_breakeven_replication._u2_piecewise_vortex",
+        "benchmark_unseen_breakeven_replication._u3_dense_curl",
+        "blind",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_breakeven_verification.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "blind",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_cross_session_coverage.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "benchmark_unseen_breakeven_replication._calibrate_scalar_work",
+        "benchmark_unseen_breakeven_replication._u1_lorenz_sat",
+        "benchmark_unseen_breakeven_replication._u2_piecewise_vortex",
+        "benchmark_unseen_breakeven_replication._u3_dense_curl",
+        "itertools",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "subprocess",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_general_dim_boundaries.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "adaptive_sparse_euler.GeneralDimSignedSeries",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "platform",
+        "rebuilt",
+        "statistics",
+        "sys",
+        "time"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1,
+        "GeneralDimSignedSeries": 4
+      }
+    },
+    {
+      "file": "benchmark_oracle_cost_conversion.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "blind",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_prospective_session_reliability.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "benchmark_unseen_breakeven_replication._calibrate_scalar_work",
+        "benchmark_unseen_breakeven_replication._u1_lorenz_sat",
+        "benchmark_unseen_breakeven_replication._u2_piecewise_vortex",
+        "benchmark_unseen_breakeven_replication._u3_dense_curl",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "subprocess",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_s5_s6_b7.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "blind",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 6
+      }
+    },
+    {
+      "file": "benchmark_same_host_tree_vs_v7.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "adaptive_sparse_euler.ExactHybridSparseSampler3D",
+        "blind",
+        "json",
+        "leap",
+        "math",
+        "numpy",
+        "os",
+        "pathlib.Path",
+        "platform",
+        "rebuilt",
+        "subprocess",
+        "sys",
+        "time",
+        "tree.tree",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "ExactHybridSparseSampler3D": 1,
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_stripped_net_benefit.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "adaptive_sparse_euler.GeneralDimSignedSeries",
+        "blind",
+        "json",
+        "leap",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "platform",
+        "rebuilt",
+        "statistics",
+        "sys",
+        "time"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 5,
+        "GeneralDimSignedSeries": 1
+      }
+    },
+    {
+      "file": "benchmark_unseen_breakeven_replication.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "json",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Callable",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "AdaptiveSignedSeries3D": 1
+      }
+    },
+    {
+      "file": "benchmark_week1.py",
+      "imports": [
+        "__future__.annotations",
+        "adaptive_sparse_euler.AdaptiveSignedSeries3D",
+        "adaptive_sparse_euler.ExactHybridSparseSampler3D",
+        "adaptive_sparse_euler.GeneralDimSignedSeries",
+        "adaptive_sparse_euler._order_precise_adaptive",
+        "blind",
+        "json",
+        "leap",
+        "math",
+        "numpy",
+        "pathlib.Path",
+        "rebuilt",
+        "sys",
+        "time",
+        "typing.Any",
+        "typing.Dict",
+        "typing.List",
+        "typing.Sequence",
+        "typing.Tuple"
+      ],
+      "class_defs": [],
+      "symbol_refs": {
+        "ExactHybridSparseSampler3D": 2,
+        "AdaptiveSignedSeries3D": 6,
+        "GeneralDimSignedSeries": 2
+      }
+    }
+  ]
+}

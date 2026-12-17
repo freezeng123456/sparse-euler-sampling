@@ -1,0 +1,399 @@
+{
+  "env": {
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.18"
+  },
+  "spin_50_iters": 318,
+  "eff_50_us": 50.88,
+  "regimes": {
+    "R1_N2048_0us_SE0p03": {
+      "Revolve_H_finite": {
+        "N": 2048,
+        "target_se": 0.03,
+        "oracle_us": 0.0,
+        "v7_stripped": {
+          "M_live": 289,
+          "live_wall_s": 1.3854,
+          "ms_per_path": 4.7936,
+          "calls_per_path": 136.54,
+          "mean": 0.55632,
+          "sd": 0.5099,
+          "achieved_se": 0.02999,
+          "projected_wall_s_at_SE_0p01": 12.463,
+          "poison_leap_calls": 0
+        },
+        "GeneralDim3": {
+          "M_live": 278,
+          "live_wall_s": 2.1774,
+          "ms_per_path": 7.8324,
+          "calls_per_path": 540.73,
+          "mean": 0.59855,
+          "sd": 0.4998,
+          "achieved_se": 0.02998,
+          "projected_wall_s_at_SE_0p01": 19.573,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 285,
+          "live_wall_s": 0.9646,
+          "ms_per_path": 3.3846,
+          "calls_per_path": 171.88,
+          "mean": 0.52801,
+          "sd": 0.5062,
+          "achieved_se": 0.02999,
+          "projected_wall_s_at_SE_0p01": 8.675
+        },
+        "B2_leap_c99": {
+          "M_live": 291,
+          "live_wall_s": 0.0546,
+          "ms_per_path": 0.1875,
+          "calls_per_path": 51.04,
+          "mean": 0.51935,
+          "sd": 0.5116,
+          "achieved_se": 0.02999,
+          "projected_wall_s_at_SE_0p01": 0.491
+        },
+        "B1_euler_loop": {
+          "M_live": 291,
+          "live_wall_s": 0.4033,
+          "ms_per_path": 1.386,
+          "calls_per_path": 2048.0,
+          "mean": 0.51236,
+          "sd": 0.511,
+          "achieved_se": 0.02996,
+          "projected_wall_s_at_SE_0p01": 3.62
+        },
+        "B1_euler_vec": {
+          "M_live": 320,
+          "live_wall_s": 0.0524,
+          "ms_per_path": 0.1639,
+          "calls_per_path": 2048.0,
+          "achieved_se": 0.02881,
+          "projected_wall_s_at_SE_0p01": 0.435
+        }
+      },
+      "BorelSwitch_H_inf": {
+        "N": 2048,
+        "target_se": 0.03,
+        "oracle_us": 0.0,
+        "v7_stripped": {
+          "M_live": 278,
+          "live_wall_s": 1.2763,
+          "ms_per_path": 4.591,
+          "calls_per_path": 151.47,
+          "mean": 0.6604,
+          "sd": 0.4995,
+          "achieved_se": 0.02996,
+          "projected_wall_s_at_SE_0p01": 11.459,
+          "poison_leap_calls": 0
+        },
+        "GeneralDim3": {
+          "M_live": 293,
+          "live_wall_s": 2.5823,
+          "ms_per_path": 8.8133,
+          "calls_per_path": 612.71,
+          "mean": 0.56365,
+          "sd": 0.513,
+          "achieved_se": 0.02997,
+          "projected_wall_s_at_SE_0p01": 23.197,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 298,
+          "live_wall_s": 0.945,
+          "ms_per_path": 3.1711,
+          "calls_per_path": 183.26,
+          "mean": 0.59269,
+          "sd": 0.5167,
+          "achieved_se": 0.02993,
+          "projected_wall_s_at_SE_0p01": 8.47
+        },
+        "B1_euler_loop": {
+          "M_live": 287,
+          "live_wall_s": 0.2697,
+          "ms_per_path": 0.9397,
+          "calls_per_path": 2048.0,
+          "mean": 0.58875,
+          "sd": 0.5081,
+          "achieved_se": 0.03,
+          "projected_wall_s_at_SE_0p01": 2.427
+        },
+        "B1_euler_vec": {
+          "M_live": 320,
+          "live_wall_s": 0.0315,
+          "ms_per_path": 0.0983,
+          "calls_per_path": 2048.0,
+          "achieved_se": 0.0279,
+          "projected_wall_s_at_SE_0p01": 0.245
+        }
+      }
+    },
+    "R2_N2048_50us_SE0p08": {
+      "Revolve_H_finite": {
+        "N": 2048,
+        "target_se": 0.08,
+        "oracle_us": 50.88,
+        "v7_stripped": {
+          "M_live": 42,
+          "live_wall_s": 0.4852,
+          "ms_per_path": 11.5525,
+          "calls_per_path": 134.14,
+          "mean": 0.52907,
+          "sd": 0.5181,
+          "achieved_se": 0.07994,
+          "projected_wall_s_at_SE_0p01": 31.007,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 41,
+          "live_wall_s": 0.445,
+          "ms_per_path": 10.8533,
+          "calls_per_path": 170.66,
+          "mean": 0.55539,
+          "sd": 0.5113,
+          "achieved_se": 0.07985,
+          "projected_wall_s_at_SE_0p01": 28.381
+        },
+        "B2_leap_c99": {
+          "M_live": 42,
+          "live_wall_s": 0.1132,
+          "ms_per_path": 2.6959,
+          "calls_per_path": 50.52,
+          "mean": 0.5564,
+          "sd": 0.5163,
+          "achieved_se": 0.07967,
+          "projected_wall_s_at_SE_0p01": 7.187
+        },
+        "B1_euler_loop": {
+          "M_timed": 8,
+          "M_req_for_target_se": 42,
+          "projected_wall_s_at_target_se": 4.194,
+          "ms_per_path": 99.858,
+          "calls_per_path": 2048.0,
+          "projected_wall_s_at_SE_0p01": 268.119
+        }
+      },
+      "BorelSwitch_H_inf": {
+        "N": 2048,
+        "target_se": 0.08,
+        "oracle_us": 50.88,
+        "v7_stripped": {
+          "M_live": 47,
+          "live_wall_s": 0.5425,
+          "ms_per_path": 11.5417,
+          "calls_per_path": 150.89,
+          "mean": 0.39296,
+          "sd": 0.5438,
+          "achieved_se": 0.07932,
+          "projected_wall_s_at_SE_0p01": 34.14,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 42,
+          "live_wall_s": 0.4872,
+          "ms_per_path": 11.6001,
+          "calls_per_path": 182.81,
+          "mean": 0.60584,
+          "sd": 0.5163,
+          "achieved_se": 0.07966,
+          "projected_wall_s_at_SE_0p01": 30.926
+        },
+        "B1_euler_loop": {
+          "M_timed": 8,
+          "M_req_for_target_se": 47,
+          "projected_wall_s_at_target_se": 4.479,
+          "ms_per_path": 95.294,
+          "calls_per_path": 2048.0,
+          "projected_wall_s_at_SE_0p01": 281.88
+        }
+      }
+    },
+    "R3_N2e36_SE0p08": {
+      "Revolve_K7_H_fin_0us": {
+        "N": 68719476736,
+        "K": 7,
+        "target_se": 0.08,
+        "oracle_us": 0.0,
+        "v7_stripped": {
+          "M_live": 44,
+          "live_wall_s": 0.262,
+          "ms_per_path": 5.955,
+          "calls_per_path": 210.68,
+          "mean": 0.50033,
+          "sd": 0.526,
+          "achieved_se": 0.0793,
+          "projected_wall_s_at_SE_0p01": 16.484,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 43,
+          "live_wall_s": 0.2388,
+          "ms_per_path": 5.5526,
+          "calls_per_path": 353.42,
+          "mean": 0.59823,
+          "sd": 0.5236,
+          "achieved_se": 0.07985,
+          "projected_wall_s_at_SE_0p01": 15.225
+        },
+        "B2_leap_c99": {
+          "M_timed": 3,
+          "M_req_for_target_se": 44,
+          "projected_wall_s_at_target_se": 9.838,
+          "ms_per_path": 223.593,
+          "calls_per_path": 54464.33,
+          "projected_wall_s_at_SE_0p01": 618.682
+        },
+        "iso_error_speedup_v7_vs_B4": 0.924
+      },
+      "Revolve_K7_H_fin_50us": {
+        "N": 68719476736,
+        "K": 7,
+        "target_se": 0.08,
+        "oracle_us": 50.88,
+        "v7_stripped": {
+          "M_live": 40,
+          "live_wall_s": 0.6187,
+          "ms_per_path": 15.4669,
+          "calls_per_path": 215.95,
+          "mean": 0.46325,
+          "sd": 0.5048,
+          "achieved_se": 0.07981,
+          "projected_wall_s_at_SE_0p01": 39.41,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 38,
+          "live_wall_s": 0.8803,
+          "ms_per_path": 23.1667,
+          "calls_per_path": 353.89,
+          "mean": 0.52077,
+          "sd": 0.4923,
+          "achieved_se": 0.07986,
+          "projected_wall_s_at_SE_0p01": 56.156
+        },
+        "iso_error_speedup_v7_vs_B4": 1.425
+      },
+      "BorelSwitch_K4_H_inf_0us": {
+        "N": 68719476736,
+        "K": 4,
+        "target_se": 0.08,
+        "oracle_us": 0.0,
+        "v7_stripped": {
+          "M_live": 46,
+          "live_wall_s": 0.2314,
+          "ms_per_path": 5.0305,
+          "calls_per_path": 240.37,
+          "mean": 0.63546,
+          "sd": 0.5404,
+          "achieved_se": 0.07968,
+          "projected_wall_s_at_SE_0p01": 14.694,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 32,
+          "live_wall_s": 0.1964,
+          "ms_per_path": 6.1375,
+          "calls_per_path": 382.59,
+          "mean": 0.59719,
+          "sd": 0.4464,
+          "achieved_se": 0.07892,
+          "projected_wall_s_at_SE_0p01": 12.238
+        },
+        "iso_error_speedup_v7_vs_B4": 0.833
+      },
+      "BorelSwitch_K4_H_inf_50us": {
+        "N": 68719476736,
+        "K": 4,
+        "target_se": 0.08,
+        "oracle_us": 50.88,
+        "v7_stripped": {
+          "M_live": 52,
+          "live_wall_s": 0.8711,
+          "ms_per_path": 16.7521,
+          "calls_per_path": 247.23,
+          "mean": 0.56654,
+          "sd": 0.5746,
+          "achieved_se": 0.07968,
+          "projected_wall_s_at_SE_0p01": 55.316,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 50,
+          "live_wall_s": 1.2215,
+          "ms_per_path": 24.4302,
+          "calls_per_path": 384.96,
+          "mean": 0.59443,
+          "sd": 0.5578,
+          "achieved_se": 0.07888,
+          "projected_wall_s_at_SE_0p01": 76.027
+        },
+        "iso_error_speedup_v7_vs_B4": 1.374
+      },
+      "Shear_K256_H_fin_0us": {
+        "N": 68719476736,
+        "K": 256,
+        "target_se": 0.08,
+        "oracle_us": 0.0,
+        "v7_stripped": {
+          "M_live": 38,
+          "live_wall_s": 1.0052,
+          "ms_per_path": 26.4524,
+          "calls_per_path": 515.24,
+          "mean": 0.39262,
+          "sd": 0.4881,
+          "achieved_se": 0.07918,
+          "projected_wall_s_at_SE_0p01": 63.036,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 40,
+          "live_wall_s": 0.3743,
+          "ms_per_path": 9.3572,
+          "calls_per_path": 571.42,
+          "mean": 0.43994,
+          "sd": 0.5009,
+          "achieved_se": 0.07919,
+          "projected_wall_s_at_SE_0p01": 23.477
+        },
+        "B2_leap_c99": {
+          "M_timed": 3,
+          "M_req_for_target_se": 38,
+          "projected_wall_s_at_target_se": 14.434,
+          "ms_per_path": 379.8514,
+          "calls_per_path": 123464.33,
+          "projected_wall_s_at_SE_0p01": 905.186
+        },
+        "iso_error_speedup_v7_vs_B4": 0.372
+      },
+      "Shear_K256_H_fin_50us": {
+        "N": 68719476736,
+        "K": 256,
+        "target_se": 0.08,
+        "oracle_us": 50.88,
+        "v7_stripped": {
+          "M_live": 39,
+          "live_wall_s": 1.983,
+          "ms_per_path": 50.8467,
+          "calls_per_path": 513.36,
+          "mean": 0.61045,
+          "sd": 0.4908,
+          "achieved_se": 0.07858,
+          "projected_wall_s_at_SE_0p01": 122.49,
+          "poison_leap_calls": 0
+        },
+        "B4_rebuilt": {
+          "M_live": 41,
+          "live_wall_s": 1.524,
+          "ms_per_path": 37.1712,
+          "calls_per_path": 569.71,
+          "mean": 0.56889,
+          "sd": 0.5111,
+          "achieved_se": 0.07982,
+          "projected_wall_s_at_SE_0p01": 97.128
+        },
+        "iso_error_speedup_v7_vs_B4": 0.793
+      }
+    }
+  },
+  "total_elapsed_s": 27.55
+}

@@ -1,0 +1,220 @@
+{
+  "env": {
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.18"
+  },
+  "N": 2048,
+  "M_per_method": 48,
+  "fields": {
+    "Revolve": {
+      "L": 1.125,
+      "H": 1.89,
+      "K": 7,
+      "dates": [
+        43,
+        197,
+        504,
+        541,
+        1062,
+        1587,
+        2048
+      ],
+      "methods": {
+        "B2_legacy_leap": {
+          "M": 48,
+          "med_ms": 0.1657,
+          "mean_ms": 0.1691,
+          "med_calls": 51.0,
+          "mean_calls": 50.31
+        },
+        "B4_legacy_rebuilt_2048": {
+          "M": 48,
+          "med_ms": 2.7817,
+          "mean_ms": 2.8141,
+          "med_calls": 173.0,
+          "mean_calls": 172.46
+        },
+        "legacy_rebuilt_retuned_1024": {
+          "applicable": false,
+          "reason": "dates not all divisible by 2"
+        },
+        "legacy_rebuilt_retuned_512": {
+          "applicable": false,
+          "reason": "dates not all divisible by 4"
+        },
+        "v7_adaptive_series": {
+          "M": 48,
+          "med_ms": 4.4892,
+          "mean_ms": 4.6949,
+          "med_calls": 132.0,
+          "mean_calls": 133.73,
+          "total_blocks": 628
+        }
+      },
+      "call_attribution_vs_B1_2048": {
+        "total_calls_saved_vs_2048": 1914.27,
+        "legacy_B4_share_pct": 97.98,
+        "v7_adaptive_block_share_pct": 2.02,
+        "v7_relative_saving_vs_B4_pct": 22.46
+      }
+    },
+    "Creases": {
+      "L": 1.375,
+      "H": 2.34,
+      "K": 12,
+      "dates": [
+        1,
+        2,
+        5,
+        6,
+        10,
+        17,
+        29,
+        42,
+        69,
+        116,
+        971,
+        2048
+      ],
+      "methods": {
+        "B2_legacy_leap": {
+          "M": 48,
+          "med_ms": 0.2133,
+          "mean_ms": 0.2339,
+          "med_calls": 60.5,
+          "mean_calls": 60.65
+        },
+        "B4_legacy_rebuilt_2048": {
+          "M": 48,
+          "med_ms": 3.6007,
+          "mean_ms": 3.6566,
+          "med_calls": 215.0,
+          "mean_calls": 213.5
+        },
+        "legacy_rebuilt_retuned_1024": {
+          "applicable": false,
+          "reason": "dates not all divisible by 2"
+        },
+        "legacy_rebuilt_retuned_512": {
+          "applicable": false,
+          "reason": "dates not all divisible by 4"
+        },
+        "v7_adaptive_series": {
+          "M": 48,
+          "med_ms": 6.1271,
+          "mean_ms": 6.2565,
+          "med_calls": 192.0,
+          "mean_calls": 193.29,
+          "total_blocks": 936
+        }
+      },
+      "call_attribution_vs_B1_2048": {
+        "total_calls_saved_vs_2048": 1854.71,
+        "legacy_B4_share_pct": 98.91,
+        "v7_adaptive_block_share_pct": 1.09,
+        "v7_relative_saving_vs_B4_pct": 9.47
+      }
+    },
+    "Orbit": {
+      "L": 1.5,
+      "H": 2.0,
+      "K": 7,
+      "dates": [
+        43,
+        197,
+        504,
+        541,
+        1062,
+        1587,
+        2048
+      ],
+      "methods": {
+        "B2_legacy_leap": {
+          "M": 48,
+          "med_ms": 0.1783,
+          "mean_ms": 0.203,
+          "med_calls": 54.0,
+          "mean_calls": 55.52
+        },
+        "B4_legacy_rebuilt_2048": {
+          "M": 48,
+          "med_ms": 3.8743,
+          "mean_ms": 3.9351,
+          "med_calls": 240.0,
+          "mean_calls": 236.67
+        },
+        "legacy_rebuilt_retuned_1024": {
+          "applicable": false,
+          "reason": "dates not all divisible by 2"
+        },
+        "legacy_rebuilt_retuned_512": {
+          "applicable": false,
+          "reason": "dates not all divisible by 4"
+        },
+        "v7_adaptive_series": {
+          "M": 48,
+          "med_ms": 6.3184,
+          "mean_ms": 6.3436,
+          "med_calls": 214.5,
+          "mean_calls": 213.98,
+          "total_blocks": 1115
+        }
+      },
+      "call_attribution_vs_B1_2048": {
+        "total_calls_saved_vs_2048": 1834.02,
+        "legacy_B4_share_pct": 98.76,
+        "v7_adaptive_block_share_pct": 1.24,
+        "v7_relative_saving_vs_B4_pct": 9.59
+      }
+    },
+    "BorelSwitch": {
+      "L": 1.2,
+      "H": null,
+      "K": 4,
+      "dates": [
+        512,
+        1024,
+        1536,
+        2048
+      ],
+      "methods": {
+        "B4_legacy_rebuilt_2048": {
+          "M": 48,
+          "med_ms": 3.0582,
+          "mean_ms": 3.1623,
+          "med_calls": 181.5,
+          "mean_calls": 182.79
+        },
+        "legacy_rebuilt_retuned_1024": {
+          "M": 48,
+          "med_ms": 3.9173,
+          "mean_ms": 4.066,
+          "med_calls": 162.0,
+          "mean_calls": 162.29
+        },
+        "legacy_rebuilt_retuned_512": {
+          "M": 48,
+          "med_ms": 5.4673,
+          "mean_ms": 5.7239,
+          "med_calls": 161.5,
+          "mean_calls": 162.9
+        },
+        "v7_adaptive_series": {
+          "M": 48,
+          "med_ms": 4.5232,
+          "mean_ms": 4.5689,
+          "med_calls": 153.0,
+          "mean_calls": 151.69,
+          "total_blocks": 712
+        }
+      },
+      "call_attribution_vs_B1_2048": {
+        "total_calls_saved_vs_2048": 1896.31,
+        "legacy_B4_share_pct": 98.36,
+        "v7_adaptive_block_share_pct": 1.64,
+        "v7_relative_saving_vs_B4_pct": 17.01
+      }
+    }
+  },
+  "elapsed_s": 3.48
+}

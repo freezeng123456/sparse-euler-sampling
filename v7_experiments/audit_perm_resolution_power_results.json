@@ -1,0 +1,2910 @@
+{
+  "host": {
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.18",
+    "numpy": "2.5.5"
+  },
+  "config": {
+    "field": "borel_switch",
+    "N": 2048,
+    "L": 1.2,
+    "H": "inf",
+    "alpha": 0.05,
+    "n_power_per_arm": 350,
+    "perm_levels": [
+      99,
+      499,
+      1999
+    ],
+    "poison_leap_calls": 0
+  },
+  "results": {
+    "U2_multiscale_5pt": {
+      "H0_B1_vs_B1": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 19.39,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Func_BH": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Func_BH": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Func_BH": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            }
+          }
+        }
+      },
+      "H1_short_gap_scale_10pct": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 19.09,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Func_BH": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 16,
+              "R": 50,
+              "rate": 0.32,
+              "wilson95": [
+                0.208,
+                0.458
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "Func_BH": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 16,
+              "R": 50,
+              "rate": 0.32,
+              "wilson95": [
+                0.208,
+                0.458
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 17,
+              "R": 50,
+              "rate": 0.34,
+              "wilson95": [
+                0.224,
+                0.478
+              ],
+              "pairseg_branch_hits": 1
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Func_BH": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 17,
+              "R": 50,
+              "rate": 0.34,
+              "wilson95": [
+                0.224,
+                0.478
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 18,
+              "R": 50,
+              "rate": 0.36,
+              "wilson95": [
+                0.241,
+                0.499
+              ],
+              "pairseg_branch_hits": 1
+            }
+          }
+        }
+      },
+      "H1_short_gap_scale_15pct": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 19.24,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 8,
+              "R": 50,
+              "rate": 0.16,
+              "wilson95": [
+                0.083,
+                0.285
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 20,
+              "R": 50,
+              "rate": 0.4,
+              "wilson95": [
+                0.276,
+                0.538
+              ]
+            },
+            "Func_BH": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 7,
+              "R": 50,
+              "rate": 0.14,
+              "wilson95": [
+                0.07,
+                0.262
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 22,
+              "R": 50,
+              "rate": 0.44,
+              "wilson95": [
+                0.312,
+                0.577
+              ]
+            },
+            "Func_BH": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 3
+            },
+            "Comb3_PairM": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 11
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 7,
+              "R": 50,
+              "rate": 0.14,
+              "wilson95": [
+                0.07,
+                0.262
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 21,
+              "R": 50,
+              "rate": 0.42,
+              "wilson95": [
+                0.294,
+                0.558
+              ]
+            },
+            "Func_BH": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 4
+            },
+            "Comb3_PairM": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ],
+              "pairseg_branch_hits": 12
+            }
+          }
+        }
+      },
+      "H1_off_by_4_short_date": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 19.55,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ]
+            },
+            "Func_BH": {
+              "k": 41,
+              "R": 50,
+              "rate": 0.82,
+              "wilson95": [
+                0.692,
+                0.902
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 0,
+              "R": 50,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.071
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 18,
+              "R": 50,
+              "rate": 0.36,
+              "wilson95": [
+                0.241,
+                0.499
+              ]
+            },
+            "Func_BH": {
+              "k": 41,
+              "R": 50,
+              "rate": 0.82,
+              "wilson95": [
+                0.692,
+                0.902
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 5
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ]
+            },
+            "Func_BH": {
+              "k": 41,
+              "R": 50,
+              "rate": 0.82,
+              "wilson95": [
+                0.692,
+                0.902
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ],
+              "pairseg_branch_hits": 8
+            }
+          }
+        }
+      },
+      "H1_coarse_N64": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 18.03,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 27,
+              "R": 50,
+              "rate": 0.54,
+              "wilson95": [
+                0.404,
+                0.67
+              ]
+            },
+            "WInc_MMD": {
+              "k": 37,
+              "R": 50,
+              "rate": 0.74,
+              "wilson95": [
+                0.604,
+                0.841
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 48,
+              "R": 50,
+              "rate": 0.96,
+              "wilson95": [
+                0.865,
+                0.989
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Raw_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_E": {
+              "k": 23,
+              "R": 50,
+              "rate": 0.46,
+              "wilson95": [
+                0.33,
+                0.596
+              ]
+            },
+            "WInc_MMD": {
+              "k": 40,
+              "R": 50,
+              "rate": 0.8,
+              "wilson95": [
+                0.67,
+                0.888
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 49,
+              "R": 50,
+              "rate": 0.98,
+              "wilson95": [
+                0.895,
+                0.996
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 39
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Raw_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_E": {
+              "k": 23,
+              "R": 50,
+              "rate": 0.46,
+              "wilson95": [
+                0.33,
+                0.596
+              ]
+            },
+            "WInc_MMD": {
+              "k": 40,
+              "R": 50,
+              "rate": 0.8,
+              "wilson95": [
+                0.67,
+                0.888
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 47
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            }
+          }
+        }
+      },
+      "H1_cross_time_shuffle": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 19.81,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Raw_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Raw_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Raw_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_E": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "WInc_MMD": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Func_BH": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            },
+            "Comb3_PairM": {
+              "k": 50,
+              "R": 50,
+              "rate": 1.0,
+              "wilson95": [
+                0.929,
+                1.0
+              ],
+              "pairseg_branch_hits": 50
+            }
+          }
+        }
+      },
+      "H0_B4_2tier_vs_B1": {
+        "R": 30,
+        "n_paths": 350,
+        "elapsed_s": 55.89,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "WInc_E": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "WInc_MMD": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "Func_BH": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "WInc_E": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "WInc_MMD": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "Func_BH": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ],
+              "pairseg_branch_hits": 1
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ],
+              "pairseg_branch_hits": 1
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "WInc_E": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "WInc_MMD": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 2,
+              "R": 30,
+              "rate": 0.067,
+              "wilson95": [
+                0.018,
+                0.213
+              ]
+            },
+            "Func_BH": {
+              "k": 0,
+              "R": 30,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.114
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ],
+              "pairseg_branch_hits": 1
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 30,
+              "rate": 0.033,
+              "wilson95": [
+                0.006,
+                0.167
+              ],
+              "pairseg_branch_hits": 1
+            }
+          }
+        }
+      }
+    },
+    "U1_prime_asym": {
+      "H0_B1_vs_B1": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 17.22,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "WInc_MMD": {
+              "k": 6,
+              "R": 50,
+              "rate": 0.12,
+              "wilson95": [
+                0.056,
+                0.238
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Func_BH": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Func_BH": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ],
+              "pairseg_branch_hits": 2
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_E": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Func_BH": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ],
+              "pairseg_branch_hits": 1
+            },
+            "Comb3_PairM": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ],
+              "pairseg_branch_hits": 1
+            }
+          }
+        }
+      },
+      "H1_short_gap_scale_10pct": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 17.27,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_E": {
+              "k": 6,
+              "R": 50,
+              "rate": 0.12,
+              "wilson95": [
+                0.056,
+                0.238
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "Func_BH": {
+              "k": 25,
+              "R": 50,
+              "rate": 0.5,
+              "wilson95": [
+                0.366,
+                0.634
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "WInc_MMD": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "Func_BH": {
+              "k": 25,
+              "R": 50,
+              "rate": 0.5,
+              "wilson95": [
+                0.366,
+                0.634
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 15,
+              "R": 50,
+              "rate": 0.3,
+              "wilson95": [
+                0.191,
+                0.438
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 14,
+              "R": 50,
+              "rate": 0.28,
+              "wilson95": [
+                0.175,
+                0.417
+              ],
+              "pairseg_branch_hits": 1
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "WInc_MMD": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 6,
+              "R": 50,
+              "rate": 0.12,
+              "wilson95": [
+                0.056,
+                0.238
+              ]
+            },
+            "Func_BH": {
+              "k": 25,
+              "R": 50,
+              "rate": 0.5,
+              "wilson95": [
+                0.366,
+                0.634
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 16,
+              "R": 50,
+              "rate": 0.32,
+              "wilson95": [
+                0.208,
+                0.458
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 16,
+              "R": 50,
+              "rate": 0.32,
+              "wilson95": [
+                0.208,
+                0.458
+              ],
+              "pairseg_branch_hits": 2
+            }
+          }
+        }
+      },
+      "H1_short_gap_scale_15pct": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 17.47,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "WInc_MMD": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 22,
+              "R": 50,
+              "rate": 0.44,
+              "wilson95": [
+                0.312,
+                0.577
+              ]
+            },
+            "Func_BH": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_E": {
+              "k": 6,
+              "R": 50,
+              "rate": 0.12,
+              "wilson95": [
+                0.056,
+                0.238
+              ]
+            },
+            "WInc_MMD": {
+              "k": 12,
+              "R": 50,
+              "rate": 0.24,
+              "wilson95": [
+                0.143,
+                0.374
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 12,
+              "R": 50,
+              "rate": 0.24,
+              "wilson95": [
+                0.143,
+                0.374
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 26,
+              "R": 50,
+              "rate": 0.52,
+              "wilson95": [
+                0.385,
+                0.652
+              ]
+            },
+            "Func_BH": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 3
+            },
+            "Comb3_PairM": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 19
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 6,
+              "R": 50,
+              "rate": 0.12,
+              "wilson95": [
+                0.056,
+                0.238
+              ]
+            },
+            "WInc_MMD": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 13,
+              "R": 50,
+              "rate": 0.26,
+              "wilson95": [
+                0.159,
+                0.396
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 27,
+              "R": 50,
+              "rate": 0.54,
+              "wilson95": [
+                0.404,
+                0.67
+              ]
+            },
+            "Func_BH": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 4
+            },
+            "Comb3_PairM": {
+              "k": 43,
+              "R": 50,
+              "rate": 0.86,
+              "wilson95": [
+                0.738,
+                0.93
+              ],
+              "pairseg_branch_hits": 19
+            }
+          }
+        }
+      },
+      "H1_coarse_N64": {
+        "R": 50,
+        "n_paths": 350,
+        "elapsed_s": 15.86,
+        "by_n_perm": {
+          "99": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 3,
+              "R": 50,
+              "rate": 0.06,
+              "wilson95": [
+                0.021,
+                0.162
+              ]
+            },
+            "Func_BH": {
+              "k": 8,
+              "R": 50,
+              "rate": 0.16,
+              "wilson95": [
+                0.083,
+                0.285
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ],
+              "pairseg_branch_hits": 0
+            },
+            "Comb3_PairM": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ],
+              "pairseg_branch_hits": 0
+            }
+          },
+          "499": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "Func_BH": {
+              "k": 8,
+              "R": 50,
+              "rate": 0.16,
+              "wilson95": [
+                0.083,
+                0.285
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ],
+              "pairseg_branch_hits": 2
+            },
+            "Comb3_PairM": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ],
+              "pairseg_branch_hits": 2
+            }
+          },
+          "1999": {
+            "Raw_E": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "Raw_MMD": {
+              "k": 1,
+              "R": 50,
+              "rate": 0.02,
+              "wilson95": [
+                0.004,
+                0.105
+              ]
+            },
+            "WInc_E": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "WInc_MMD": {
+              "k": 2,
+              "R": 50,
+              "rate": 0.04,
+              "wilson95": [
+                0.011,
+                0.135
+              ]
+            },
+            "PairSeg_E_bonf": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ]
+            },
+            "PairSeg_MMD_bonf": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ]
+            },
+            "Func_BH": {
+              "k": 8,
+              "R": 50,
+              "rate": 0.16,
+              "wilson95": [
+                0.083,
+                0.285
+              ]
+            },
+            "Comb3_PairE": {
+              "k": 4,
+              "R": 50,
+              "rate": 0.08,
+              "wilson95": [
+                0.032,
+                0.188
+              ],
+              "pairseg_branch_hits": 1
+            },
+            "Comb3_PairM": {
+              "k": 5,
+              "R": 50,
+              "rate": 0.1,
+              "wilson95": [
+                0.043,
+                0.214
+              ],
+              "pairseg_branch_hits": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "total_elapsed_s": 238.83
+}

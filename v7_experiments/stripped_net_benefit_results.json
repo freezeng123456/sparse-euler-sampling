@@ -1,0 +1,209 @@
+{
+  "env": {
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.18"
+  },
+  "axis1_overlap_cheap_0us": {
+    "Revolve_N2p11": {
+      "N": 2048,
+      "L": 1.125,
+      "K": 7,
+      "v7_blocks": 628,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 2.752250002231449,
+      "b4_ov_ms": 2.6312879781471565,
+      "b4_calls": 166,
+      "v7_wall_ms": 5.293416994391009,
+      "v7_ov_ms": 5.23429196618963,
+      "v7_calls": 133,
+      "call_reduction_pct": 19.87951807228916,
+      "asymptotic_cap": 1.2481203007518797,
+      "wall_speedup_vs_b4": 0.5199382563564854,
+      "b2_wall_ms": 0.24729200231377035,
+      "b2_calls": 55,
+      "wall_speedup_vs_b2": 0.04671689431907688
+    },
+    "Revolve_N2p22": {
+      "N": 4194304,
+      "L": 1.125,
+      "K": 7,
+      "v7_blocks": 628,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 5.914332999964245,
+      "b4_ov_ms": 5.502628278918564,
+      "b4_calls": 341,
+      "v7_wall_ms": 6.293667000136338,
+      "v7_ov_ms": 6.176162016345188,
+      "v7_calls": 208,
+      "call_reduction_pct": 39.002932551319645,
+      "asymptotic_cap": 1.6394230769230769,
+      "wall_speedup_vs_b4": 0.9397276658959115,
+      "b2_wall_ms": 4.200958006549627,
+      "b2_calls": 1111,
+      "wall_speedup_vs_b2": 0.6674897172758937
+    },
+    "Revolve_N2p36": {
+      "N": 68719476736,
+      "L": 1.125,
+      "K": 7,
+      "v7_blocks": 628,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 6.104208005126566,
+      "b4_ov_ms": 5.837993085151538,
+      "b4_calls": 350,
+      "v7_wall_ms": 6.429166998714209,
+      "v7_ov_ms": 6.315168036962859,
+      "v7_calls": 209,
+      "call_reduction_pct": 40.28571428571428,
+      "asymptotic_cap": 1.674641148325359,
+      "wall_speedup_vs_b4": 0.9494555058761683
+    },
+    "Orbit_L1.5_N2p36": {
+      "N": 68719476736,
+      "L": 1.5,
+      "K": 7,
+      "v7_blocks": 1115,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 9.022665995871648,
+      "b4_ov_ms": 8.652827818877995,
+      "b4_calls": 481,
+      "v7_wall_ms": 9.582625003531575,
+      "v7_ov_ms": 9.4601340679219,
+      "v7_calls": 378,
+      "call_reduction_pct": 21.413721413721408,
+      "asymptotic_cap": 1.2724867724867726,
+      "wall_speedup_vs_b4": 0.9415651757787078
+    },
+    "HighL_1.95_N2p36": {
+      "N": 68719476736,
+      "L": 1.95,
+      "K": 7,
+      "v7_blocks": 1881,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 14.104083005804569,
+      "b4_ov_ms": 13.758604909526184,
+      "b4_calls": 647,
+      "v7_wall_ms": 15.198000008240342,
+      "v7_ov_ms": 15.00876400677953,
+      "v7_calls": 621,
+      "call_reduction_pct": 4.0185471406491535,
+      "asymptotic_cap": 1.0418679549114331,
+      "wall_speedup_vs_b4": 0.9280223054452788
+    },
+    "Shear_K256_N2p36": {
+      "N": 68719476736,
+      "L": 1.75,
+      "K": 256,
+      "v7_blocks": 1625,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 11.262959000305273,
+      "b4_ov_ms": 11.071509812609293,
+      "b4_calls": 567,
+      "v7_wall_ms": 30.106166988844052,
+      "v7_ov_ms": 29.942496068542823,
+      "v7_calls": 504,
+      "call_reduction_pct": 11.111111111111116,
+      "asymptotic_cap": 1.125,
+      "wall_speedup_vs_b4": 0.3741080358877569
+    }
+  },
+  "axis2_overlap_expensive_50us": {
+    "Revolve_L1.125_50us": {
+      "N": 68719476736,
+      "L": 1.125,
+      "K": 7,
+      "v7_blocks": 628,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 23.632209005882032,
+      "b4_ov_ms": 6.477879069279879,
+      "b4_calls": 350,
+      "v7_wall_ms": 16.96595799876377,
+      "v7_ov_ms": 6.726542851538397,
+      "v7_calls": 214,
+      "call_reduction_pct": 38.857142857142854,
+      "asymptotic_cap": 1.6355140186915889,
+      "wall_speedup_vs_b4": 1.3929192213963986
+    },
+    "Orbit_L1.50_50us": {
+      "N": 68719476736,
+      "L": 1.5,
+      "K": 7,
+      "v7_blocks": 1115,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 34.056208009133115,
+      "b4_ov_ms": 10.406758156022988,
+      "b4_calls": 483,
+      "v7_wall_ms": 28.693458007182926,
+      "v7_ov_ms": 10.581669863313437,
+      "v7_calls": 386,
+      "call_reduction_pct": 20.082815734989644,
+      "asymptotic_cap": 1.2512953367875648,
+      "wall_speedup_vs_b4": 1.1868980030433318
+    },
+    "HighL_1.95_50us": {
+      "N": 68719476736,
+      "L": 1.95,
+      "K": 7,
+      "v7_blocks": 1881,
+      "b4_blocks": 2048,
+      "b4_wall_ms": 46.03783298807684,
+      "b4_ov_ms": 15.338292883825488,
+      "b4_calls": 643,
+      "v7_wall_ms": 47.41041600937024,
+      "v7_ov_ms": 17.021873893099837,
+      "v7_calls": 620,
+      "call_reduction_pct": 3.5769828926905167,
+      "asymptotic_cap": 1.0370967741935484,
+      "wall_speedup_vs_b4": 0.9710489142085967
+    }
+  },
+  "axis3_hard_domain_unlocks": {
+    "L_gt_2_L3.0": {
+      "B4_rebuilt": "ValueError: norm bound must be between zero and two",
+      "B2_leap": "UNAVAILABLE_IF_H_INF (or O(N^1/2) blowup at N=2^36)",
+      "v7_status": "OK",
+      "v7_blocks": 4449,
+      "v7_calls": 1508,
+      "v7_ms": 33.12862500024494,
+      "shape": [
+        7,
+        3
+      ]
+    },
+    "non_2048_grid_N1e9": {
+      "B4_rebuilt": "ValueError: Euler step count must be a positive multiple of 2048 at most 2**52",
+      "B2_leap": "AssertionError: ",
+      "v7_status": "OK",
+      "v7_blocks": 626,
+      "v7_calls": 202,
+      "v7_ms": 4.643582986318506,
+      "shape": [
+        4,
+        3
+      ]
+    },
+    "discontinuous_H_inf": {
+      "B4_rebuilt": "OK (calls=349, blocks=2048)",
+      "B2_leap": "ValueError: finite, nonnegative L and H required",
+      "v7_status": "OK (calls=206, blocks=712)",
+      "note": "B4_rebuilt ALREADY handles H=inf when L<=2 and N%2048==0"
+    },
+    "high_dim_d10": {
+      "B4_rebuilt": "UNSUPPORTED (hardcoded d=3)",
+      "B2_leap": "UNSUPPORTED (hardcoded d=3)",
+      "v7_GeneralDim": "OK",
+      "v7_blocks": 251,
+      "v7_calls": 250,
+      "v7_ms": 5.004542006645352,
+      "shape": [
+        3,
+        10
+      ]
+    },
+    "extreme_radius_r50": {
+      "B4_rebuilt": "OK",
+      "v7_status": "OK (ok=False, prec_esc=2, fact_esc=1)"
+    }
+  },
+  "elapsed_s": 6.276800292005646
+}

@@ -1,0 +1,265 @@
+{
+  "env": {
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "python": "3.13.18"
+  },
+  "fields": {
+    "Revolve": {
+      "N": 2048,
+      "L": 1.125,
+      "H": 1.89,
+      "K": 7,
+      "poison_leap_access_count": 0,
+      "exactness_vs_dense_euler": {
+        "ref": {
+          "M_ref": 3000,
+          "f1_mean": 0.5465035378792328,
+          "f1_se": 0.009208433908952499,
+          "f2_mean": 1.639628088669637,
+          "f2_se": 0.012493472216709408,
+          "elapsed_s": 3.79
+        },
+        "v7_M": 256,
+        "f1_est": 0.61266,
+        "f1_se": 0.03085,
+        "f1_z": 2.05,
+        "f2_est": 1.73131,
+        "f2_se": 0.04381,
+        "f2_z": 2.01
+      },
+      "methods": {
+        "v7_old_hybrid": {
+          "route": "c_reflection_leap",
+          "M": 32,
+          "med_ms": 0.1661,
+          "mean_ms": 0.2237,
+          "med_calls": 49.5,
+          "mean_calls": 50.41
+        },
+        "v7_no_old_routing": {
+          "route": "adaptive_signed_series",
+          "M": 256,
+          "med_ms": 4.5785,
+          "mean_ms": 4.702,
+          "med_calls": 137.0,
+          "mean_calls": 137.63
+        },
+        "B4_rebuilt": {
+          "M": 32,
+          "med_ms": 3.159,
+          "mean_ms": 3.2761,
+          "med_calls": 173.5,
+          "mean_calls": 174.66
+        },
+        "B1_euler_loop": {
+          "M": 32,
+          "med_ms": 1.2807,
+          "mean_ms": 1.3787,
+          "med_calls": 2048.0,
+          "mean_calls": 2048.0
+        }
+      },
+      "removal_delta": {
+        "wall_slowdown_vs_old_hybrid": 27.56,
+        "call_multiplier_vs_old_hybrid": 2.73,
+        "wall_ratio_vs_B4": 1.45,
+        "call_saving_vs_B4_pct": 21.2,
+        "c_star_vs_B4_us": 38.3,
+        "can_ever_beat_B2_at_any_oracle_cost": false
+      }
+    },
+    "Creases": {
+      "N": 2048,
+      "L": 1.375,
+      "H": 2.34,
+      "K": 12,
+      "poison_leap_access_count": 0,
+      "exactness_vs_dense_euler": {
+        "ref": {
+          "M_ref": 3000,
+          "f1_mean": 0.348660302806837,
+          "f1_se": 0.008701465602149565,
+          "f2_mean": 1.325456769390204,
+          "f2_se": 0.012836225888438055,
+          "elapsed_s": 5.56
+        },
+        "v7_M": 256,
+        "f1_est": 0.33947,
+        "f1_se": 0.02962,
+        "f1_z": -0.3,
+        "f2_est": 1.34452,
+        "f2_se": 0.04278,
+        "f2_z": 0.43
+      },
+      "methods": {
+        "v7_old_hybrid": {
+          "route": "c_reflection_leap",
+          "M": 32,
+          "med_ms": 0.203,
+          "mean_ms": 0.2041,
+          "med_calls": 59.0,
+          "mean_calls": 59.66
+        },
+        "v7_no_old_routing": {
+          "route": "adaptive_signed_series",
+          "M": 256,
+          "med_ms": 6.2131,
+          "mean_ms": 6.5767,
+          "med_calls": 192.0,
+          "mean_calls": 193.09
+        },
+        "B4_rebuilt": {
+          "M": 32,
+          "med_ms": 3.5524,
+          "mean_ms": 3.5472,
+          "med_calls": 207.5,
+          "mean_calls": 208.88
+        },
+        "B1_euler_loop": {
+          "M": 32,
+          "med_ms": 1.7357,
+          "mean_ms": 1.7653,
+          "med_calls": 2048.0,
+          "mean_calls": 2048.0
+        }
+      },
+      "removal_delta": {
+        "wall_slowdown_vs_old_hybrid": 30.61,
+        "call_multiplier_vs_old_hybrid": 3.24,
+        "wall_ratio_vs_B4": 1.75,
+        "call_saving_vs_B4_pct": 7.56,
+        "c_star_vs_B4_us": 168.5,
+        "can_ever_beat_B2_at_any_oracle_cost": false
+      }
+    },
+    "Orbit": {
+      "N": 2048,
+      "L": 1.5,
+      "H": 2.0,
+      "K": 7,
+      "poison_leap_access_count": 0,
+      "exactness_vs_dense_euler": {
+        "ref": {
+          "M_ref": 3000,
+          "f1_mean": 0.5250622716840904,
+          "f1_se": 0.009205854189881225,
+          "f2_mean": 1.611447291393175,
+          "f2_se": 0.012708330248540423,
+          "elapsed_s": 3.22
+        },
+        "v7_M": 256,
+        "f1_est": 0.52822,
+        "f1_se": 0.03196,
+        "f1_z": 0.09,
+        "f2_est": 1.61822,
+        "f2_se": 0.04477,
+        "f2_z": 0.15
+      },
+      "methods": {
+        "v7_old_hybrid": {
+          "route": "c_reflection_leap",
+          "M": 32,
+          "med_ms": 0.1699,
+          "mean_ms": 0.17,
+          "med_calls": 57.0,
+          "mean_calls": 56.41
+        },
+        "v7_no_old_routing": {
+          "route": "adaptive_signed_series",
+          "M": 256,
+          "med_ms": 5.8288,
+          "mean_ms": 5.937,
+          "med_calls": 211.0,
+          "mean_calls": 210.86
+        },
+        "B4_rebuilt": {
+          "M": 32,
+          "med_ms": 3.6654,
+          "mean_ms": 3.6899,
+          "med_calls": 236.0,
+          "mean_calls": 236.28
+        },
+        "B1_euler_loop": {
+          "M": 32,
+          "med_ms": 1.0633,
+          "mean_ms": 1.1063,
+          "med_calls": 2048.0,
+          "mean_calls": 2048.0
+        }
+      },
+      "removal_delta": {
+        "wall_slowdown_vs_old_hybrid": 34.31,
+        "call_multiplier_vs_old_hybrid": 3.74,
+        "wall_ratio_vs_B4": 1.59,
+        "call_saving_vs_B4_pct": 10.76,
+        "c_star_vs_B4_us": 85.1,
+        "can_ever_beat_B2_at_any_oracle_cost": false
+      }
+    },
+    "BorelSwitch": {
+      "N": 2048,
+      "L": 1.2,
+      "H": null,
+      "K": 4,
+      "poison_leap_access_count": 0,
+      "exactness_vs_dense_euler": {
+        "ref": {
+          "M_ref": 3000,
+          "f1_mean": 0.6327765691273068,
+          "f1_se": 0.009176924939264747,
+          "f2_mean": 1.8896282830858042,
+          "f2_se": 0.013157094316244672,
+          "elapsed_s": 2.52
+        },
+        "v7_M": 256,
+        "f1_est": 0.60008,
+        "f1_se": 0.03277,
+        "f1_z": -0.96,
+        "f2_est": 1.85665,
+        "f2_se": 0.04597,
+        "f2_z": -0.69
+      },
+      "methods": {
+        "v7_old_hybrid": {
+          "route": "adaptive_signed_series",
+          "M": 32,
+          "med_ms": 4.7987,
+          "mean_ms": 4.9877,
+          "med_calls": 149.5,
+          "mean_calls": 150.19
+        },
+        "v7_no_old_routing": {
+          "route": "adaptive_signed_series",
+          "M": 256,
+          "med_ms": 4.477,
+          "mean_ms": 4.562,
+          "med_calls": 150.0,
+          "mean_calls": 150.16
+        },
+        "B4_rebuilt": {
+          "M": 32,
+          "med_ms": 3.3332,
+          "mean_ms": 3.3907,
+          "med_calls": 186.5,
+          "mean_calls": 186.69
+        },
+        "B1_euler_loop": {
+          "M": 32,
+          "med_ms": 0.9115,
+          "mean_ms": 0.9312,
+          "med_calls": 2048.0,
+          "mean_calls": 2048.0
+        }
+      },
+      "removal_delta": {
+        "wall_slowdown_vs_old_hybrid": 0.93,
+        "call_multiplier_vs_old_hybrid": 1.0,
+        "wall_ratio_vs_B4": 1.34,
+        "call_saving_vs_B4_pct": 19.57,
+        "c_star_vs_B4_us": 31.3,
+        "can_ever_beat_B2_at_any_oracle_cost": true
+      }
+    }
+  },
+  "elapsed_s": 23.07
+}
